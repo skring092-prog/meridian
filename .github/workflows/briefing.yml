@@ -1,4 +1,4 @@
-name: Meridian Tagesausgabe
+name: ECLIPTIC Tagesausgabe
 on:
   workflow_dispatch:
   schedule:

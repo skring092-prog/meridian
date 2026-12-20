@@ -1,4 +1,4 @@
-# Meridian · Öffentliche Marktausgabe
+# ECLIPTIC · Öffentliche Marktausgabe
 
 Nichtkommerzieller Nachrichtenüberblick. Die GitHub Action holt öffentliche Quellen und erstellt morgens, vor Xetra und vor US-Handelsbeginn sowie abends eine gemeinsame Ausgabe. Alle Zeiten gelten für Berlin. Geplante Läufe können sich verzögern. Bei Ausfall bleibt der letzte Stand mit Zeitstempel erhalten.
 

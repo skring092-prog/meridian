@@ -1,4 +1,4 @@
-# Meridian · Morgenbriefing
+# ECLIPTIC · Morgenbriefing
 Stand 2026-12-20T20:15:10.652Z (UTC). Veröffentlichungszeit je Quelle beachten.
 Automatische Auswahl. Quelleninhalte sind unbestätigt, soweit ein konkreter Abgleich fehlt.
 

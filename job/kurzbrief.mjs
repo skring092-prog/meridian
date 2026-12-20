@@ -42,7 +42,7 @@ export function montage(issue){
 }
 export function asMarkdown(issue){
  const {items,notices,recent}=issue.shortBrief;
- const lines=['# Meridian · Morgenbriefing', 'Stand '+issue.stamp+' (UTC). Veröffentlichungszeit je Quelle beachten.',
+ const lines=['# ECLIPTIC · Morgenbriefing', 'Stand '+issue.stamp+' (UTC). Veröffentlichungszeit je Quelle beachten.',
   'Automatische Auswahl. Quelleninhalte sind unbestätigt, soweit ein konkreter Abgleich fehlt.','','## Kurzüberblick'];
  const add=(what,sentence,date,url)=>lines.push('- '+line(what,110)+' · '+line(date,30)+' · '+line(sentence,420)+' '+link(url));
  for(const item of items)add(item.section+' · '+(item.status||'Pressehinweis'),item.text,item.date,item.url);
