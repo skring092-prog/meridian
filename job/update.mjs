@@ -1,18 +1,24 @@
 // Public, non-commercial digest. No user endpoints, credentials or profile input.
 import {readFile,writeFile,rename} from 'node:fs/promises';
 import {getFeeds} from './feeds.mjs';
+import {equities} from './aktien.mjs';
+import {pressReview} from './boersenmeldungen.mjs';
 import {updateMarkets} from './kurse.mjs';
 const file=new URL('../edition.json',import.meta.url);
 const now=Date.now(),stamp=new Date(now).toISOString();
 let old={};
 try{old=JSON.parse(await readFile(file,'utf8'))}catch(e){if(e.code!=='ENOENT')throw e}
-const [{sources,synth},markets]=await Promise.all([
-  getFeeds(now,{previousSynth:old.synth}),updateMarkets(old.markets,now)
+const [{sources,synth},markets,stocks,press]=await Promise.all([
+  getFeeds(now,{previousSynth:old.synth}),updateMarkets(old.markets,now),equities(now,old.markets?.stocks),pressReview(now,old.sources?.press)
 ]);
+markets.stocks=stocks;
+markets.credits.push({name:'StocksScores · Aktienanalyse und Presseverweise',url:'https://stocksscores.com/posts/46/'});
+sources.press=press;
 const live=[];
 for(const [id,part] of Object.entries(sources)){
  if(part.manual)continue;
  if(!part.error&&part.rows?.length){live.push(id);continue}
+ if(id==='press')continue;
  const prev=old.sources?.[id];
  if(prev?.rows?.length)sources[id]={...prev,error:part.error||'Quelle ohne Daten',attemptedAt:stamp}
 }
@@ -27,9 +33,9 @@ for(const [k,s] of Object.entries(sources)){
 const ordered=[...distinct.values()].sort((a,b)=>b.publishedAt.localeCompare(a.publishedAt));
 const briefs={};
 for(const [mode,order] of Object.entries({
- morning:['pod','china','ecb','fed','firmen','usa','google','msft','nvda','krypto','metalle','ruestung'],
+ morning:['press','pod','china','ecb','fed','firmen','usa','google','msft','nvda','krypto','metalle','ruestung'],
  eu:['ecb','china','metalle','firmen','usa','ruestung','fed','krypto'],
- us:['fed','usa','nvda','msft','google','firmen','krypto','china']
+ us:['press','fed','usa','nvda','msft','google','firmen','krypto','china']
 })){
  const lead=order.map(k=>ordered.find(x=>x.provider===k&&now-Date.parse(x.publishedAt)<2*86400000)).filter(Boolean);
  const current=synth.error?[]:synth.entries.filter(x=>now-Date.parse(x.publishedAt)<2*86400000).slice(0,1);
@@ -40,5 +46,5 @@ const body=JSON.stringify(issue);
 if(body.length>1400000||/\/Users\/|meridian_web_v1_|127\.0\.0\.1|localhost:|\/private\/tmp\//i.test(body))throw Error('Ausgabe prüfen');
 await writeFile(new URL('../edition.tmp',import.meta.url),body);
 await rename(new URL('../edition.tmp',import.meta.url),file);
-console.log(stamp,'· Quellengruppen:',live.length,'· Meldungen:',distinct.size,'· Synthszr:',synth.entries.length,'· Tageskurse:',Object.keys(markets.atlas).length);
+console.log(stamp,'· Quellengruppen:',live.length,'· Meldungen:',distinct.size,'· Synthszr:',synth.entries.length,'· Aktienanalysen:',Object.keys(stocks).length,'· Tageskurse:',Object.keys(markets.atlas).length);
 

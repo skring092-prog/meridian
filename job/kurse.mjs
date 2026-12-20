@@ -21,7 +21,7 @@ function usDay(d){
  while(weekend(d)||US_CLOSED.has(d))d=before(d);
  return d
 }
-function lastClose(ms){
+export function lastClose(ms){
  const {year,month,day:dd,hour}=Object.fromEntries(ny.formatToParts(ms).map(x=>[x.type,x.value]));
  const d=year+'-'+month+'-'+dd;
  return usDay(+hour>=(EARLY.has(d)?13:16)?d:before(d))
