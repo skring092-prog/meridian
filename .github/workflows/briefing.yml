@@ -1,0 +1,32 @@
+name: Meridian Tagesausgabe
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '18 6,8,14,20 * * *'
+      timezone: Europe/Berlin
+permissions:
+  contents: write
+concurrency:
+  group: marktausgabe
+  cancel-in-progress: false
+jobs:
+  briefing:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - name: Öffentliche Quellen und Briefings aktualisieren
+        run: node job/update.mjs
+      - name: Nur gemeinsame Ausgabe veröffentlichen
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- edition.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Öffentliche Tagesausgabe $(date -u +%FT%RZ)"
+            git push origin HEAD:main
+          fi
