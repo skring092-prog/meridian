@@ -2,7 +2,7 @@ name: Meridian Tagesausgabe
 on:
   workflow_dispatch:
   schedule:
-    - cron: '18 6,8,14,20 * * *'
+    - cron: '18 5,6,8,11,14,20 * * *'
       timezone: Europe/Berlin
 permissions:
   contents: write
@@ -12,21 +12,53 @@ concurrency:
 jobs:
   briefing:
     runs-on: ubuntu-latest
-    timeout-minutes: 8
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
       - uses: actions/setup-node@v5
         with:
           node-version: '24'
           package-manager-cache: false
-      - name: Öffentliche Quellen und Briefings aktualisieren
+      - name: Neue Folge und öffentliches Transkript prüfen
+        id: podcast
+        continue-on-error: true
+        timeout-minutes: 2
+        run: python3 job/transkription.py --probe --out "$RUNNER_TEMP/folge.json" --edition edition.json
+      - uses: actions/setup-python@v6
+        if: steps.podcast.outputs.needs_audio == 'true'
+        continue-on-error: true
+        with:
+          python-version: '3.12'
+      - name: Deutsche Spracherkennung nur bei neuer Folge
+        if: steps.podcast.outputs.needs_audio == 'true'
+        id: speech
+        timeout-minutes: 33
+        continue-on-error: true
+        env:
+          HF_HUB_DISABLE_XET: "1"
+          WHISPER_MODEL: small
+        run: |
+          python3 -m pip install --quiet --disable-pip-version-check --only-binary=:all: faster-whisper==1.2.1
+          python3 job/transkription.py --out "$RUNNER_TEMP/folge.json" --edition edition.json
+      - name: Quellen, Belege und Kurzbriefing aktualisieren
+        env:
+          PODCAST_FILE: ${{ runner.temp }}/folge.json
+          PODCAST_PROBE: ${{ steps.podcast.outcome }}
+          PODCAST_AUDIO: ${{ steps.speech.outcome }}
         run: node job/update.mjs
+      - name: Temporäres Transkript entfernen
+        if: always()
+        run: python3 -c 'from pathlib import Path; import os; (Path(os.environ["RUNNER_TEMP"]) / "folge.json").unlink(missing_ok=True)'
       - name: Nur gemeinsame Ausgabe veröffentlichen
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -- edition.json
+          git add -- edition.json briefing.md
           if ! git diff --cached --quiet; then
             git commit -m "Öffentliche Tagesausgabe $(date -u +%FT%RZ)"
-            git push origin HEAD:main
+            git -c credential.helper= -c 'credential.helper=!gh auth git-credential' push origin HEAD:main
           fi

@@ -1,5 +1,5 @@
 // Public, read-only catalogue. One fetch per endpoint, independent of all device profiles.
-// No audio, transcripts, article bodies, account identifiers, or visitor input leave this module.
+// Reports are available to the verifier in memory only. They are never added to the feed output.
 const HOUR=3600000;
 const SYNTH='https://www.synthszr.com/api/agents/feed?lang=de';
 const FX='https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist-90d.xml';
@@ -136,7 +136,7 @@ async function fx(now){
  const rate=daily.get(date),change=(rate/daily.get(previous)-1)*100;
  return {rows:[{date,previous,rate,change,url:FX}],fetchedAt:iso(now)}
 }
-async function synthFeed(now,previous){
+async function synthFeed(now,previous,review){
  const age=now-Date.parse(previous?.attemptedAt||previous?.fetchedAt);
  if(age>=0&&age<5*HOUR&&Array.isArray(previous?.entries))return {...previous,cached:true};
  const attemptedAt=iso(now);
@@ -151,7 +151,9 @@ async function synthFeed(now,previous){
    seen.add(url);if(id)seen.add(id);
    const sections=Array.isArray(a.sections)?a.sections.slice(0,20):[];
    const topics=sections.map(x=>text(x?.headline,160)).filter(Boolean).slice(0,10);
-   const mentions=matches(sections.map(x=>text(x?.report,6000)).join('\n'));
+   const reports=sections.map(x=>text(x?.report,6000)).filter(Boolean);
+   if(review instanceof Map&&entries.length<3)review.set(url,reports);
+   const mentions=matches(reports.join('\n'));
    entries.push({key:id||url,id,title,url,publishedAt,fetchedAt:attemptedAt,topics,main:matches(title),head:matches(topics.join('\n')),mentions})
   }
   if(!entries.length)throw Error('empty');
@@ -162,7 +164,7 @@ async function synthFeed(now,previous){
  }
 }
 // Only public data is accepted here. Cache the full return value server-side between scheduled runs.
-export async function getFeeds(now=Date.now(),{previousSynth}={}){
+export async function getFeeds(now=Date.now(),{previousSynth,review}={}){
  now=Number(now);
  if(!Number.isFinite(now))throw TypeError('Ungültiger Stichtag');
  const fetchedAt=iso(now),sources={},buckets=new Map();
@@ -173,7 +175,7 @@ export async function getFeeds(now=Date.now(),{previousSynth}={}){
    try{results.push([spec,await rss(spec,now)])}catch{results.push([spec,null])}
   }
  }
- const [synth,fxref]=await Promise.all([synthFeed(now,previousSynth),fx(now).catch(()=>({rows:[],error:'EZB-Kurs fehlt',attemptedAt:fetchedAt})),next(),next(),next(),next()]);
+ const [synth,fxref]=await Promise.all([synthFeed(now,previousSynth,review),fx(now).catch(()=>({rows:[],error:'EZB-Kurs fehlt',attemptedAt:fetchedAt})),next(),next(),next(),next()]);
  for(const [[provider,source],rows] of results.sort(([a],[b])=>catalog.indexOf(a)-catalog.indexOf(b))){
   if(!buckets.has(provider))buckets.set(provider,{rows:[],failed:[]});
   const group=buckets.get(provider);

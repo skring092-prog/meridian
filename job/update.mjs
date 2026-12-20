@@ -4,12 +4,15 @@ import {getFeeds} from './feeds.mjs';
 import {equities} from './aktien.mjs';
 import {pressReview} from './boersenmeldungen.mjs';
 import {updateMarkets} from './kurse.mjs';
+import {montage,asMarkdown} from './kurzbrief.mjs';
+import {pruefen} from './faktencheck.mjs';
 const file=new URL('../edition.json',import.meta.url);
 const now=Date.now(),stamp=new Date(now).toISOString();
 let old={};
 try{old=JSON.parse(await readFile(file,'utf8'))}catch(e){if(e.code!=='ENOENT')throw e}
+const review=new Map();
 const [{sources,synth},markets,stocks,press]=await Promise.all([
-  getFeeds(now,{previousSynth:old.synth}),updateMarkets(old.markets,now),equities(now,old.markets?.stocks),pressReview(now,old.sources?.press)
+  getFeeds(now,{previousSynth:old.synth,review}),updateMarkets(old.markets,now),equities(now,old.markets?.stocks),pressReview(now,old.sources?.press)
 ]);
 markets.stocks=stocks;
 markets.credits.push({name:'StocksScores · Aktienanalyse und Presseverweise',url:'https://stocksscores.com/posts/46/'});
@@ -42,9 +45,42 @@ for(const [mode,order] of Object.entries({
  briefs[mode]=[...new Set([...(mode==='morning'?current:[]),...lead,...ordered].map(x=>x.key))].slice(0,12)
 }
 const issue={schema:1,stamp,live,briefs,sources,synth,markets};
+// The transcript is temporary. Only reviewed, explicitly selected fields may leave the runner.
+let transcript=null;
+const probeFailed=[process.env.PODCAST_PROBE,process.env.PODCAST_AUDIO].includes('failure');
+if(process.env.PODCAST_FILE){
+ try{transcript=JSON.parse(await readFile(process.env.PODCAST_FILE,'utf8'))}catch(e){if(e.code!=='ENOENT')issue.podcastError=true}
+}
+if(probeFailed)issue.podcastError=true;
+function pick(obj,keys){
+ return Object.fromEntries(keys.split(' ').map(k=>[k,obj?.[k]]).filter(([,v])=>v===null||typeof v==='string'&&v.length<=1200||Number.isFinite(v)))
+}
+function checks(rows){
+ return (Array.isArray(rows)?rows:[]).filter(c=>c?.summary&&['offen','belegt','abweichend'].includes(c.status)
+  &&(c.status==='offen'||/^https:\/\//.test(c.url))).slice(0,12)
+  .map(c=>pick(c,'topic summary status start source url articleUrl publishedAt')).filter(c=>c.summary)
+}
+let p=old.podcast;
+try{
+ const expanded={entries:synth.entries.slice(0,3).map(n=>({...n,topics:[...n.topics,...(review.get(n.url)||[]).flatMap(r=>r.split(/(?<=[.!?])(?<!\bMio\.)(?<!\bMrd\.)\s+(?=[A-ZÄÖÜ])/))]}))};
+ const result=await pruefen({transcript,edition:{...issue,synth:expanded,podcast:p}});
+ p=result.podcast||p;
+ issue.newsletterChecks=checks((synth.cached||synth.error)&&old.newsletterChecks?.length?old.newsletterChecks:result.newsletterChecks);
+}catch{
+ issue.podcastError=true;
+ console.log('Quellenvergleich vorübergehend nicht verfügbar.')
+}
+if(p?.status==='ok'&&p.episode?.id){
+ issue.podcast={status:'ok',episode:pick(p.episode,'id date title url'),...pick(p,'method duration'),checks:checks(p.checks)};
+}
+if(sources.pod?.rows?.[0]?.episode!==issue.podcast?.episode.id)issue.podcastError=true;
+issue.shortBrief=montage(issue);
+const md=asMarkdown(issue);
 const body=JSON.stringify(issue);
-if(body.length>1400000||/\/Users\/|meridian_web_v1_|127\.0\.0\.1|localhost:|\/private\/tmp\//i.test(body))throw Error('Ausgabe prüfen');
+if(body.length>1400000||md.length>44000||/"segments":|"transcript":|traffic\.megaphone\.fm/i.test(body)||/\/Users\/|meridian_web_v1_|127\.0\.0\.1|localhost:|\/private\/tmp\//i.test(body))throw Error('Ausgabe prüfen');
 await writeFile(new URL('../edition.tmp',import.meta.url),body);
+await writeFile(new URL('../briefing.md',import.meta.url),md);
+console.log('Podcast:',issue.podcastError?'ausstehend':issue.podcast?.method,'· Podcast-Prüfpunkte:',issue.podcast?.checks.length||0,'· Newsletter-Prüfpunkte:',issue.newsletterChecks?.length||0);
 await rename(new URL('../edition.tmp',import.meta.url),file);
 console.log(stamp,'· Quellengruppen:',live.length,'· Meldungen:',distinct.size,'· Synthszr:',synth.entries.length,'· Aktienanalysen:',Object.keys(stocks).length,'· Tageskurse:',Object.keys(markets.atlas).length);
 
