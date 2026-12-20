@@ -1,12 +1,21 @@
 # Meridian · Morgenbriefing
-Stand 2026-12-20T20:02:13.873Z (UTC). Veröffentlichungszeit je Quelle beachten.
+Stand 2026-12-20T20:14:17.325Z (UTC). Veröffentlichungszeit je Quelle beachten.
 Automatische Auswahl. Quelleninhalte sind unbestätigt, soweit ein konkreter Abgleich fehlt.
 
 ## Kurzüberblick
 - Alphabet · Pressehinweis · 2026-12-20T17:28:27.000Z · Der Beitrag behandelt Waymos Pläne für Robotaxis in New York. https://api.stocksscores.com/api/news/out/e956da5fffecdba0b5605566828d0811a65ffb4440d49e29620f508150993329
 - Synthszr · belegt · 2026-12-20T08:05:44.954Z · Anthropic dokumentiert die formale Prüfung bis zur ausführbaren Datei. Die Forschungssoftware setzt dabei unter anderem voraus, dass die erste Übersetzungsstufe korrekt arbeitet. https://www.synthszr.com/de/posts/google-landet-mit-neuen-modellen-eine-hit-serie
-- Micron · Pressehinweis · 2026-12-20T15:06:21.000Z · Der Bericht behandelt den Markt für Microns Speicherbausteine. https://api.stocksscores.com/api/news/out/52635b2f7da6de8913dd7775202e5f3cfb8d240ac7387c0118cad522cc56434d
-- Podcast-Abruf oder Transkription ausstehend.
+- Doppelgänger · offen · 2026-12-18T23:20:00.000Z · Gilt die lange Zahlungsfrist für Amazon? NVIDIA nennt für einzelne Kunden 90 Tage bis zu einem Jahr. Wer diese Konditionen erhält, bleibt im Bericht offen. https://www.doppelgaenger.io/
+
+## Letzte verarbeitete Folge · Doppelgänger
+- faster-whisper-small · 2026-12-18T23:20:00.000Z · Compute now, pay later: Amazon zahlt Nvidia erst in 1 Jahr #624 https://www.doppelgaenger.io/compute-now-pay-later-amazon-zahlt-nvidia-erst-in-1-624/
+- NVIDIA · Amazon ab 38:58 · offen · NVIDIA · 10-Q zum 25.10.2026 · Gilt die lange Zahlungsfrist für Amazon? NVIDIA nennt für einzelne Kunden 90 Tage bis zu einem Jahr. Wer diese Konditionen erhält, bleibt im Bericht offen. https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm
+- TikTok · EU-Bußgeld ab 82:10 · offen · EU-Kommission · 17.12.2026 · Die EU-Kommission verhängte gegen TikTok wegen der Gestaltung der App ein Bußgeld von 1,91 Mrd. Euro. Die Höhe lässt sich der Passage nicht eindeutig zuordnen. https://digital-strategy.ec.europa.eu/en/news/commission-fines-tiktok-eur191-billion-breaching-digital-services-act
+- NVIDIA · Chip-Exporte ab 10:56 · offen · Prüfung · Welche Produkte und Zielländer sind tatsächlich betroffen? Die Angabe zu NVIDIA ist noch ungeprüft. 
+- Amazon · Zahlungsfristen ab 40:50 · offen · Prüfung · Welche Laufzeit gilt für welchen Vertrag? Die Angabe zu Amazon ist noch ungeprüft. 
+- Microsoft · Investitionen ab 44:57 · offen · Prüfung · Welcher Betrag ist bereits vertraglich zugesagt? Die Angabe zu Microsoft ist noch ungeprüft. 
+- Anthropic · KI-Produkte ab 49:22 · offen · Prüfung · Welche Funktionen sind bereits für Kunden verfügbar? Die Angabe zu Anthropic ist noch ungeprüft. 
+- Google · KI-Produkte ab 49:31 · offen · Prüfung · Welche Funktionen sind bereits für Kunden verfügbar? Die Angabe zu Google ist noch ungeprüft. 
 
 ## Synthszr
 - Newsletter · 2026-12-20T08:05:44.954Z · Google landet mit neuen Modellen eine Hit-Serie · Googles Modelle übernehmen die Führung auf OpenRouter / Google-Forscher warnt vor „AI Chernobyl“ / Anthropic beweist mit der Sprache Rattle Programme bis zum Maschinencode https://www.synthszr.com/de/posts/google-landet-mit-neuen-modellen-eine-hit-serie
@@ -26,10 +35,7 @@ Automatische Auswahl. Quelleninhalte sind unbestätigt, soweit ein konkreter Abg
 
 ## Börsenpresse · offene Fragen zu den letzten 24 Stunden
 - Alphabet · Yahoo · 2026-12-20T17:28:27.000Z · Der Beitrag behandelt Waymos Pläne für Robotaxis in New York. Welche Genehmigungen liegen für Fahrten mit zahlenden Gästen vor? https://api.stocksscores.com/api/news/out/e956da5fffecdba0b5605566828d0811a65ffb4440d49e29620f508150993329
-- Micron · Yahoo · 2026-12-20T15:06:21.000Z · Der Bericht behandelt den Markt für Microns Speicherbausteine. Welche Speichertypen treiben Absatz und Marge? https://api.stocksscores.com/api/news/out/52635b2f7da6de8913dd7775202e5f3cfb8d240ac7387c0118cad522cc56434d
 - Oracle · Yahoo · 2026-12-20T14:50:34.000Z · Der Beitrag berichtet über eine mögliche Verzögerung beim Bau der Pipeline für Projekt Jupiter. Welche Termine bestätigen Oracle und die beteiligten Versorger? https://api.stocksscores.com/api/news/out/93a862e0601f0b850d9337ba3e147e0590978d8bf3556193c9b05ae6d57f3808
-- Apple · Yahoo · 2026-12-20T11:04:26.000Z · Der Beitrag behandelt mögliche Zahlungen an Käufer bestimmter iPhones. Welche Modelle, Regionen und Fristen nennt die offizielle Mitteilung? https://api.stocksscores.com/api/news/out/b69704ca2616a157883a292948133b4949bc533a68d130ad9e66a10f3c3b1e96
-- Meta · Benzinga · 2026-12-20T08:00:07.000Z · Der Bericht vergleicht Metas Position im Markt für vernetzte Brillen. Wie viele Geräte verkauft Meta an Endkunden? https://api.stocksscores.com/api/news/out/7aff054db014b0b0c949cbb6ad1f1032c257af62ae22e703573787c8fed4f9de
 
 ## Weitere Originalquellen · bis 72 Stunden
 - U.S. Securities and Exchange Commission · 2026-12-18T21:12:39.000Z · SEC Rescinds Regulation NMS Rules 611 and 610(e) https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e
