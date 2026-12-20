@@ -73,7 +73,10 @@ try{
 if(p?.status==='ok'&&p.episode?.id){
  issue.podcast={status:'ok',episode:pick(p.episode,'id date title url'),...pick(p,'method duration'),checks:checks(p.checks)};
 }
+const episodeSource=sources.pod?.rows?.find(row=>row.episode===issue.podcast?.episode?.id);
+if(episodeSource&&issue.podcast)issue.podcast.episode.url=episodeSource.url;
 if(sources.pod?.rows?.[0]?.episode!==issue.podcast?.episode.id)issue.podcastError=true;
+if(issue.podcastError)console.warn('::warning title=Podcast ausstehend::Die jüngste Folge konnte nicht vollständig verarbeitet werden. Erneute Prüfung beim nächsten Lauf.');
 issue.shortBrief=montage(issue);
 const md=asMarkdown(issue);
 const body=JSON.stringify(issue);

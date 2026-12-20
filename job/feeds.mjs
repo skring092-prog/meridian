@@ -83,7 +83,7 @@ async function download(url,items=0){
    if(items&&!left)break
   }
  }finally{reader.cancel().catch(()=>{})}
- if(/<!DOCTYPE|<!ENTITY/i.test(s))throw Error('xml');
+ if(url!=='https://www.doppelgaenger.io/'&&/<!DOCTYPE|<!ENTITY/i.test(s))throw Error('xml');
  return s
 }
 const tag=(item,key)=>new RegExp('<'+key+'(?:\\s[^>]*)?>([\\s\\S]*?)</'+key+'>','i').exec(item)?.[1]?.trim()||'';
@@ -105,6 +105,19 @@ function podcast(item){
  }
  return {episode,duration,chapters,topics:chapters.map(c=>c[1]),url:'https://www.doppelgaenger.io/'}
 }
+// Only use a URL already linked by the publisher, with the exact episode number.
+async function episodeLinks(rows){
+ const home='https://www.doppelgaenger.io/';
+ const index=await download(home);
+ const links=new Map();
+ for(const [,path,id] of index.matchAll(/<a\b[^>]{0,800}?\bhref=["'](?:https:\/\/www\.doppelgaenger\.io)?(\/[a-z0-9-]{4,220}-(\d{2,6})\/)["']/gi)){
+  links.set(id,new URL(path,home).href)
+ }
+ for(const row of rows){
+  const id=row.title.match(/#(\d{2,6})\s*$/)?.[1];
+  if(id&&links.has(id))row.url=links.get(id)
+ }
+}
 async function rss(spec,now){
  const [provider,source,endpoint,allowed,id]=spec,pod=provider==='pod';
  const xml=await download(endpoint,pod?6:14);
@@ -123,6 +136,7 @@ async function rss(spec,now){
    ids:id?[id]:[],docId,version,key:docId+'@'+version})
  }
  if(!rows.length)throw Error('empty');
+ if(pod&&rows.some(x=>/#\d{2,6}$/.test(x.title)))await episodeLinks(rows).catch(()=>{});
  return rows.sort(byDate)
 }
 async function fx(now){
