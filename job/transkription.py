@@ -176,17 +176,17 @@ def whisper(episode, item, model):
     from faster_whisper import BatchedInferencePipeline, WhisperModel
 
     url = "https://traffic.megaphone.fm/" + episode["id"] + ".mp3"
-    with tempfile.TemporaryFile(suffix=".mp3") as audio:
+    with tempfile.NamedTemporaryFile(suffix=".mp3") as audio:
         for chunk in download(url, MAX_AUDIO, audio=True):
             if not audio.tell() and not (chunk.startswith(b"ID3") or
                                          (len(chunk) >= 2 and chunk[0] == 255 and chunk[1] & 224 == 224)):
                 raise ValueError("Keine MP3-Datei")
             audio.write(chunk)
-        audio.seek(0)
+        audio.flush()
         engine = WhisperModel(model, device="cpu", compute_type="int8",
                               cpu_threads=min(os.cpu_count() or 2, 4))
         parts, info = BatchedInferencePipeline(model=engine).transcribe(
-            audio, language="de", batch_size=4, beam_size=1, temperature=0.0,
+            audio.name, language="de", batch_size=4, beam_size=1, temperature=0.0,
             vad_filter=True, without_timestamps=False, log_progress=False)
         if not 0 < info.duration <= MAX_DURATION or (duration and info.duration < seconds(duration) * .9):
             raise ValueError("Unvollständige Folge")
@@ -241,7 +241,9 @@ def main(argv=None):
                 print(message)
     except Exception as error:
         # Fremde Daten, signierte Redirect-URLs und Transkript niemals ins Actions-Log.
-        print(f"Podcast nicht verfügbar ({type(error).__name__}).", file=sys.stderr)
+        import traceback
+        trace = " / ".join(f"{Path(f.filename).name}:{f.name}:{f.lineno}" for f in traceback.extract_tb(error.__traceback__)[-9:])
+        print(f"Podcast nicht verfügbar ({type(error).__name__}) · {trace}", file=sys.stderr)
         return 1
     return 0
 

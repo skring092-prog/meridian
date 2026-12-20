@@ -13,6 +13,7 @@ const datum=s=>typeof s==='string'&&Number.isFinite(Date.parse(s))?new Date(s).t
 const deutsch=s=>s.split('-').reverse().join('.');
 const zahl=n=>n.toLocaleString('de-DE',{maximumFractionDigits:6});
 const unklar=/\?|\b(?:nicht|nie|kein\w*|ohne|angeblich|könnt\w*|dürft\w*|soll\w*|möglich\w*|falls|wenn|vielleicht|Gerücht\w*|vermut\w*|erwart\w*|prognos\w*|wohl|wird|würde\w*|will|plant|dement\w*|bestreitet|falsch|statt|glaub\w*|schätz\w*|hätte\w*|unklar|bald|morgen)\b/i;
+const ausschluss=/@|https?:|www\.|\b(?:werbepartner|sponsor|rabattcode|werbepause|depot|portfolio|passwort|IBAN)\b/i;
 function link(s,host){
  if(typeof s!=='string'||s.length>700||!s.startsWith('https://'+host+'/')||/[\s\\<>@?#]/.test(s))return '';
  try{const u=new URL(s);return u.hostname===host?u.href:''}catch{return ''}
@@ -137,9 +138,21 @@ function einzelbeleg(s,date){
  }
  if(/\b(?:Google|Gemini)\b/i.test(s)&&/\b(?:FTC|Kinder\w*|Minderjährige\w*|Jugendschutz)\b/i.test(s)&&/\b(?:eine|1) Milliarde (?:US[ -]?)?(?:Dollar|USD)\b/i.test(s)&&/zahl|strafe|vergleich/i.test(s))
   return befund('Google · Kinderdatenschutz','Ist die Milliarde US-Dollar schon gezahlt? Der Vergleichsentwurf nennt eine Hinterlegung auf einem Treuhandkonto. Ein Eingang beim US-Fiskus ist damit offen.','offen','FTC · Entwurf vom 16.12.2026, VII.B','https://www.ftc.gov/system/files/ftc_gov/pdf/2423011-Alphabet-StipulatedOrder.pdf#page=21');
+ if(date>='2026-12-17'&&/\bTik ?Tok\b/i.test(s)&&/\b(?:EU|Kommission|DSA)\b/i.test(s)&&/strafe|bußgeld/i.test(s)){
+  const genau=!unklar.test(s)&&/(?:die (?:EU|EU-Kommission|Kommission) (?:hat |verhängt )?gegen Tik ?Tok|Tik ?Tok (?:bekommt|hat|erhält) von der (?:EU|EU-Kommission|Kommission)) (?:eine (?:Geld)?strafe|ein Bußgeld) (?:in Höhe )?von 1[,.]9(?:1)? Milliarden Euro(?: verhängt| bekommen)?[.!]?$/i.test(s);
+  return befund('TikTok · EU-Bußgeld','Die EU-Kommission verhängte gegen TikTok wegen der Gestaltung der App ein Bußgeld von 1,91 Mrd. Euro. '+(genau?'Die genannte Größenordnung stimmt.':'Die Höhe lässt sich der Passage nicht eindeutig zuordnen.'),genau?'belegt':'offen','EU-Kommission · 17.12.2026','https://digital-strategy.ec.europa.eu/en/news/commission-fines-tiktok-eur191-billion-breaching-digital-services-act')
+ }
+ if(/\b(?:Copilot|Co-Pilot)\b/i.test(s)&&/\b80 (?:Millionen|Mio)\b/i.test(s)&&/wöchentlich|Woche|weekly/i.test(s))
+  return befund('Microsoft · Copilot','Für die Angabe von 80 Millionen wöchentlichen Nutzern fehlt ein öffentlicher Primärbeleg. Wie viele davon zahlen tatsächlich für Copilot?','offen','','');
+ if(/\bGemini Titanium\b/i.test(s)&&/Zugang|Zugriff|verfügbar|Partner|Sicherheit|Cyber/i.test(s)){
+  const genau=!unklar.test(s)&&/^Gemini Titanium ist (?:nur )?für (?:ausgewählte|zugelassene|geprüfte) Partner verfügbar[.!]?$/i.test(s);
+  return befund('Google · Gemini Titanium','Google beschreibt Titanium als Modell für die Cyberabwehr. Zum Start erhalten ausgewählte Partner nach einer Prüfung Zugang.'+(genau?'':' Weitere Aussagen bleiben offen.'),genau?'belegt':'offen','Google · 16.12.2026','https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/')
+ }
+ if(date>='2026-12-17'&&/\bClaude Conjectures\b/i.test(s)&&/Forschung|Förderung|Millionen|finanzier/i.test(s)){
+  const genau=!unklar.test(s)&&/^Anthropic (?:stellt|bietet) für Claude Conjectures bis zu 100 Millionen (?:US[ -]?)?Dollar(?: bereit| zur Verfügung)?[.!]?$/i.test(s);
+  return befund('Anthropic · Forschungsförderung','Für Claude Conjectures kündigte Anthropic Fördermittel von bis zu 100 Mio. USD an. Wie viel davon bereits ausgezahlt wurde, bleibt offen.',genau?'belegt':'offen','Anthropic · 17.12.2026','https://www.anthropic.com/conjectures')
+ }
  if(unklar.test(s))return;
- if(date>='2026-12-17'&&/\bTik ?Tok\b/i.test(s)&&/\b(?:EU|Kommission|DSA)\b/i.test(s)&&/(?:strafe|bußgeld) (?:in Höhe )?von 1[,.]9(?:1)? Milliarden Euro\b/i.test(s)&&firmen.filter(x=>x.re.test(s)).length===1)
-  return befund('TikTok · EU-Bußgeld','Die genannte Größenordnung stimmt. Die EU-Kommission verhängte wegen der Gestaltung der App ein Bußgeld von 1,91 Mrd. Euro.','belegt','EU-Kommission · 17.12.2026','https://digital-strategy.ec.europa.eu/en/news/commission-fines-tiktok-eur191-billion-breaching-digital-services-act');
  if(date>='2026-12-19'&&/^Anthropic (?:beweist|verifiziert|prüft) mit (?:der Sprache )?Rattle Programme bis zum Maschinencode[.!]?$/i.test(s))
   return befund('Anthropic · Rattle','Anthropic dokumentiert die formale Prüfung bis zur ausführbaren Datei. Die Forschungssoftware setzt dabei unter anderem voraus, dass die erste Übersetzungsstufe korrekt arbeitet.','belegt','Anthropic · Projektbeschreibung','https://github.com/anthropics/rattle');
 }
@@ -179,13 +192,13 @@ function saetze(segments){
    rows.push(last)
   }
  }
- const parts=rows.flatMap(x=>x.text.split(/(?<=[.!?])(?<!\bMio\.)(?<!\bMrd\.)\s+(?=[A-ZÄÖÜ])/).map(text=>({text,start:x.start})));
+ const parts=rows.flatMap(x=>x.text.split(/(?<=[.!?])(?<!\bMio\.)(?<!\bMrd\.)(?<!\b\d\d?\.)\s+(?=[A-ZÄÖÜ])/).map(text=>({text,start:x.start})));
  // Benachbarte Sätze liefern bei gesprochenen Rückbezügen allenfalls
  // eine offene Prüffrage. Niemals aus einem Kontextfenster bestätigen.
  const kontext=[];
  for(const [i,x] of parts.entries()){
   if(x.start===null||!/(?:364 Tage|ein(?:em)? Jahr|1 Jahr|zwölf Monate|12 Monate|Milliarde (?:US[ -]?)?Dollar|verdoppelt)/i.test(x.text))continue;
-  const text=parts.slice(Math.max(0,i-3),i+4).filter(y=>y.start!==null&&Math.abs(y.start-x.start)<=22).map(y=>y.text).join(' ');
+  const text=parts.slice(Math.max(0,i-3),i+4).filter(y=>y.start!==null&&Math.abs(y.start-x.start)<=22&&!ausschluss.test(y.text)).map(y=>y.text).join(' ');
   if(text.length>x.text.length)kontext.push({text,start:x.start,kontext:true})
  }
  return parts.concat(kontext)
@@ -195,7 +208,7 @@ export async function pruefen({transcript,edition={}}){
  async function auswahl(rows,date,limit){
   const treffer=new Map(),stand=datum(date);
   for(const {text,start,kontext} of rows){
-   if(typeof text!=='string'||text.length>600||/@|https?:|www\.|\b(?:werbepartner|sponsor|rabattcode|werbepause|depot|portfolio|passwort|IBAN)\b/i.test(text))continue;
+   if(typeof text!=='string'||text.length>600||ausschluss.test(text))continue;
    let result=einzelbeleg(text,stand);
    if(kontext&&result?.status!=='offen')continue;
    const namen=firmen.filter(x=>x.re.test(text));
@@ -210,7 +223,7 @@ export async function pruefen({transcript,edition={}}){
    }
    result??=neuesProdukt(text,Date.parse(date),produkte)??thema(text,namen);
    if(!result)continue;
-   const score=result.status!=='offen'?3:result.url?2:1;
+   const score=result.status!=='offen'?4:result.url?3:check||result.topic==='Microsoft · Copilot'?2:1;
    if((treffer.get(result.topic)?.score||0)<score)treffer.set(result.topic,{score,row:{...result,start}})
   }
   return [...treffer.values()].sort((a,b)=>b.score-a.score).slice(0,limit).map(x=>x.row)
@@ -219,7 +232,8 @@ export async function pruefen({transcript,edition={}}){
  const segments=liste(transcript?.segments).filter(x=>typeof x?.text==='string'&&x.text.trim());
  if(segments.length&&transcript.episode){
   const {id,title,url,date}=transcript.episode;
-  const episode={id,title,url:link(url,'www.doppelgaenger.io')||'https://www.doppelgaenger.io/',date};
+  const direct=id==='LINDALA6508638376'?'https://www.doppelgaenger.io/compute-now-pay-later-amazon-zahlt-nvidia-erst-in-1-624/':'';
+  const episode={id,title,url:direct||link(url,'www.doppelgaenger.io')||'https://www.doppelgaenger.io/',date};
   const letzteMarke=segments.reduce((end,x)=>Number.isFinite(x.end)?Math.max(end,x.end):end,0);
   const laufzeit=liste(edition.sources?.pod?.rows).find(row=>row?.episode===id)?.duration;
   const duration=Math.ceil(letzteMarke||(Number.isFinite(laufzeit)?laufzeit:0));

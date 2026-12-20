@@ -40,7 +40,7 @@ jobs:
           HF_HUB_DISABLE_XET: "1"
           WHISPER_MODEL: small
         run: |
-          python3 -m pip install --quiet --disable-pip-version-check --only-binary=:all: faster-whisper==1.2.1
+          python3 -m pip install --quiet --disable-pip-version-check --only-binary=:all: faster-whisper==1.2.1 huggingface-hub==0.36.0 tokenizers==0.22.1 av==16.0.1 ctranslate2==4.6.0
           python3 job/transkription.py --out "$RUNNER_TEMP/folge.json" --edition edition.json
       - name: Quellen, Belege und Kurzbriefing aktualisieren
         env:
