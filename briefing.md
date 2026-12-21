@@ -1,5 +1,5 @@
 # ECLIPTIC · Morgenbriefing
-Stand 2026-12-21T07:46:21.201Z (UTC). Veröffentlichungszeit je Quelle beachten.
+Stand 2026-12-21T17:56:52.707Z (UTC). Veröffentlichungszeit je Quelle beachten.
 Automatische Auswahl. Quelleninhalte sind unbestätigt, soweit ein konkreter Abgleich fehlt.
 
 ## Geprüfte Tagesanalyse · 2026-12-21T08:03:31+01:00
@@ -16,7 +16,7 @@ Automatische Auswahl. Quelleninhalte sind unbestätigt, soweit ein konkreter Abg
 - Cloudflare braucht bei 49-fachem Umsatz bessere Margen · Hohes Bewertungsrisiko · Wochenstart ohne neue bestätigte Umsatzwirkung. Schluss 374,83 USD bei 1,23-fachem Volumen. Das Kurs-Umsatz-Verhältnis stieg von 33,7 vor einem Jahr auf 49,1. https://www.sec.gov/Archives/edgar/data/1477333/000147733326000061/cloud-20260930.htm
 
 ## Automatische Quellenprüfung
-- Nvidia · Pressehinweis · 2026-12-21T03:31:09.000Z · Der Beitrag behandelt mögliche Einschränkungen beim Vertrieb von Nvidia-Chips. https://api.stocksscores.com/api/news/out/11f536d7bb4a7e4e7356b12fed07ddf2f78a928301c1cabac7277ff5cefeb628
+- Amazon · Pressehinweis · 2026-12-21T15:25:36.000Z · Der Beitrag behandelt Pläne zur Versorgung von Amazon mit Kernenergie. https://api.stocksscores.com/api/news/out/d36a565ff9a84e85a3dfd0a6365fc4ec78556bffdb4b6e5eeddd207accd50f81
 - Synthszr · offen · 2026-12-21T07:29:06.886Z · Kontrollverlust: OpenAIs Agenten schreiben Poesie und trainierten Kinder-Modelle um unsterblich zu werden https://www.synthszr.com/de/posts/openais-agenten-streben-nach-unsterblichkeit-und-trainieren-eigene-kinder-modell
 - Doppelgänger · offen · 2026-12-18T23:20:00.000Z · Gilt die lange Zahlungsfrist für Amazon? NVIDIA nennt für einzelne Kunden 90 Tage bis zu einem Jahr. Wer diese Konditionen erhält, bleibt im Bericht offen. https://www.doppelgaenger.io/compute-now-pay-later-amazon-zahlt-nvidia-erst-in-1-624/
 
@@ -54,16 +54,18 @@ Automatische Auswahl. Quelleninhalte sind unbestätigt, soweit ein konkreter Abg
   Newsletter https://www.synthszr.com/de/posts/die-woche-der-realtime-modelle-von-openai-google-und-meta
 
 ## Börsenpresse · offene Fragen zu den letzten 24 Stunden
-- Nvidia · Yahoo · 2026-12-21T03:31:09.000Z · Der Beitrag behandelt mögliche Einschränkungen beim Vertrieb von Nvidia-Chips. Für welche Produkte sind Genehmigungen erforderlich? https://api.stocksscores.com/api/news/out/11f536d7bb4a7e4e7356b12fed07ddf2f78a928301c1cabac7277ff5cefeb628
-- Anthropic · Yahoo · 2026-12-21T01:08:30.000Z · Der Beitrag beschäftigt sich mit Anthropics KI-Modell Claude. Wie verändern sich Nutzungskosten und Erlöse je Kunde? https://api.stocksscores.com/api/news/out/309776059fc19b24f4c81e43289bc4da17fa20115ad72bef8df2afc7a211af8f
-- Tesla · Yahoo · 2026-12-20T22:52:04.000Z · Der Bericht behandelt Teslas Software für automatisiertes Fahren. Welche Funktionen sind zugelassen und wann müssen Fahrer eingreifen? https://api.stocksscores.com/api/news/out/181953291f9203a41d8eb3640e118db4cf67efad9820ca47c25fc8ef795e431d
-- Alphabet · Yahoo · 2026-12-20T17:28:27.000Z · Der Beitrag behandelt Waymos Pläne für Robotaxis in New York. Welche Genehmigungen liegen für Fahrten mit zahlenden Gästen vor? https://api.stocksscores.com/api/news/out/e956da5fffecdba0b5605566828d0811a65ffb4440d49e29620f508150993329
-- Cloudflare · Yahoo · 2026-12-20T17:13:12.000Z · Es geht um neue Verfahren zum Schutz von Netzwerkverbindungen. Welche Kunden setzen die Verfahren bereits im Betrieb ein? https://api.stocksscores.com/api/news/out/7cafbca87f3b034768abc7089dabb6deb5f547e1ad329aadbe7aa228fadbda1d
-- Micron · Yahoo · 2026-12-20T16:51:04.000Z · Der Bericht behandelt den Markt für Microns Speicherbausteine. Welche Speichertypen treiben Absatz und Marge? https://api.stocksscores.com/api/news/out/38199638fb51db1c8f44c19ed9593f45c9622c08fd3536056a2a272657bb2994
+- Amazon · Yahoo · 2026-12-21T15:25:36.000Z · Der Beitrag behandelt Pläne zur Versorgung von Amazon mit Kernenergie. Wann könnten die Anlagen Strom liefern und zu welchen Kosten? https://api.stocksscores.com/api/news/out/d36a565ff9a84e85a3dfd0a6365fc4ec78556bffdb4b6e5eeddd207accd50f81
+- Palantir · Yahoo · 2026-12-21T15:01:00.000Z · Im Fokus steht Palantirs Geschäft mit öffentlichen Auftraggebern. Welche Mittel sind freigegeben und welche nur vorgesehen? https://api.stocksscores.com/api/news/out/bb6ff5aec2e8daad0da6927d75a4ae16315924e7d253d0a7648fae4fcdc99c50
+- Micron · Yahoo · 2026-12-21T14:50:55.000Z · Der Bericht behandelt den Markt für Microns Speicherbausteine. Welche Speichertypen treiben Absatz und Marge? https://api.stocksscores.com/api/news/out/4915b620ed64df365d0013340ca66e33ae4d580ac15889b6e855780995e0c006
+- Alphabet · Yahoo · 2026-12-21T14:31:54.000Z · Der Beitrag greift die Arbeit an Googles KI-Modellen auf. Welche Funktionen nutzen Kunden regelmäßig gegen Bezahlung? https://api.stocksscores.com/api/news/out/80b2fe9c4ef0124635974201db6749624029645e23eef2450aec88c053791162
+- Apple · Yahoo · 2026-12-21T12:20:17.000Z · Der Beitrag behandelt mögliche Zahlungen an Käufer bestimmter iPhones. Welche Modelle, Regionen und Fristen nennt die offizielle Mitteilung? https://api.stocksscores.com/api/news/out/c71329be23a3233d95c592aac008c124c6ac98a53512a6225b44d95f1e62549f
+- Meta · Yahoo · 2026-12-21T11:06:19.000Z · Der Bericht behandelt die geplanten Investitionsausgaben. Wie hoch ist der Mittelabfluss im Verhältnis zum operativen Cashflow? https://api.stocksscores.com/api/news/out/e3ef86ac6d86ccc0eb095539f2e36a6f9ca002990a9473bcb271a948719d82d6
 
 ## Weitere Originalquellen · bis 72 Stunden
-- U.S. Securities and Exchange Commission · 2026-12-18T21:12:39.000Z · SEC Rescinds Regulation NMS Rules 611 and 610(e) https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e
-- EZB · 2026-12-18T14:00:00.000Z · Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates) https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html
-- Google · 2026-12-18T16:00:00.000Z · Google’s 2026 year in review: Research breakthroughs for the agentic era https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/
-- Cloudflare · 2026-12-18T16:45:08.000Z · Observing BGP during an RPKI outage https://blog.cloudflare.com/bgp-during-rpki-outage/
+- U.S. Securities and Exchange Commission · 2026-12-21T16:52:41.000Z · SEC Charges Broad Street Capital Markets, Its CEO, and Head Trader, and SRN Advisors and Its Co-Founders in $68 Million Fraud Scheme https://www.sec.gov/newsroom/press-releases/2026-137-sec-charges-broad-street-capital-markets-its-ceo-head-trader-srn-advisors-its-co-founders-68-million
+- EZB · 2026-12-21T11:00:00.000Z · ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html
+- Google · 2026-12-21T17:00:00.000Z · Spot market shifts faster with Google Trends in Ask Advisor. https://blog.google/products/marketingplatform/analytics/google-trends-ask-advisor/
+- Cloudflare · 2026-12-21T14:00:00.000Z · Introducing global rate limiting https://blog.cloudflare.com/global-rate-limiting/
+- Lockheed Martin · 2026-12-21T15:55:00.000Z · Lockheed Martin Welcomes Peruvian Delegation to Greenville F-16 Production Facility https://news.lockheedmartin.com/2026-12-21-Lockheed-Martin-Welcomes-Peruvian-Delegation-to-Greenville-F-16-Production-Facility
+- Kraken · 2026-12-21T00:00:00.000Z · Up to 13% APY staking GRAM, the native token of the TON network https://blog.kraken.com/product/staking/ton-gram-13-apy
 - Meta · 2026-12-18T20:00:47.000Z · Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being/
