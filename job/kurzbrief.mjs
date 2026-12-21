@@ -44,7 +44,14 @@ export function asMarkdown(issue){
  const {items,notices,recent}=issue.shortBrief;
  const lines=['# ECLIPTIC · Morgenbriefing', 'Stand '+issue.stamp+' (UTC). Veröffentlichungszeit je Quelle beachten.',
   'Automatische Auswahl. Quelleninhalte sind unbestätigt, soweit ein konkreter Abgleich fehlt.','','## Kurzüberblick'];
- const add=(what,sentence,date,url)=>lines.push('- '+line(what,110)+' · '+line(date,30)+' · '+line(sentence,420)+' '+link(url));
+ const add=(what,sentence,date,url)=>lines.push('- '+line(what,110)+' · '+line(date,85)+' · '+line(sentence,420)+' '+link(url));
+ const berlin=new Intl.DateTimeFormat('sv-SE',{timeZone:'Europe/Berlin'});
+ const desk=issue.desk;
+ if(desk?.rows?.length&&berlin.format(Date.parse(desk.asOf))===berlin.format(Date.parse(issue.stamp))){
+  lines.pop();lines.push('## Geprüfte Tagesanalyse · '+desk.asOf);
+  for(const entry of desk.rows.slice(0,12))add(entry.title,entry.summary,entry.direction,entry.url);
+  lines.push('','## Automatische Quellenprüfung')
+ }
  for(const item of items)add(item.section+' · '+(item.status||'Pressehinweis'),item.text,item.date,item.url);
  for(const note of notices)lines.push('- '+note);
  const checks=(rows=[],chapters=[])=>{for(const x of rows.slice(0,8)){

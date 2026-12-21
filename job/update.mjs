@@ -77,6 +77,11 @@ const episodeSource=sources.pod?.rows?.find(row=>row.episode===issue.podcast?.ep
 if(episodeSource&&issue.podcast)issue.podcast.episode.url=episodeSource.url;
 if(sources.pod?.rows?.[0]?.episode!==issue.podcast?.episode.id)issue.podcastError=true;
 if(issue.podcastError)console.warn('::warning title=Podcast ausstehend::Die jüngste Folge konnte nicht vollständig verarbeitet werden. Erneute Prüfung beim nächsten Lauf.');
+// Editorial data is separate from the automatic feeds and never required to build them.
+try{
+ const desk=JSON.parse(await readFile(new URL('../redaktion.json',import.meta.url),'utf8'));
+ if(Array.isArray(desk.rows)&&desk.rows.length<=12&&Date.parse(desk.asOf)<=now&&now-Date.parse(desk.asOf)<7*86400000&&desk.rows.every(r=>r.provider==='desk'&&r.publishedAt===desk.asOf&&r.url?.startsWith('https://')))issue.desk=desk
+}catch{console.warn('Redaktion nicht verfügbar. Automatische Ausgabe bleibt aktiv.')}
 issue.shortBrief=montage(issue);
 const md=asMarkdown(issue);
 const body=JSON.stringify(issue);

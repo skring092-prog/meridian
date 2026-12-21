@@ -1,0 +1,453 @@
+{
+  "asOf": "2026-12-21T08:03:31+01:00",
+  "rows": [
+    {
+      "ids": [
+        "NVDA"
+      ],
+      "labels": [
+        "USA",
+        "China",
+        "Konzerne"
+      ],
+      "links": [
+        {
+          "url": "https://docs.house.gov/floor/Default.aspx?date=2026-12-21",
+          "label": "Repräsentantenhaus · Wochenplan"
+        },
+        {
+          "url": "https://docs.house.gov/billsthisweek/20261221/ROS26J83.pdf",
+          "label": "S. 6088 · Entwurf, S. 2–5"
+        },
+        {
+          "url": "https://www.senate.gov/legislative/LIS/floor_activity/12_19_2026_Senate_Floor.htm",
+          "label": "Senat · Beschluss S. 6088"
+        },
+        {
+          "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/",
+          "label": "NVIDIA · Q4-Ausblick"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+          "label": "NVIDIA · 10-Q"
+        },
+        {
+          "url": "https://finance.yahoo.com/quote/NVDA/history/",
+          "label": "NVDA · Kursreihe"
+        }
+      ],
+      "title": "Strengere Chipkontrollen kommen ins US-Repräsentantenhaus",
+      "summary": "Der Senat hat S. 6088 verabschiedet. Sonntagabend kam die Vorlage auf die Wochenagenda des Repräsentantenhauses. Bei bestimmten Chipausfuhren soll der Kongress mindestens 15 Tage vor einer Genehmigung informiert werden. Die Abstimmung im Repräsentantenhaus steht aus.",
+      "direction": "Risiko für künftige China-Umsätze",
+      "effect": "Strengere Prüfungen könnten die Rückkehr nach China erschweren. Nvidia hat die H200-Lieferungen dorthin laut Quartalsbericht bereits gestoppt. Im Neunmonatszeitraum standen 122,7 Mrd. USD operativer Cashflow und rund 1 % weniger verwässerte Aktien als im Vorjahr.",
+      "counter": "Nvidia plant im vierten Geschäftsquartal schon ohne chinesische Umsätze mit Rechenzentrums-Rechenchips. Der Entwurf allein begründet keine Kürzung der Prognose. Auch eine erteilte Lizenz garantiert weder Lieferung noch Umsatz.",
+      "next": "Abstimmung und Wortlaut verfolgen. Schluss 141,22 USD bei 1,14-fachem Volumen. Eine Stabilisierung bei 136–144 wäre ein erster Test. Über 171,50 bei stärkerem Volumen wäre der Ausbruch bestätigt. Unter rund 116 wäre das technische Szenario hinfällig, die Spanne ist sehr weit.",
+      "origin": "US-Senat 19./20.12. · House 20.12.2026 · NVIDIA 17.11. und 10-Q zum 25.10. · Kurs 18.12.",
+      "kind": "analyse",
+      "docId": "desk-nvda-s6088",
+      "version": "549e6eeefa95389af40d",
+      "key": "desk-nvda-s6088@549e6eeefa95389af40d",
+      "url": "https://docs.house.gov/floor/Default.aspx?date=2026-12-21",
+      "source": "ECLIPTIC · Tagesanalyse",
+      "provider": "desk",
+      "publishedAt": "2026-12-21T08:03:31+01:00"
+    },
+    {
+      "ids": [
+        "NVDA"
+      ],
+      "labels": [
+        "USA",
+        "China"
+      ],
+      "links": [
+        {
+          "url": "https://www.doppelgaenger.io/compute-now-pay-later-amazon-zahlt-nvidia-erst-in-1-624/",
+          "label": "Doppelgänger #624 · ab 07:45"
+        },
+        {
+          "url": "https://www.banking.senate.gov/hearings/oversight-of-u-s-export-controls/",
+          "label": "Senat · Anhörung"
+        },
+        {
+          "url": "https://www.synthszr.com/de/posts/google-landet-mit-neuen-modellen-eine-hit-serie",
+          "label": "Synthszr #356"
+        },
+        {
+          "url": "https://docs.house.gov/billsthisweek/20261221/ROS26J83.pdf",
+          "label": "S. 6088 · Entwurf, S. 2–5"
+        },
+        {
+          "url": "https://www.washingtonpost.com/business/2026/12/16/inside-commerce-dept-it-fast-tracked-nvidia-while-delaying-others/",
+          "label": "Washington Post · öffentliche Vorschau"
+        }
+      ],
+      "title": "Faktencheck zu Nvidia und den Wartezeiten für Exportlizenzen",
+      "summary": "Doppelgänger #624, neu transkribiert von 07:45 bis 11:08. Ab 10:31 geht es um sehr unterschiedliche Wartezeiten. Der Senat bestätigt Lutnicks Anhörung. Die Washington Post berichtet von beschleunigter Bearbeitung für Nvidia.",
+      "direction": "Konkrete Fristen offen",
+      "effect": "Unterschiedliche Genehmigungszeiten könnten den Liefertermin beeinflussen. Die im Podcast verglichenen Einzelfälle und Durchschnittswerte sind anhand einer amtlichen Fallliste nicht überprüfbar.",
+      "counter": "Synthszr #356 behandelt einen möglichen Fernabschalter. Das ist eine eigene Debatte. Die 15 Tage in S. 6088 betreffen die Unterrichtung des Kongresses. Daraus folgt weder eine generelle Bearbeitungsdauer noch eine beschlossene Abschaltpflicht.",
+      "next": "Lizenzdaten, Lieferungen und später verbuchte Umsätze einzeln prüfen. Aus dem Podcast ergibt sich kein gesicherter Vorteil für künftige Lieferungen.",
+      "origin": "Doppelgänger 19.12. · Synthszr 20.12. · Anhörung 17.12. · Washington Post 16.12. · S. 6088 vom 20.12.2026",
+      "kind": "analyse",
+      "docId": "desk-nvda-lutnick-kontrolle",
+      "version": "292408bdb6f975ecdaba",
+      "key": "desk-nvda-lutnick-kontrolle@292408bdb6f975ecdaba",
+      "url": "https://www.doppelgaenger.io/compute-now-pay-later-amazon-zahlt-nvidia-erst-in-1-624/",
+      "source": "ECLIPTIC · Tagesanalyse",
+      "provider": "desk",
+      "publishedAt": "2026-12-21T08:03:31+01:00"
+    },
+    {
+      "ids": [
+        "ANT"
+      ],
+      "labels": [
+        "USA",
+        "Konzerne"
+      ],
+      "links": [
+        {
+          "url": "https://ir.nasdaq.com/news-releases/news-release-details/anthropic-pbc-join-nasdaq-100-indexr-inclusion-coincide-annual",
+          "label": "Nasdaq · Indexaufnahme"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm",
+          "label": "ANT · SEC"
+        },
+        {
+          "url": "https://finance.yahoo.com/quote/ANT/history/",
+          "label": "ANT · Kursreihe"
+        },
+        {
+          "url": "https://www.fidelity.com/news/article/top-news/202612181500RTRSNEWSCOMBINED_KCN3XN2IT-OUSBS_1",
+          "label": "Reuters · Marktbreite und Optionsverfall"
+        }
+      ],
+      "title": "Anthropic rückt heute vor Handelsbeginn in den Nasdaq-100",
+      "summary": "Seit 3. Dezember angekündigt, heute wirksam. Am Freitag stieg ANT um 12,78 % auf 155,07 USD. Das Handelsvolumen lag beim 2,54-Fachen der vorigen 20 Sitzungen.",
+      "direction": "Kurzfristig positiv möglich",
+      "effect": "Indexfonds könnten schon am Freitag umgeschichtet haben. Aussagekräftiger ist, ob der Kurs nach dem Indexwechsel oberhalb des alten Hochs um 140 USD bleibt.",
+      "counter": "Die kurze Kurshistorie begrenzt die Aussagekraft. Pro forma etwa 59-facher Jahresumsatz gegenüber 31-fach beim Börsengang, vor weiterer Verwässerung. Positiver operativer Cashflow von 6,6 Mrd. USD in neun Monaten schließt hohe künftige Rechenkosten nicht aus.",
+      "next": "Erster Test wäre ein stabiler Rücklauf an etwa 140 USD. Höhere Tiefs und ein neues Hoch bei breitem Umsatz nach dem Verfall würden das Signal stärken. Ein nachhaltiger Rückfall unter 140 würde den Ausbruch infrage stellen.",
+      "origin": "Nasdaq 03.12., wirksam 21.12.2026 · Prospekt November · Schluss 18.12.",
+      "kind": "analyse",
+      "docId": "desk-ant-nasdaq100-202612",
+      "version": "83125d5763fae2b29f27",
+      "key": "desk-ant-nasdaq100-202612@83125d5763fae2b29f27",
+      "url": "https://ir.nasdaq.com/news-releases/news-release-details/anthropic-pbc-join-nasdaq-100-indexr-inclusion-coincide-annual",
+      "source": "ECLIPTIC · Tagesanalyse",
+      "provider": "desk",
+      "publishedAt": "2026-12-21T08:03:31+01:00"
+    },
+    {
+      "ids": [
+        "GOOGL"
+      ],
+      "labels": [
+        "USA",
+        "Konzerne"
+      ],
+      "links": [
+        {
+          "url": "https://www.investing.com/news/stock-market-news/alphabet-pays-362-million-in-eu-tax-outside-ireland-despite-100-billion-in-european-sales-5097104",
+          "label": "Reuters · Steuerbericht"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm",
+          "label": "GOOGL · SEC"
+        },
+        {
+          "url": "https://finance.yahoo.com/quote/GOOGL/history/",
+          "label": "GOOGL · Kursreihe"
+        }
+      ],
+      "title": "Alphabet im Steuerfokus. Der freie Cashflow verdient mehr Aufmerksamkeit",
+      "summary": "Reuters berichtet für 2025 über 362 Mio. USD gezahlte Ertragsteuern in der EU außerhalb Irlands. Der Vergleich mit dem gesamten Europa-Umsatz ergibt keine Steuerquote. Eine neue Forderung ist damit nicht belegt.",
+      "direction": "Regulatorisch offen",
+      "effect": "Alphabets operativer Cashflow von Januar bis September 2026 lag bei 127,1 Mrd. USD. Nach 132,0 Mrd. USD Sachinvestitionen blieben rechnerisch −4,8 Mrd. USD gegenüber +48,7 Mrd. im Vorjahr. Beteiligungsgewinne verzerren das KGV von 14,8 nach 29,8 vor einem Jahr.",
+      "counter": "Die operative Marge stieg im Neunmonatsvergleich von 32,2 auf 33,9 %. Die verwässerte Aktienzahl stieg im Mittel um 0,8 %. Investitionen können später zusätzliche Einnahmen bringen.",
+      "next": "Schluss 282,49 USD bei 1,56-fachem Volumen. Stabilität zwischen 274 und 284 wäre konstruktiv. Über 302 mit Volumen wäre die Erholung bestätigt, unter 257 wäre sie technisch widerlegt. Operativ zählen die Cloud-Marge und ein wieder positiver freier Cashflow.",
+      "origin": "Reuters 20.12.2026 · Alphabet 10-Q zum 30.09. · Kurs 18.12.",
+      "kind": "analyse",
+      "docId": "desk-googl-eu-steuerbericht-2025",
+      "version": "419d460c7d40796771b7",
+      "key": "desk-googl-eu-steuerbericht-2025@419d460c7d40796771b7",
+      "url": "https://www.investing.com/news/stock-market-news/alphabet-pays-362-million-in-eu-tax-outside-ireland-despite-100-billion-in-european-sales-5097104",
+      "source": "ECLIPTIC · Tagesanalyse",
+      "provider": "desk",
+      "publishedAt": "2026-12-21T08:03:31+01:00"
+    },
+    {
+      "ids": [
+        "7011.T"
+      ],
+      "labels": [
+        "Rüstung",
+        "Konzerne"
+      ],
+      "links": [
+        {
+          "url": "https://www.mod.go.jp/j/policy/agenda/guideline/",
+          "label": "Japan · Verteidigungsministerium"
+        },
+        {
+          "url": "https://www.mhi.com/finance/library/result/pdf/fy20262q/presentation.pdf#page=14",
+          "label": "MHI · Aufträge, S. 14"
+        },
+        {
+          "url": "https://www.mhi.com/finance/library/result/pdf/fy20262q/financial_results.pdf",
+          "label": "MHI · Bilanz und Prognose"
+        },
+        {
+          "url": "https://finance.yahoo.com/quote/7011.T/history/",
+          "label": "7011.T · Kursreihe"
+        },
+        {
+          "url": "https://apnews.com/article/b38ea75d49b6660d3d5aabbbf79791b2",
+          "label": "AP · Marktreaktion im Tagesverlauf"
+        }
+      ],
+      "title": "Mitsubishi Heavy schließt nach Japans Strategieentscheidung 7,8 % höher",
+      "summary": "Tokio schloss bei 3.410 Yen und dem 1,33-Fachen des üblichen Volumens. Japan veröffentlichte seine neue Sicherheitsstrategie am Freitag. Eine konkrete Vergabe an Mitsubishi ist daraus nicht abzuleiten.",
+      "direction": "Chance bei neuen Aufträgen",
+      "effect": "Im ersten Geschäftshalbjahr stieg der Umsatz mit Verteidigung und Raumfahrt von 419 auf 490 Mrd. Yen. Die Konzernmarge aus Geschäftstätigkeit erreichte 9,9 % nach 8,1 %. Operativer Cashflow 394,5 Mrd. Yen. Gewinn je Aktie 60,49 Yen, verwässert 60,47.",
+      "counter": "Der Auftragseingang der Sparte fiel von 428 auf 154 Mrd. Yen nach großen Vorjahresaufträgen. Der Kurs entspricht rund 26 Jahresgewinnen auf Basis der Unternehmensprognose von 130,91 Yen, vor dem Sprung waren es 24.",
+      "next": "Konkrete Vergaben und Auftragseingang prüfen. Ein Rücklauf an das alte Hoch um 3.234 Yen wäre ein erster Test. Über 3.432 mit Volumen wäre der Ausbruch bestätigt, unter dem Freitagsschluss von 3.162 wäre die Kurslücke geschlossen und das Signal geschwächt.",
+      "origin": "Japan 18.12.2026 · Börsenschluss Tokio 21.12. · MHI 06.11.2026",
+      "kind": "idee",
+      "docId": "desk-mhi-sicherheitsplan-202612",
+      "version": "6796dbb695bc6bec7e6d",
+      "key": "desk-mhi-sicherheitsplan-202612@6796dbb695bc6bec7e6d",
+      "url": "https://www.mod.go.jp/j/policy/agenda/guideline/",
+      "source": "ECLIPTIC · Tagesanalyse",
+      "provider": "desk",
+      "publishedAt": "2026-12-21T08:03:31+01:00"
+    },
+    {
+      "ids": [],
+      "labels": [
+        "China"
+      ],
+      "links": [
+        {
+          "url": "https://ae.marketscreener.com/news/china-holds-lending-benchmarks-in-december-for-19th-successive-month-ce7850d2de88f52d",
+          "label": "Reuters · LPR und Umfrage"
+        },
+        {
+          "url": "https://www.chinamoney.com.cn/english/bmklpr/",
+          "label": "NIFC · Methodik"
+        },
+        {
+          "url": "https://finance.yahoo.com/quote/000001.SS/history/",
+          "label": "000001.SS · Kursreihe"
+        },
+        {
+          "url": "https://finance.yahoo.com/quote/%5EHSI/history/",
+          "label": "Hang Seng"
+        }
+      ],
+      "title": "China lässt Kreditzinsen erwartungsgemäß unverändert",
+      "summary": "Einjährige Kredite orientieren sich weiter an 3,00 %, fünfjährige und längere an 3,50 %. Alle 26 von Reuters Befragten hatten mit unveränderten Sätzen gerechnet.",
+      "direction": "Neutral für die Erwartungen",
+      "effect": "Ein zusätzlicher Impuls für Immobilienfinanzierung oder Konsum bleibt vorerst aus. Shanghai lag um 07:42 MEZ rund 0,17 % höher, der Hang Seng rund 0,85 %.",
+      "counter": "Unveränderte Referenzsätze schließen gezielte Fördermaßnahmen nicht aus. Die Kurse sind Zwischenstände. Die Zinshöhe allein sagt wenig über die Silbernachfrage der Industrie aus.",
+      "next": "Kreditwachstum und industrielle Aufträge prüfen. Beim Exportgeschäft zusätzlich die US-Regeln im Blick behalten.",
+      "origin": "Reuters 21.12.2026 · Kurse 21.12., 07:42 MEZ",
+      "kind": "markt",
+      "docId": "desk-cn-lpr-202612",
+      "version": "74fb7acb50e15301692d",
+      "key": "desk-cn-lpr-202612@74fb7acb50e15301692d",
+      "url": "https://ae.marketscreener.com/news/china-holds-lending-benchmarks-in-december-for-19th-successive-month-ce7850d2de88f52d",
+      "source": "ECLIPTIC · Tagesanalyse",
+      "provider": "desk",
+      "publishedAt": "2026-12-21T08:03:31+01:00"
+    },
+    {
+      "ids": [],
+      "labels": [
+        "USA"
+      ],
+      "links": [
+        {
+          "url": "https://www.fidelity.com/news/article/top-news/202612181500RTRSNEWSCOMBINED_KCN3XN2IT-OUSBS_1",
+          "label": "Reuters · Marktbreite und Optionsverfall"
+        },
+        {
+          "url": "https://www.nyse.com/markets/hours-calendars",
+          "label": "NYSE · Handelstage"
+        },
+        {
+          "url": "https://www.cboe.com/tradable_products/vix/vix_historical_data",
+          "label": "Cboe · VIX"
+        },
+        {
+          "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
+          "label": "US Treasury · US-Rendite 10J"
+        },
+        {
+          "url": "https://finance.yahoo.com/quote/ESH27.CME/history/",
+          "label": "S&P 500 März 2027"
+        },
+        {
+          "url": "https://finance.yahoo.com/quote/NQH27.CME/history/",
+          "label": "Nasdaq-100 März 2027"
+        }
+      ],
+      "title": "US-Futures leicht im Plus, Nasdaq mit mehr neuen Tiefs als Hochs",
+      "summary": "Um 07:47 MEZ lag der Märzkontrakt auf den S&P 500 bei +0,27 %, der auf den Nasdaq-100 bei +0,51 % gegenüber Freitag. US-Kassastart heute 15:30 MEZ. Am 24.12. verkürzter Handel, am 25.12. geschlossen.",
+      "direction": "Erholung mit Rückschlagrisiko",
+      "effect": "Freitags stiegen an der Nasdaq 1,69 Titel je Verlierer und an der NYSE 2,62. VIX 17,39 und US-Zehnjahresrendite 4,98 % zum Schluss. Die hohen Zinsen belasten besonders hoch bewertete Wachstumstitel.",
+      "counter": "Die Nasdaq verzeichnete 126 neue Jahrestiefs gegenüber 83 Hochs. Der Optionsverfall erhöhte die Umsätze am Freitag. Große Einzelumsätze sind daher nur bedingt als neue Nachfrage interpretierbar.",
+      "next": "Bei mehr Verlierern als Gewinnern und gleichzeitig steigender Volatilität oder Rendite wächst das Rückschlagrisiko. Steigt die Marktbreite bei stabilen Zinsen, gewinnt die Erholung an Substanz.",
+      "origin": "Futures 21.12.2026, 07:47 MEZ · Reuters, Cboe und Treasury 18.12. · NYSE-Kalender 2026",
+      "kind": "markt",
+      "docId": "desk-us-marktstart-20261221",
+      "version": "b1b69072d79db70e63c8",
+      "key": "desk-us-marktstart-20261221@b1b69072d79db70e63c8",
+      "url": "https://www.fidelity.com/news/article/top-news/202612181500RTRSNEWSCOMBINED_KCN3XN2IT-OUSBS_1",
+      "source": "ECLIPTIC · Tagesanalyse",
+      "provider": "desk",
+      "publishedAt": "2026-12-21T08:03:31+01:00"
+    },
+    {
+      "ids": [
+        "A1KWPR",
+        "IAU"
+      ],
+      "labels": [
+        "Gold & Silber"
+      ],
+      "links": [
+        {
+          "url": "https://finance.yahoo.com/quote/SIH27.CMX/history/",
+          "label": "Silber März 2027"
+        },
+        {
+          "url": "https://finance.yahoo.com/quote/GCG27.CMX/history/",
+          "label": "Gold Februar 2027"
+        },
+        {
+          "url": "https://www.ishares.com/uk/individual/en/products/258443/ishares-physical-silver-etc-fund/price",
+          "label": "iShares · Silber · A1KWPR"
+        }
+      ],
+      "title": "Silber und Gold bewegen sich vor dem europäischen Handel kaum",
+      "summary": "Silber für März lag um 07:47 MEZ bei 43,11 USD je Feinunze (−0,07 %), Gold für Februar bei 3.671,90 USD (−0,16 %). Jeweils gegen Freitag im selben Kontrakt.",
+      "direction": "Weitgehend neutral",
+      "effect": "Für den Silber-ETC A1KWPR lässt sich daraus noch kein entsprechender Kurs in Euro ableiten. Gold und Silber reagieren auf Dollar und Realzinsen, Silber zusätzlich auf Industrienachfrage.",
+      "counter": "Bei Silber hätte die fortlaufende Futures-Reihe durch einen Kontraktwechsel ein irreführendes Plus angezeigt. Ein Terminkurs ist weder der Kassapreis noch der Nettoinventarwert des ETC.",
+      "next": "Nach Handelsbeginn Silber-Kassakurs, EUR/USD und Geld-Brief-Spanne des ETC zusammen vergleichen.",
+      "origin": "COMEX über Yahoo Finance 21.12.2026, 07:47 MEZ · iShares 18.12.",
+      "kind": "markt",
+      "docId": "desk-edelmetalle-20261221",
+      "version": "280d5a68f7430c4e896b",
+      "key": "desk-edelmetalle-20261221@280d5a68f7430c4e896b",
+      "url": "https://finance.yahoo.com/quote/SIH27.CMX/history/",
+      "source": "ECLIPTIC · Tagesanalyse",
+      "provider": "desk",
+      "publishedAt": "2026-12-21T08:03:31+01:00"
+    },
+    {
+      "ids": [
+        "BTC"
+      ],
+      "labels": [
+        "Krypto"
+      ],
+      "links": [
+        {
+          "url": "https://api.exchange.coinbase.com/products/BTC-USD/candles?granularity=86400",
+          "label": "Coinbase · Bitcoin"
+        },
+        {
+          "url": "https://api.exchange.coinbase.com/products/BTC-USD/ticker",
+          "label": "Coinbase · BTC/USD"
+        }
+      ],
+      "title": "Bitcoin gibt einen Teil der Samstagserholung ab",
+      "summary": "Coinbase meldet für Sonntag einen UTC-Schluss bei 46.403 USD, rund 1,37 % unter Samstag. Um 07:57 MEZ lag der Kurs bei rund 45.873 USD.",
+      "direction": "Kurzfristig schwächer",
+      "effect": "Der Kurs lag damit auch am Montagmorgen unter dem Sonntagsschluss. Ein zusätzlicher Belastungsfaktor für Krypto wäre ein erneuter Anstieg der US-Renditen.",
+      "counter": "Der laufende Handelstag ist offen. Die Bewegung allein lässt weder die Ursache noch den US-Aktienstart erkennen.",
+      "next": "Zur US-Eröffnung prüfen, ob der Sonntagsschluss zurückgewonnen wird und wie sich der Nasdaq-100 dazu verhält.",
+      "origin": "Coinbase · UTC-Tag 20.12. und Ticker 21.12.2026, 07:57 MEZ",
+      "kind": "markt",
+      "docId": "desk-btc-20261220",
+      "version": "5f2b334a5a87a7349338",
+      "key": "desk-btc-20261220@5f2b334a5a87a7349338",
+      "url": "https://api.exchange.coinbase.com/products/BTC-USD/candles?granularity=86400",
+      "source": "ECLIPTIC · Tagesanalyse",
+      "provider": "desk",
+      "publishedAt": "2026-12-21T08:03:31+01:00"
+    },
+    {
+      "ids": [
+        "MSFT"
+      ],
+      "labels": [
+        "USA",
+        "Konzerne"
+      ],
+      "links": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm",
+          "label": "MSFT · SEC"
+        },
+        {
+          "url": "https://finance.yahoo.com/quote/MSFT/history/",
+          "label": "MSFT · Kursreihe"
+        }
+      ],
+      "title": "Microsoft steht knapp über der 200-Tage-Linie",
+      "summary": "Technischer Wochenstart ohne bestätigte Änderung des Ausblicks. Schluss 452,15 USD bei 2,20-fachem Volumen. Die 200-Tage-Linie liegt um 449 USD. Die Aktie blieb über 20 Sitzungen rund elf Prozentpunkte hinter dem S&P 500.",
+      "direction": "Erholung noch offen",
+      "effect": "Das KGV liegt mit 23,6 unter dem Vorjahr von 34,4. Im Septemberquartal lag die operative Marge bei 49,8 %. Der verwässerte Aktienbestand sank im Vorjahresvergleich leicht.",
+      "counter": "Nach Investitionen von 39,4 Mrd. USD blieben vom operativen Cashflow 18,6 Mrd. USD gegenüber 25,7 Mrd. vor einem Jahr. Die hohe Investitionslast kann länger anhalten.",
+      "next": "Ein Rückgewinn der Zone 457–472 USD wäre ein erster Test. Eine Rückkehr über die 50-Tage-Linie bei 502 und später über das 20-Tage-Hoch bei 526 mit Volumen würde ihn bestätigen. Unter rund 415 wäre das technische Szenario widerlegt.",
+      "origin": "Kurse 18.12.2026 · Microsoft 10-Q zum 30.09.2026",
+      "kind": "analyse",
+      "docId": "desk-msft-monitor-20261221",
+      "version": "dc7e1c7ad6b3df1191f3",
+      "key": "desk-msft-monitor-20261221@dc7e1c7ad6b3df1191f3",
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm",
+      "source": "ECLIPTIC · Tagesanalyse",
+      "provider": "desk",
+      "publishedAt": "2026-12-21T08:03:31+01:00"
+    },
+    {
+      "ids": [
+        "NET"
+      ],
+      "labels": [
+        "USA",
+        "Konzerne"
+      ],
+      "links": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1477333/000147733326000061/cloud-20260930.htm",
+          "label": "NET · SEC"
+        },
+        {
+          "url": "https://finance.yahoo.com/quote/NET/history/",
+          "label": "NET · Kursreihe"
+        }
+      ],
+      "title": "Cloudflare braucht bei 49-fachem Umsatz bessere Margen",
+      "summary": "Wochenstart ohne neue bestätigte Umsatzwirkung. Schluss 374,83 USD bei 1,23-fachem Volumen. Das Kurs-Umsatz-Verhältnis stieg von 33,7 vor einem Jahr auf 49,1.",
+      "direction": "Hohes Bewertungsrisiko",
+      "effect": "In neun Monaten flossen operativ 491 Mio. USD zu. Nach Sachinvestitionen und aktivierter interner Software blieben rund 223 Mio. USD.",
+      "counter": "Im Septemberquartal sank die Bruttomarge von 74,0 % auf 71,2 %. Die mittlere Aktienzahl stieg um 2,2 %. Ein Vertragsvolumen liefert noch keinen Beleg für künftige freie Mittel je Aktie.",
+      "next": "Erster Rücklauftest 315–344 USD. Über 389 mit höherem Volumen und stabilerer Marge würde die These stärker. Unter rund 259 wäre das technische Szenario hinfällig. Die Distanz ist groß.",
+      "origin": "Kurse 18.12.2026 · Cloudflare 10-Q zum 30.09.2026",
+      "kind": "analyse",
+      "docId": "desk-net-monitor-20261221",
+      "version": "39e37e0919058af5f026",
+      "key": "desk-net-monitor-20261221@39e37e0919058af5f026",
+      "url": "https://www.sec.gov/Archives/edgar/data/1477333/000147733326000061/cloud-20260930.htm",
+      "source": "ECLIPTIC · Tagesanalyse",
+      "provider": "desk",
+      "publishedAt": "2026-12-21T08:03:31+01:00"
+    }
+  ]
+}

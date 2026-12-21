@@ -2,8 +2,9 @@ name: ECLIPTIC Tagesausgabe
 on:
   workflow_dispatch:
   schedule:
-    - cron: '18 5,6,8,11,14,20 * * *'
-      timezone: Europe/Berlin
+    # UTC, including redundant morning runs and both US closing times.
+    - cron: '17 4-8,10,12-14,16,18,20-22 * * *'
+    - cron: '43 5-7 * * *'
 permissions:
   contents: write
 concurrency:
@@ -60,5 +61,7 @@ jobs:
           git add -- edition.json briefing.md
           if ! git diff --cached --quiet; then
             git commit -m "Öffentliche Tagesausgabe $(date -u +%FT%RZ)"
+            git -c credential.helper= -c 'credential.helper=!gh auth git-credential' fetch origin main
+            git rebase origin/main
             git -c credential.helper= -c 'credential.helper=!gh auth git-credential' push origin HEAD:main
           fi
