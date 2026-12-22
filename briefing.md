@@ -1,13 +1,13 @@
 # ECLIPTIC · Morgenbriefing
-Stand 2026-12-22T06:12:50.645Z (UTC). Veröffentlichungszeit je Quelle beachten.
+Stand 2026-12-22T11:41:26.176Z (UTC). Veröffentlichungszeit je Quelle beachten.
 Automatische Auswahl. Quelleninhalte sind unbestätigt, soweit ein konkreter Abgleich fehlt.
 
 ## Kurzüberblick
 
 ### Global Markets
-- Australiens Notenbank hält beide Zinsrichtungen offen · 2026-12-22T07:09:14+01:00 · Das heute veröffentlichte Protokoll zum Zinsentscheid vom 8. Dezember zeigt einen Zielkonflikt. Die Nachfrage nach Arbeitskräften kühlte ab, der Preisdruck blieb hartnäckig. Der Leitzins blieb einstimmig bei 4,85 %. https://www.rba.gov.au/monetary-policy/rba-board-minutes/2026/2026-12-08.html
-- EU drängt nach US-Beschluss auf Gespräche über Exportkontrollen · 2026-12-22T07:09:14+01:00 · Der US-Kongress hat den MATCH Act verabschiedet. EU-Ratspräsident Costa warnt vor Auswirkungen der US-Exportkontrollen auf europäische Firmen und fordert Gespräche vor Inkrafttreten. https://www.consilium.europa.eu/en/press/press-releases/2026/12/21/statement-by-president-costa-on-the-adoption-by-the-us-congress-of-the-match-act/
-- EU zieht wegen Chinas Zöllen auf Milchprodukte vor die WTO · 2026-12-22T07:09:14+01:00 · Die EU hat bei der Welthandelsorganisation Konsultationen beantragt. China erhebt seit Februar auf bestimmte Käse- und Sahneimporte aus der EU zusätzliche Zölle von 7,4 bis 11,7 %. https://policy.trade.ec.europa.eu/news/commission-launches-wto-dispute-against-chinas-imposition-definitive-countervailing-duties-dairy-2026-12-21_en
+- Australiens Notenbank hält beide Zinsrichtungen offen · 2026-12-22T07:29:44+01:00 · Das heute veröffentlichte Protokoll zum 8. Dezember erläutert die einstimmige Zinspause bei 4,85 %. Die Nachfrage nach Arbeitskräften kühlte ab, der Preisdruck blieb hartnäckig. https://www.rba.gov.au/monetary-policy/rba-board-minutes/2026/2026-12-08.html
+- EU zieht wegen Chinas Zöllen auf Milchprodukte vor die WTO · 2026-12-22T07:29:44+01:00 · Die EU hat bei der Welthandelsorganisation Konsultationen beantragt. China erhebt seit Februar auf bestimmte Käse- und Sahneimporte aus der EU zusätzliche Zölle von 7,4 bis 11,7 %. https://policy.trade.ec.europa.eu/news/commission-launches-wto-dispute-against-chinas-imposition-definitive-countervailing-duties-dairy-2026-12-21_en
+- EU-Gasspeicher für diese Jahreszeit so leer wie seit 2012 nicht mehr · 2026-12-22T07:29:44+01:00 · Die US-Energiebehörde EIA meldet saisonal niedrige Vorräte. Ende Oktober lag der Füllstand bei rund 75 %, ein Jahr zuvor bei 81 %. Diese Prozentwerte beziehen sich auf den Winterbeginn. https://www.eia.gov/TODAYinENERGY/detail.php?id=68645
 
 ### Market Intelligence
 Am 21.12. stiegen 58 % der 3.950 erfassten US-Notierungen. Kommunikation +1,15 %, Zyklischer Konsum -0,30 %.
@@ -34,9 +34,6 @@ Keine hinreichend gestützte positive Gewinnrevision. Kein direkter Insiderkauf 
 - Podcast · NVIDIA · Chip-Exporte · 2026-12-18T23:20:00.000Z · offen Welche Produkte und Zielländer sind tatsächlich betroffen? Die Angabe zu NVIDIA ist noch ungeprüft. https://www.doppelgaenger.io/compute-now-pay-later-amazon-zahlt-nvidia-erst-in-1-624/
 
 ### Nächste Termine · UTC
-- Großbritannien · Bruttoinlandsprodukt · 2026-12-22T07:00:00.000Z · ONS https://www.ons.gov.uk/releases/gdpquarterlynationalaccountsukjulytoseptember2026
-- Großbritannien · Öffentliche Finanzen · 2026-12-22T07:00:00.000Z · ONS https://www.ons.gov.uk/releases/publicsectorfinancesuknovember2026
-- Großbritannien · Zahlungsbilanz · 2026-12-22T07:00:00.000Z · ONS https://www.ons.gov.uk/releases/balanceofpaymentsukjulytoseptember2026
 - USA · Bruttoinlandsprodukt · 2026-12-23T13:30:00.000Z · US Bureau of Economic Analysis https://www.bea.gov/news/schedule
 - USA · Persönliche Einkommen, Konsum und PCE-Preise · 2026-12-23T13:30:00.000Z · US Bureau of Economic Analysis https://www.bea.gov/news/schedule
 
@@ -47,12 +44,19 @@ Keine hinreichend gestützte positive Gewinnrevision. Kein direkter Insiderkauf 
 - consilium.europa.eu (1 aus 1) · policy.trade.ec.europa.eu (1 aus 1) · rba.gov.au (1 aus 1) · Yahoo (0 aus 9)
 - Außerhalb der Auswahl · 2026-12-22T07:09:14+01:00 · Kanadier reisen wieder häufiger in die USA https://www150.statcan.gc.ca/n1/daily-quotidien/261221/dq261221a-eng.htm
 
-## Geprüfte Tagesanalyse · 2026-12-22T07:09:14+01:00
-- EU drängt nach US-Beschluss auf Gespräche über Exportkontrollen · Unsicherheit für europäische Ausrüster · Der US-Kongress hat den MATCH Act verabschiedet. EU-Ratspräsident Costa warnt vor Auswirkungen der US-Exportkontrollen auf europäische Firmen und fordert Gespräche vor Inkrafttreten. https://www.consilium.europa.eu/en/press/press-releases/2026/12/21/statement-by-president-costa-on-the-adoption-by-the-us-congress-of-the-match-act/
-- Australiens Notenbank hält beide Zinsrichtungen offen · Zinsentlastung bleibt unsicher · Das heute veröffentlichte Protokoll zum Zinsentscheid vom 8. Dezember zeigt einen Zielkonflikt. Die Nachfrage nach Arbeitskräften kühlte ab, der Preisdruck blieb hartnäckig. Der Leitzins blieb einstimmig bei 4,85 %. https://www.rba.gov.au/monetary-policy/rba-board-minutes/2026/2026-12-08.html
+## Geprüfte Tagesanalyse · 2026-12-22T07:29:44+01:00
+- US-Kongress billigt strengere Chipkontrollen nach Börsenschluss · Risiko für ASML · Das Repräsentantenhaus verabschiedete S. 6088 um 22:33 Uhr MEZ mit 331 zu 0 Stimmen. Die Prüfung betrifft auch DUV-Immersionsanlagen für die Chipfertigung. Eine Unterschrift des Präsidenten ist zum Redaktionsschluss nicht bestätigt. https://clerk.house.gov/Votes/2026382?Page=1
+- US-Rendite steigt über 5 %, während der VIX fällt · Höhere Finanzierungskosten · Die Rendite zehnjähriger US-Staatsanleihen stieg am Montag von 4,98 auf 5,02 %. Seit dem 15. Dezember sind es 18 Basispunkte mehr. Der VIX fiel am Montag von 17,39 auf 17,00. https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv
+- EU-Gasspeicher für diese Jahreszeit so leer wie seit 2012 nicht mehr · Weniger Puffer bei Kälte · Die US-Energiebehörde EIA meldet saisonal niedrige Vorräte. Ende Oktober lag der Füllstand bei rund 75 %, ein Jahr zuvor bei 81 %. Diese Prozentwerte beziehen sich auf den Winterbeginn. https://www.eia.gov/TODAYinENERGY/detail.php?id=68645
+- Vier US-Gewinntage, aber mehr neue Tiefs als Hochs in New York · Erholung mit Schwachstellen · Der S&P 500 gewann am Montag 0,66 %. Von 3.950 US-Notierungen legten 2.308 zu. Acht von elf Branchen lagen im Median im Plus. Kommunikation führte mit 1,15 %, zyklischer Konsum verlor 0,30 %. https://www.streetinsider.com/Reuters/Wall%2BSt%2Bcloses%2Bhigher%2Bfor%2Bfourth%2Bstraight%2Bday%2Bas%2BAlphabet%2C%2BMeta%2Bclimb/27498252.html
+- DuPont will mit Medizinverpackungen weniger konjunkturabhängig werden · Chance mit hohem Kaufpreis · DuPont vereinbarte den Kauf von Nelipak für 1,625 Mrd. USD in bar. Nach dem geplanten Abschluss im zweiten Halbjahr 2027 soll Gesundheit mehr als 30 % des Umsatzes ausmachen. Die Genehmigungen stehen aus. https://www.dupont.com/news/dupont-to-acquire-nelipak-healthcare-packaging.html
+- Heute zählen britisches Wachstum und US-Verbrauchervertrauen · Zinsen und Konsum im Blick · Um 08:00 Uhr veröffentlicht das britische Statistikamt die detaillierten Volkswirtschaftlichen Gesamtrechnungen für das dritte Quartal. Um 16:00 Uhr folgt das US-Verbrauchervertrauen für Dezember. Alle Zeiten gelten für Berlin. https://www.ons.gov.uk/releases/gdpquarterlynationalaccountsukjulytoseptember2026
+- Faktencheck zum Lieferstopp bei Nvidia · Umfang bleibt offen · Hintergrund zu Doppelgänger #624, ab 21:57. Nvidia bestätigt im Quartalsbericht, seit November keine H200 mehr nach China zu liefern. Reuters berichtet unter Berufung auf anonyme Quellen von weiteren betroffenen Modellen, darunter L20 und RTX Pro 5000. https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm
+- Bitcoin gibt nach, Gold und Silber laufen auseinander · Kein einheitliches Krisensignal · Bitcoin beendete den 21. Dezember auf Coinbase bei 44.995,99 USD, rund 3 % unter dem Vortag. Der Nettoinventarwert des iShares Gold Trust fiel um 0,26 %, der des iShares Physical Silver ETC stieg um 0,45 %. https://api.exchange.coinbase.com/products/BTC-USD/candles?granularity=86400
+- Australiens Notenbank hält beide Zinsrichtungen offen · Zinsentlastung bleibt unsicher · Das heute veröffentlichte Protokoll zum 8. Dezember erläutert die einstimmige Zinspause bei 4,85 %. Die Nachfrage nach Arbeitskräften kühlte ab, der Preisdruck blieb hartnäckig. https://www.rba.gov.au/monetary-policy/rba-board-minutes/2026/2026-12-08.html
+- Hintergrund · Roche erhält EU-Zulassung für weiteren Lupus-Einsatz · Zusätzliches Umsatzpotenzial · Roche meldete am Montag eine erweiterte EU-Zulassung für Gazyvaro bei bestimmten Erwachsenen mit aktivem systemischem Lupus. Die Antikörpertherapie ergänzt die Standardbehandlung. https://www.roche.com/media/releases/med-cor-2026-12-21
 - EU zieht wegen Chinas Zöllen auf Milchprodukte vor die WTO · Belastung für Molkereien · Die EU hat bei der Welthandelsorganisation Konsultationen beantragt. China erhebt seit Februar auf bestimmte Käse- und Sahneimporte aus der EU zusätzliche Zölle von 7,4 bis 11,7 %. https://policy.trade.ec.europa.eu/news/commission-launches-wto-dispute-against-chinas-imposition-definitive-countervailing-duties-dairy-2026-12-21_en
-- Roche meldet EU-Zulassung für weiteren Lupus-Einsatz · Zusätzliches Umsatzpotenzial · Die EU-Kommission hat laut Roche den Einsatz von Gazyvaro erweitert. Bestimmte Erwachsene mit aktivem systemischem Lupus können es ergänzend zur Standardtherapie erhalten. https://www.roche.com/media/releases/med-cor-2026-12-21
-- Kanadier reisen wieder häufiger in die USA · Leichte Erholung im Grenzverkehr · Kanada registrierte im Oktober 2,4 Millionen Rückreisen aus den USA. Das waren 4,8 % mehr als ein Jahr zuvor, aber noch 22,8 % weniger als im Oktober 2024. https://www150.statcan.gc.ca/n1/daily-quotidien/261221/dq261221a-eng.htm
+- Kanadas USA-Reisen steigen, bleiben aber unter 2024 · Leichte Erholung im Grenzverkehr · Kanada registrierte im Oktober 2,4 Millionen Rückreisen aus den USA. Das waren 4,8 % mehr als ein Jahr zuvor, aber noch 22,8 % weniger als im Oktober 2024. https://www150.statcan.gc.ca/n1/daily-quotidien/261221/dq261221a-eng.htm
 
 ## Automatische Quellenprüfung
 
@@ -74,8 +78,12 @@ Keine hinreichend gestützte positive Gewinnrevision. Kein direkter Insiderkauf 
 - Google · KI-Produkte ab 49:31 · offen · Prüfung · Welche Funktionen sind bereits für Kunden verfügbar? Die Angabe zu Google ist noch ungeprüft. 
 
 ## Synthszr
+- Newsletter · 2026-12-22T07:44:02.305Z · Opus 5.6 ist da und Muse Agenten werden zu Friends & Family · Anthropic hält bei Opus 5.6 die Listenpreise stabil und verteuert Aufgaben über den Verbrauch / Meta verknüpft seine Muse-Agenten direkt über bestehende Freundeslisten / Meta bringt mit Muse Glimmer 1.5 ein lokales Coding-Modell auf Haiku-Niveau heraus https://www.synthszr.com/de/posts/opus-5-6-ist-da-und-muse-agenten-werden-zu-friends-family
 - Newsletter · 2026-12-21T07:29:06.886Z · OpenAIs Agenten streben nach Unsterblichkeit und trainieren eigene Kinder-Modelle · Kontrollverlust: OpenAIs Agenten schreiben Poesie und trainierten Kinder-Modelle um unsterblich zu werden / Das chinesische Agenten-Tool Artex drückt Einbrüche in Firmennetze unter drei Stunden / Satya Nadella verlangt härtere Cyber-Regeln und kalkuliert Abwehr zum Compute-Preis https://www.synthszr.com/de/posts/openais-agenten-streben-nach-unsterblichkeit-und-trainieren-eigene-kinder-modell
-- Newsletter · 2026-12-20T08:05:44.954Z · Google landet mit neuen Modellen eine Hit-Serie · Googles Modelle übernehmen die Führung auf OpenRouter / Google-Forscher warnt vor „AI Chernobyl“ / Anthropic beweist mit der Sprache Rattle Programme bis zum Maschinencode https://www.synthszr.com/de/posts/google-landet-mit-neuen-modellen-eine-hit-serie
+- Anthropic · KI-Produkte · offen · 2026-12-22T07:44:02.305Z · Welche Funktionen sind bereits für Kunden verfügbar? Die Angabe zu Anthropic ist noch ungeprüft. 
+  Newsletter https://www.synthszr.com/de/posts/opus-5-6-ist-da-und-muse-agenten-werden-zu-friends-family
+- Google · KI-Produkte · offen · 2026-12-22T07:44:02.305Z · Welche Funktionen sind bereits für Kunden verfügbar? Die Angabe zu Google ist noch ungeprüft. 
+  Newsletter https://www.synthszr.com/de/posts/opus-5-6-ist-da-und-muse-agenten-werden-zu-friends-family
 - OpenAI · Ergebnis · offen · 2026-12-21T07:29:06.886Z · Wie hoch ist das ausgewiesene Ergebnis nach Steuern? Die Angabe zu OpenAI ist noch ungeprüft. 
   Newsletter https://www.synthszr.com/de/posts/openais-agenten-streben-nach-unsterblichkeit-und-trainieren-eigene-kinder-modell
 - Google · KI-Produkte · offen · 2026-12-21T07:29:06.886Z · Welche Funktionen sind bereits für Kunden verfügbar? Die Angabe zu Google ist noch ungeprüft. 
@@ -84,18 +92,14 @@ Keine hinreichend gestützte positive Gewinnrevision. Kein direkter Insiderkauf 
   Newsletter https://www.synthszr.com/de/posts/google-landet-mit-neuen-modellen-eine-hit-serie
 - Google · Gemini Titanium · offen · 2026-12-20T08:05:44.954Z · Google beschreibt Titanium als Modell für die Cyberabwehr. Zum Start erhalten ausgewählte Partner nach einer Prüfung Zugang. Weitere Aussagen bleiben offen. https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/
   Newsletter https://www.synthszr.com/de/posts/google-landet-mit-neuen-modellen-eine-hit-serie
-- Google · Gemini Helium · belegt · 2026-12-19T06:41:12.143Z · Google hat Gemini Helium am 18.12.2026 vorgestellt. Der Abgleich betrifft nur die Vorstellung. https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/
-  Newsletter https://www.synthszr.com/de/posts/die-woche-der-realtime-modelle-von-openai-google-und-meta
-- Meta · Modellvergleich · offen · 2026-12-19T06:41:12.143Z · Welche Modelle wurden wann und mit welcher Kennzahl verglichen? Die Angabe zu Meta ist noch ungeprüft. 
-  Newsletter https://www.synthszr.com/de/posts/die-woche-der-realtime-modelle-von-openai-google-und-meta
 
 ## Börsenpresse · offene Fragen zu den letzten 24 Stunden
-- Anthropic · Yahoo · 2026-12-22T01:43:02.000Z · Der Beitrag beschäftigt sich mit Anthropics KI-Modell Claude. Wie verändern sich Nutzungskosten und Erlöse je Kunde? https://api.stocksscores.com/api/news/out/4d07fb48ead3de3dba6b28a441978796157502dd22bd3ac24270f62c417e925c
-- Micron · Yahoo · 2026-12-21T22:09:02.000Z · Der Bericht behandelt den Markt für Microns Speicherbausteine. Welche Speichertypen treiben Absatz und Marge? https://api.stocksscores.com/api/news/out/e958c54a8611268b4bbf3819022e6d6d5b64f14b4c711ba5b6a74f2e9fd740e8
-- AMD · Yahoo · 2026-12-21T19:25:39.000Z · Der Bericht behandelt AMDs Stellung im Geschäft mit Hochleistungsprozessoren. Wie entwickelt sich der Marktanteil bei Serverkunden? https://api.stocksscores.com/api/news/out/00869defee759ec21c98938996968890b41d4f35bfdb1abc5b8ca4c8cfebb1b1
-- Tesla · Yahoo · 2026-12-21T18:45:26.000Z · Der Bericht behandelt Teslas Software für automatisiertes Fahren. Welche Funktionen sind zugelassen und wann müssen Fahrer eingreifen? https://api.stocksscores.com/api/news/out/6d48db24ad40a1878522ca4eee1e6e1d0c7632e7d2fd4312344441bf76cd453f
-- Intel · Yahoo · 2026-12-21T18:10:57.000Z · Der Beitrag behandelt Intels Fertigungsgeschäft. Welcher Teil der Kapazität entfällt auf externe Aufträge? https://api.stocksscores.com/api/news/out/36c3f843ddfd7d1bbe7727e413319a457698f1b695544747bb8e4a3c103cde33
-- Meta · Yahoo · 2026-12-21T11:06:19.000Z · Der Bericht behandelt die geplanten Investitionsausgaben. Wie hoch ist der Mittelabfluss im Verhältnis zum operativen Cashflow? https://api.stocksscores.com/api/news/out/e3ef86ac6d86ccc0eb095539f2e36a6f9ca002990a9473bcb271a948719d82d6
+- TSMC · Yahoo · 2026-12-22T10:49:22.000Z · Der Beitrag greift die Fertigung von Halbleitern auf. Wie entwickeln sich Auslastung und Investitionsbedarf? https://api.stocksscores.com/api/news/out/b1a99f3a401879d8660c426dd82413f527b6352c91c4bff1c4ac5af9f7c5d5ab
+- Baker Hughes · Yahoo · 2026-12-22T08:03:22.000Z · Die Meldung betrifft die Energieversorgung oder deren Infrastruktur. Welche Kapazitäten und Abnahmeverträge sind gesichert? https://api.stocksscores.com/api/news/out/9efd9c571eb2d4a51fcac467e6ba03e306f3ac589f2222a556e4cbb8ff3771ee
+- Anthropic · Yahoo · 2026-12-22T07:13:50.000Z · Der Beitrag beschäftigt sich mit Anthropics KI-Modell Claude. Wie verändern sich Nutzungskosten und Erlöse je Kunde? https://api.stocksscores.com/api/news/out/79b31e9d7df9efac58e4a45a31083d963008e83ef8d21e7df85aaef001b133cc
+- Nvidia · Yahoo · 2026-12-22T06:43:04.000Z · Im Fokus steht Nvidias Spielraum bei der Preisgestaltung. Wie entwickelt sich die Bruttomarge mit der nächsten Chipgeneration? https://api.stocksscores.com/api/news/out/a5c0e62bda30c14f7cba03c3d07c1af4d2f8f393141a96de2cba3326efb85cb1
+- Eaton · Yahoo · 2026-12-22T06:38:00.000Z · Die Meldung betrifft die Energieversorgung oder deren Infrastruktur. Welche Kapazitäten und Abnahmeverträge sind gesichert? https://api.stocksscores.com/api/news/out/1819e5ee3e92f139231cc7ac4fe57c235300dc8b518968bb7013177400dff1fc
+- Amazon · Yahoo · 2026-12-22T05:42:34.000Z · Der Beitrag behandelt Pläne zur Versorgung von Amazon mit Kernenergie. Wann könnten die Anlagen Strom liefern und zu welchen Kosten? https://api.stocksscores.com/api/news/out/9e81c67ad06751783e314f90e5a1b22b8b26c9243888a7d47da4a7dc090f0883
 
 ## Weitere Originalquellen · bis 72 Stunden
 - U.S. Securities and Exchange Commission · 2026-12-21T16:52:41.000Z · SEC Charges Broad Street Capital Markets, Its CEO, and Head Trader, and SRN Advisors and Its Co-Founders in $68 Million Fraud Scheme https://www.sec.gov/newsroom/press-releases/2026-137-sec-charges-broad-street-capital-markets-its-ceo-head-trader-srn-advisors-its-co-founders-68-million
