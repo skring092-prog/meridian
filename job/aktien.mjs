@@ -7,6 +7,22 @@ const money=n=>Number.isFinite(n)&&n>0&&n<1e7;
 const round=n=>Number.isFinite(n)?Number(n.toFixed(5)):null;
 const stamp=ms=>new Date(ms).toISOString();
 const source='https://stocksscores.com/posts/46/';
+// Weekly samples of the same trailing five-session average as the short chart.
+// Never draw across an unverified change of share basis or a gap in the series.
+export function horizon(rows){
+ const tail=rows.slice(-256);
+ if(tail.length<=67)return [];
+ for(let i=1;i<tail.length;i++){
+  const [day,p]=tail[i],[before,q]=tail[i-1];
+  if(!(p>0&&q>0)||!Number.isFinite(p/q)||Math.max(p/q,q/p)>1.45||
+   !(day>before)||Date.parse(day)-Date.parse(before)>7*86400000)return []
+ }
+ const points=[];
+ for(let i=tail.length-1;i>=4;i-=5){
+  points.unshift([tail[i][0],Number((tail.slice(i-4,i+1).reduce((a,r)=>a+r[1],0)/5).toFixed(3))])
+ }
+ return points
+}
 export function study(id,input,now){
  if(input?.symbol!==id||!coverage.includes(id))throw Error('Instrument');
  const x=input['1d'],ts=x?.timestamp,end=lastClose(now);
@@ -39,7 +55,7 @@ export function study(id,input,now){
   trend.push([rows[i][0],Number((rows.slice(i-4,i+1).reduce((a,r)=>a+r[1],0)/5).toFixed(3))]);
  }
  const metrics=Object.fromEntries(['low','high','stop','breakout','atr','sma','volume','ma50','ma200'].map(k=>[k,round(t[k])]));
- return {date,price,periods,trend,from:rows.at(-21)[0],length:rows.length,
+ return {date,price,periods,trend,horizon:horizon(rows),from:rows.at(-21)[0],length:rows.length,
   analysis:{...metrics,price,m:{rsi:round(t.m.rsi)},state:t.state,short:t.short,relative:null},
   fetchedAt:stamp(now),source:'StocksScores',url:source}
 }
@@ -48,7 +64,7 @@ export async function equities(now=Date.now(),old={},request=fetch){
  async function worker(){
   while(queue.length){
    const id=queue.shift(),prev=old?.[id];
-   if(prev?.date===close&&prev.source==='StocksScores'&&prev.analysis){stocks[id]=prev;continue}
+   if(prev?.date===close&&prev.source==='StocksScores'&&prev.analysis&&Array.isArray(prev.horizon)){stocks[id]=prev;continue}
    try{
     const res=await request('https://api.stocksscores.com/api/analysis/technical?symbol='+id+'&interval=1d&series=symbol&fields=ohlcv',
      {redirect:'error',credentials:'omit',signal:AbortSignal.timeout(10500)});
@@ -57,7 +73,7 @@ export async function equities(now=Date.now(),old={},request=fetch){
     if(raw.length>300000)throw Error('Größe');
     stocks[id]=study(id,JSON.parse(raw),now)
    }catch{
-    if(prev?.source==='StocksScores'&&prev?.analysis&&prev.date<=close)stocks[id]={...prev,stale:true};
+    if(prev?.source==='StocksScores'&&prev?.analysis&&prev.date<=close)stocks[id]=prev.date===close?prev:{...prev,stale:true};
    }
   }
  }
