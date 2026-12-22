@@ -49,6 +49,10 @@ jobs:
           PODCAST_PROBE: ${{ steps.podcast.outcome }}
           PODCAST_AUDIO: ${{ steps.speech.outcome }}
         run: node job/update.mjs
+      - name: Abgeschlossene Wochen und Monate ergänzen
+        continue-on-error: true
+        timeout-minutes: 8
+        run: node job/langfrist.mjs
       - name: Temporäres Transkript entfernen
         if: always()
         run: python3 -c 'from pathlib import Path; import os; (Path(os.environ["RUNNER_TEMP"]) / "folge.json").unlink(missing_ok=True)'
@@ -59,6 +63,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -- edition.json briefing.md
+          if [ -f chartbook.json ]; then git add -- chartbook.json; fi
           if ! git diff --cached --quiet; then
             git commit -m "Öffentliche Tagesausgabe $(date -u +%FT%RZ)"
             git -c credential.helper= -c 'credential.helper=!gh auth git-credential' fetch origin main

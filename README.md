@@ -41,3 +41,7 @@ Der eigenständige Lauf in [.github/workflows/financials.yml](.github/workflows/
 - Der Lauf schreibt nur die öffentliche Datei financials.json. Bei unveränderten Daten wird der Prüfzeitpunkt etwa alle sechs Stunden fortgeschrieben. Ein großflächiger Ausfall bricht die Ausgabe ab. Einzelfehler bleiben gekennzeichnet und werden erneut geprüft. Es werden keine Profile, Watchlists oder Depotinformationen übertragen.
 
 Tests mit `node --test tests/*.test.mjs` und Aktualisierung mit `node job/financials.mjs`.
+
+### Langfristcharts
+
+Der bestehende Tageslauf ergänzt mit job/langfrist.mjs die festen US-Titel um abgeschlossene Wochen und Monate aus der gleichen StocksScores-Quelle. chartbook.json enthält bis zu 290 Wochen und 120 Monate, Preise in Tausendsteln und relative Volumengewichte je Zeiteinheit. Erneute Abfragen nur bei Periodenwechsel oder fehlendem Stand. Nicht verfügbare Perioden werden nicht aufgefüllt. Der Browser blendet veraltete Reihen aus. Die Volumenverteilung im Chart ist über die Spanne jeder Kerze geschätzt. Die Markierungen der Nutzer bleiben je Browser lokal.
