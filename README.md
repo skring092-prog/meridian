@@ -29,3 +29,15 @@ Der geplante Cloud-Lauf verwendet öffentliche Daten und nachvollziehbare Regeln
 Die unabhängige redaktionelle Recherche kann zusätzliche Belege und Einordnungen beisteuern. Themen ohne tragfähige Grundlage bleiben offen. Erst die App gleicht die fertige Ausgabe mit lokal gespeicherten Interessen ab.
 
 Die Modultests laufen mit `node --test tests/*.test.mjs`.
+
+## Unternehmensberichte
+
+Der eigenständige Lauf in [.github/workflows/financials.yml](.github/workflows/financials.yml) prüft 71 fest definierte Börsennotierungen. Der öffentliche Standard-Runner läuft an US-Börsentagen im Zeitfenster der SEC dreimal stündlich, am europäischen Morgen stündlich und am Wochenende ergänzend. Geplante Starts können sich verzögern. Eine manuelle Wiederholung ist über Actions möglich. Das Skript benötigt Node 24, keine zusätzlichen Pakete und keine Zugangsdaten zu Marktdatenanbietern.
+
+- Die [SEC-Schnittstellen](https://www.sec.gov/search-filings/edgar-application-programming-interfaces) liefern Einreichungen und strukturierte Geschäftszahlen. Eine Ergebnismeldung in Formular 8-K, Abschnitt 2.02, wird als Vorabinformation vermerkt. Der Zahlenimport wartet auf den zugehörigen Quartals- oder Jahresabschluss. Änderungen werden über die Einreichungsnummer und die Periode erkannt.
+- Für zwölf Monate wird das letzte volle Geschäftsjahr um den kumulierten neuen Zwischenbericht ergänzt und der entsprechende Vorjahreszeitraum abgezogen. Berichte mit unklarer Aktienbasis, fehlender Historie oder abweichender Währung bleiben eingeschränkt. Bei Banken und Sonderfällen sind die angezeigten Kennzahlen einzeln zu interpretieren.
+- Für den historischen Vergleich dienen 20 US-Handelstage nach der damaligen Veröffentlichung. Gespeichert wird der Median der nicht dividendenbereinigten Schlusskurse von [StocksScores](https://stocksscores.com/posts/46/). Die aktuelle Kursbasis wird separat in der Anwendung ermittelt. Es gibt keine Speicherung ganzer Kursreihen.
+- Internationale Emittenten werden je nach Verfügbarkeit über SEC-Jahresabschlüsse, Quartalszahlen oder die Berichtsverzeichnisse der Unternehmen geprüft. Der Hinweis auf ein 6-K belegt nur eine Einreichung. Eine erkannte Berichtsperiode ohne Veröffentlichungsdatum erhält ein Erkennungsdatum. Bei nicht erreichbaren Quellen bleibt ein alter Stand erkennbar.
+- Der Lauf schreibt nur die öffentliche Datei financials.json. Bei unveränderten Daten wird der Prüfzeitpunkt etwa alle sechs Stunden fortgeschrieben. Ein großflächiger Ausfall bricht die Ausgabe ab. Einzelfehler bleiben gekennzeichnet und werden erneut geprüft. Es werden keine Profile, Watchlists oder Depotinformationen übertragen.
+
+Tests mit `node --test tests/*.test.mjs` und Aktualisierung mit `node job/financials.mjs`.
