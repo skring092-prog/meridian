@@ -1,4 +1,5 @@
 // Public US coverage is fixed. No user or storage input. Only the resulting study is cached.
+import {weekly} from './wochen.mjs';
 import {tradeStudy} from './technik.mjs';
 import {lastClose} from './kurse.mjs';
 const coverage='GOOGL ANT MSFT NET AAPL AMD AMZN NVDA META TSLA JPM ORCL LMT ADBE ALNY APP ARM AVGO BA BABA BIDU BKR CEG COIN COST CRM CRWD DELL DIS ETN GD HII HOOD IBM INTC JBL LLY MA MSTR MU NFLX NKE NOC NOW NVO PANW PLTR QCOM RTX SHOP STLD TSM UBER V VRT WMT WOLF'.split(' ');
@@ -37,7 +38,7 @@ export function study(id,input,now){
   // daily point is on the day's own basis. Older bars use regular OHLC.
   const [p,h,l,v]=[i===ts.length-1?x.adjclose[i]:x.close[i],x.high[i],x.low[i],x.volume[i]];
   if(![p,h,l].every(money)||p>h+.01||p<l-.01||l>h||date<=String(rows.at(-1)?.[0]||''))throw Error('Kurs');
-  rows.push([date,p,Math.max(h,p),Math.min(l,p),Number.isFinite(v)&&v>0?v:null]);
+  rows.push([date,p,Math.max(h,p),Math.min(l,p),Number.isFinite(v)&&v>0?v:null,x.open?.[i]]);
  }
  const [date,price]=rows.at(-1)||[];
  if(!date||date!==end||rows.length<21||lastClose(Date.parse(date)-1)!==rows.at(-2)[0])throw Error('Kein aktueller Abschluss');
@@ -55,7 +56,7 @@ export function study(id,input,now){
   trend.push([rows[i][0],Number((rows.slice(i-4,i+1).reduce((a,r)=>a+r[1],0)/5).toFixed(3))]);
  }
  const metrics=Object.fromEntries(['low','high','stop','breakout','atr','sma','volume','ma50','ma200'].map(k=>[k,round(t[k])]));
- return {date,price,periods,trend,horizon:horizon(rows),from:rows.at(-21)[0],length:rows.length,
+ return {date,price,periods,trend,horizon:horizon(rows),weekly:weekly(rows,lastClose),from:rows.at(-21)[0],length:rows.length,
   analysis:{...metrics,price,m:{rsi:round(t.m.rsi)},state:t.state,short:t.short,relative:null},
   fetchedAt:stamp(now),source:'StocksScores',url:source}
 }
@@ -64,7 +65,7 @@ export async function equities(now=Date.now(),old={},request=fetch){
  async function worker(){
   while(queue.length){
    const id=queue.shift(),prev=old?.[id];
-   if(prev?.date===close&&prev.source==='StocksScores'&&prev.analysis&&Array.isArray(prev.horizon)){stocks[id]=prev;continue}
+   if(prev?.date===close&&prev.source==='StocksScores'&&prev.analysis&&Array.isArray(prev.horizon)&&Object.hasOwn(prev,"weekly")){stocks[id]=prev;continue}
    try{
     const res=await request('https://api.stocksscores.com/api/analysis/technical?symbol='+id+'&interval=1d&series=symbol&fields=ohlcv',
      {redirect:'error',credentials:'omit',signal:AbortSignal.timeout(10500)});

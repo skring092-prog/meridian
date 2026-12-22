@@ -8,7 +8,7 @@ Quellen und Zuordnung stehen bei den Einträgen in edition.json. Kryptodaten und
 
 ## Aktien
 
-Für eine feste, von den Nutzern unabhängige Auswahl werden aus [StocksScores](https://stocksscores.com/posts/46/) je abgeschlossenem US-Handelstag Trend, Änderungen und technische Prüfzonen ermittelt. Es werden keine vollständigen OHLCV-Reihen gespeichert. Bei fehlenden Daten bleiben ältere Auswertungen als veraltet markiert. Themen aus der Börsenpresse beruhen auf einem automatischen Abgleich der Überschriften. Die verlinkten Texte wurden dadurch nicht redaktionell geprüft.
+Für eine feste, von den Nutzern unabhängige Auswahl werden aus [StocksScores](https://stocksscores.com/posts/46/) je abgeschlossenem US-Handelstag Trend, Änderungen und bis zu 52 abgeschlossene Wochenkerzen abgeleitet. Ab 26 Wochen markieren wir getrennte Tiefs, die eine Erholung zeigen und seitdem nicht per Wochenschluss unterschritten wurden. Beobachtungszonen dienen der vertieften Prüfung. Sie sind keine Kursziele. Es werden keine vollständigen OHLCV-Reihen gespeichert. Bei fehlenden Daten bleiben ältere Auswertungen als veraltet markiert. Themen aus der Börsenpresse beruhen auf einem automatischen Abgleich der Überschriften. Die verlinkten Texte wurden dadurch nicht redaktionell geprüft.
 
 ## Morgenbriefing
 
