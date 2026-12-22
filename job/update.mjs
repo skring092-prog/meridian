@@ -6,6 +6,7 @@ import {pressReview} from './boersenmeldungen.mjs';
 import {updateMarkets} from './kurse.mjs';
 import {montage,asMarkdown} from './kurzbrief.mjs';
 import {pruefen} from './faktencheck.mjs';
+import {research} from './research.mjs';
 const file=new URL('../edition.json',import.meta.url);
 const now=Date.now(),stamp=new Date(now).toISOString();
 let old={};
@@ -36,13 +37,11 @@ for(const [k,s] of Object.entries(sources)){
 const ordered=[...distinct.values()].sort((a,b)=>b.publishedAt.localeCompare(a.publishedAt));
 const briefs={};
 for(const [mode,order] of Object.entries({
- morning:['press','pod','china','ecb','fed','firmen','usa','google','msft','nvda','krypto','metalle','ruestung'],
  eu:['ecb','china','metalle','firmen','usa','ruestung','fed','krypto'],
  us:['press','fed','usa','nvda','msft','google','firmen','krypto','china']
 })){
  const lead=order.map(k=>ordered.find(x=>x.provider===k&&now-Date.parse(x.publishedAt)<2*86400000)).filter(Boolean);
- const current=synth.error?[]:synth.entries.filter(x=>now-Date.parse(x.publishedAt)<2*86400000).slice(0,1);
- briefs[mode]=[...new Set([...(mode==='morning'?current:[]),...lead,...ordered].map(x=>x.key))].slice(0,12)
+ briefs[mode]=[...new Set([...lead,...ordered].map(x=>x.key))].slice(0,12)
 }
 const issue={schema:1,stamp,live,briefs,sources,synth,markets};
 // The transcript is temporary. Only reviewed, explicitly selected fields may leave the runner.
@@ -82,6 +81,8 @@ try{
  const desk=JSON.parse(await readFile(new URL('../redaktion.json',import.meta.url),'utf8'));
  if(Array.isArray(desk.rows)&&desk.rows.length<=12&&Date.parse(desk.asOf)<=now&&now-Date.parse(desk.asOf)<7*86400000&&desk.rows.every(r=>r.provider==='desk'&&r.publishedAt===desk.asOf&&r.url?.startsWith('https://')))issue.desk=desk
 }catch{console.warn('Redaktion nicht verfügbar. Automatische Ausgabe bleibt aktiv.')}
+issue.research=await research(issue,old.research);
+briefs.morning=[...new Set([...issue.research.global.items.map(x=>x.key),...ordered.map(x=>x.key)].filter(Boolean))].slice(0,12);
 issue.shortBrief=montage(issue);
 const md=asMarkdown(issue);
 const body=JSON.stringify(issue);

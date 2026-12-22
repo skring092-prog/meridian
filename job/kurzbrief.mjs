@@ -38,6 +38,7 @@ export function montage(issue){
  else if(!audio)notices.push('Keine neue Folge in fünf Tagen.');
  else if(!podFact)notices.push('Folge verarbeitet. Keine zuordenbare Aussage.');
  if(!press.length)notices.push('Keine frischen Pressehinweise zu Aktien.');
+ if(issue.research) return {items:issue.research.global.items.slice(0,3).map(x=>({section:x.title,text:x.summary,status:x.evidence,date:x.date,url:x.url,source:x.source,type:'global'})),notices:[],recent};
  return {items,notices,recent}
 }
 export function asMarkdown(issue){
@@ -46,13 +47,32 @@ export function asMarkdown(issue){
   'Automatische Auswahl. Quelleninhalte sind unbestätigt, soweit ein konkreter Abgleich fehlt.','','## Kurzüberblick'];
  const add=(what,sentence,date,url)=>lines.push('- '+line(what,110)+' · '+line(date,85)+' · '+line(sentence,420)+' '+link(url));
  const berlin=new Intl.DateTimeFormat('sv-SE',{timeZone:'Europe/Berlin'});
+ const r=issue.research;
+ if(r){
+  lines.push('','### Global Markets');
+  for(const x of items)add(x.section,x.text,x.date,x.url);
+  if(!items.length)lines.push('Keine ausreichend belegte neue Hauptmeldung.');
+  for(const [name,v] of [['Market Intelligence',r.intelligence],['Opportunity Scout',r.scout],['Risk Manager',r.risk],['Gegenprüfung',r.check]]){
+   lines.push('','### '+name,line(v.summary,380));
+   for(const x of v.items.slice(0,3))add(x.title,(x.status||'')+' '+x.summary+' '+(x.counter||'')+' '+(x.next||''),x.date,x.url);
+   if(v.gaps.length)lines.push(line(v.gaps.join(' '),420))
+  }
+  lines.push('','### Nächste Termine · UTC');
+  for(const x of r.calendar.slice(0,5))add(x.title,x.source,x.date,x.url);
+  if(!r.calendar.length)lines.push('Keine bestätigten Termine im Kalender.');
+  lines.push('','### Auswahl der letzten sieben Tage',r.weekly.days+' erfasste Tage. '+r.weekly.chosen+' Schwerpunkte aus '+r.weekly.available+' Meldungen.');
+  for(const key of ['sector','region','publisher'])lines.push('- '+r.weekly.totals[key].slice(0,4).map(x=>line(x.label,50)+' ('+x.chosen+' aus '+x.available+')').join(' · '));
+  const m=r.weekly.missed;
+  if(m)add('Außerhalb der Auswahl',m.title,m.date,m.url);
+  lines.push('','## Quellenanhang')
+ }
  const desk=issue.desk;
  if(desk?.rows?.length&&berlin.format(Date.parse(desk.asOf))===berlin.format(Date.parse(issue.stamp))){
   lines.pop();lines.push('## Geprüfte Tagesanalyse · '+desk.asOf);
   for(const entry of desk.rows.slice(0,12))add(entry.title,entry.summary,entry.direction,entry.url);
   lines.push('','## Automatische Quellenprüfung')
  }
- for(const item of items)add(item.section+' · '+(item.status||'Pressehinweis'),item.text,item.date,item.url);
+ if(!r)for(const item of items)add(item.section+' · '+(item.status||'Pressehinweis'),item.text,item.date,item.url);
  for(const note of notices)lines.push('- '+note);
  const checks=(rows=[],chapters=[])=>{for(const x of rows.slice(0,8)){
   const mark=minute(x.start);

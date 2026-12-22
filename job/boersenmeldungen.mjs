@@ -18,10 +18,32 @@ const companies={
  ORCL:['Oracle',/\b(?:oracle|orcl)\b/i],
  MU:['Micron',/\bmicron\b/i],
  INTC:['Intel',/\b(?:intel|intc)\b/i],
- PLTR:['Palantir',/\b(?:palantir|pltr)\b/i]
+ PLTR:['Palantir',/\b(?:palantir|pltr)\b/i],
+ JPM:['JPMorgan',/\b(?:j\.?p\.?\s?morgan|jpmorgan chase)\b/i],
+ MA:['Mastercard',/\bmastercard\b/i],
+ NVO:['Novo Nordisk',/\bnovo nordisk\b/i],
+ LLY:['Eli Lilly',/\b(?:eli lilly|lilly and co)\b/i],
+ ALNY:['Alnylam',/\balnylam\b/i],
+ SAP:['SAP',/\bSAP\b/],
+ COST:['Costco',/\bcostco\b/i],
+ NKE:['Nike',/\bnike\b/i],
+ WMT:['Walmart',/\bwalmart\b/i],
+ BA:['Boeing',/\bboeing\b/i],
+ LMT:['Lockheed Martin',/\blockheed martin\b/i],
+ GD:['General Dynamics',/\bgeneral dynamics\b/i],
+ RTX:['RTX',/\b(?:RTX Corp|Raytheon|Pratt & Whitney)\b/i],
+ BKR:['Baker Hughes',/\bbaker hughes\b/i],
+ STLD:['Steel Dynamics',/\bsteel dynamics\b/i],
+ ETN:['Eaton',/\beaton\b/i],
+ CEG:['Constellation Energy',/\bconstellation energy\b/i],
+ BABA:['Alibaba',/\balibaba\b/i],
+ TSM:['TSMC',/\b(?:TSMC|taiwan semiconductor)\b/i],
+ UBER:['Uber',/\buber\b/i],
+ DIS:['Disney',/\bdisney\b/i],
+ NFLX:['Netflix',/\bnetflix\b/i]
 };
 const symbols=Object.keys(companies);
-const related={UBER:/\buber\b/i,NFLX:/\bnetflix\b/i,ARM:/\barm holdings\b/i,IBM:/\bibm\b/i};
+const related={ARM:/\barm holdings\b/i,IBM:/\bibm\b/i};
 const known=[...symbols,...Object.keys(related)];
 // Jeweils ein enges Thema, eine neutrale Inhaltsangabe und eine offene Prüffrage.
 // Ein Börsenkürzel im Feed allein ist kein Nachweis eines Unternehmensbezugs.
@@ -115,7 +137,26 @@ const topics={
   [/\b(?:pricing power|customers?|commercial)\b/i,'Kundengeschäft','Es geht um die Nachfrage nach Palantirs Software.','Wie viel wächst der Umsatz mit bestehenden Kunden?']
  ]
 };
+function branch(ids,rx,title,summary,question){
+ for(const id of ids.split(' '))(topics[id]??=[]).push([rx,title,summary,question])
+}
+branch('JPM',/\b(?:capital surcharge\w*|capital requirement\w*|stress tests?|capital buffers?)\b/i,'Kapitalanforderungen','Der Bericht behandelt die von der Bankenaufsicht verlangten Kapitalpuffer.','Wie verändert sich der Spielraum für Kreditvergabe und Ausschüttungen?');
+branch('JPM',/\b(?:bad loans?|loan losses|provisions?|credit losses|defaults?|delinquencies)\b/i,'Ausfallrisiken','Der Beitrag greift Risiken im Kreditgeschäft auf.','Steigen die tatsächlichen Ausfälle oder nur die Rückstellungen?');
+branch('MA',/\b(?:payment\w*|interchange|fees?|transactions?)\b/i,'Zahlungsverkehr','Es geht um das Volumen oder die Gebühren im Zahlungsverkehr.','Wie entwickeln sich Volumen und Marge je Transaktion?');
+branch('NVO LLY ALNY',/\b(?:FDA|approvals?|EMA|clinical trials?|phase [123]|drugs?|treatments?|trial results?)\b/i,'Medikamente und Zulassung','Im Fokus steht die Entwicklung oder Zulassung eines Präparats.','Sind klinische Ergebnisse, Zulassung und Erstattung bereits getrennt belegt?');
+branch('NVO LLY',/\b(?:GLP-?1|obesity|weight loss|diabetes)\b/i,'Stoffwechseltherapien','Die Meldung betrifft das Geschäft mit Stoffwechseltherapien.','Wie entwickeln sich Absatz und Erstattung nach Rabatten?');
+branch('SAP',/\b(?:cloud|ERP|software)\b/i,'Unternehmenssoftware','Der Beitrag greift das Geschäft mit Unternehmenssoftware auf.','Wie entwickeln sich wiederkehrende Umsätze und Auftragsbestand?');
+branch('COST NKE WMT BABA',/\b(?:same.store|comparable sales|sales|e.commerce|consumer spending|retail|shopping|holiday season|membership|inventories)\b/i,'Konsumnachfrage','Der Bericht behandelt die Nachfrage im Handel.','Was entfällt auf höhere Stückzahlen, was auf Preise und Rabatte?');
+branch('BA LMT GD RTX',/\b(?:pentagon|contracts?|orders?|defen[cs]e|weapons?|procurement|missiles?|fighter jets?)\b/i,'Aufträge und Beschaffung','Es geht um ein Beschaffungsvorhaben in der Luftfahrt oder Verteidigung.','Ist die Bestellung finanziert oder lediglich angekündigt?');
+branch('BA RTX',/\b(?:aircraft|airplanes?|engines?|deliveries|737|787|airliners?)\b/i,'Produktion in der Luftfahrt','Die Meldung betrifft das Flugzeuggeschäft.','Wie ändern sich Auslieferungstermine und erwartete Kosten?');
+branch('BKR CEG ETN',/\b(?:power|nuclear|electric\w*|grid|utilities|oil|gas|LNG|contracts?)\b/i,'Energie und Netze','Die Meldung betrifft die Energieversorgung oder deren Infrastruktur.','Welche Kapazitäten und Abnahmeverträge sind gesichert?');
+branch('STLD',/\b(?:steel|tariffs?|production|mills?|demand)\b/i,'Stahlmarkt','Der Beitrag behandelt die Bedingungen für die Stahlproduktion.','Wie verändern sich Auslastung und Marge je Tonne?');
+branch('TSM',/\b(?:chips?|foundry|fabs?|semiconductors?|production)\b/i,'Chipfertigung','Der Beitrag greift die Fertigung von Halbleitern auf.','Wie entwickeln sich Auslastung und Investitionsbedarf?');
+branch('UBER',/\b(?:autonomous|ride\w*|driver\w*|robotaxi\w*|delivery)\b/i,'Mobilität und Logistik','Der Beitrag behandelt das Geschäft mit Fahrten oder Lieferungen.','Wie profitabel ist eine zusätzliche Buchung?');
+branch('DIS NFLX',/\b(?:stream\w*|box office|cinema|subscriber\w*|advertising|film\w*)\b/i,'Unterhaltung und Streaming','Im Mittelpunkt steht das Geschäft mit Medieninhalten.','Trägt der zusätzliche Umsatz die Kosten für Inhalte?');
 const common=[
+ [/\b(?:earnings estimates?|earnings revisions?|eps estimates?|profit outlook|forecast\w*|profit warning)\b/i,'Gewinnerwartungen','Die Meldung greift Erwartungen zum Geschäftsergebnis auf.','Was wurde seit der letzten Unternehmensprognose tatsächlich geändert?'],
+ [/\b(?:insider buys?|insider purchases?|insider buying|insider trading)\b/i,'Insidertransaktionen','Es gibt einen Hinweis auf mögliche Insidertransaktionen.','Belegt eine Pflichtmeldung einen echten Kauf statt einer Zuteilung?'],
  [/\b(?:capex|capital spending|capital expenditure)\b/i,'Investitionsbudget','Der Bericht behandelt die geplanten Investitionsausgaben.','Wie hoch ist der Mittelabfluss im Verhältnis zum operativen Cashflow?'],
  [/\b(?:quarterly results|earnings report|revenue growth|guidance|q[1-4] earnings)\b/i,'Quartalszahlen und Ausblick','Es geht um Geschäftszahlen oder die Erwartungen an das nächste Quartal.','Welche Prognose nennt das Unternehmen selbst?'],
  [/\b(?:antitrust|lawsuit)\b/i,'Rechtliche Fragen','Der Beitrag greift rechtliche Fragen zum Geschäft des Unternehmens auf.','Welcher Verfahrensstand ist durch Behörden oder Gerichte bestätigt?']
