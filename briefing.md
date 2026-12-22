@@ -1,5 +1,5 @@
 # ECLIPTIC · Morgenbriefing
-Stand 2026-12-22T11:41:26.176Z (UTC). Veröffentlichungszeit je Quelle beachten.
+Stand 2026-12-22T12:58:56.423Z (UTC). Veröffentlichungszeit je Quelle beachten.
 Automatische Auswahl. Quelleninhalte sind unbestätigt, soweit ein konkreter Abgleich fehlt.
 
 ## Kurzüberblick
@@ -25,13 +25,14 @@ Keine hinreichend gestützte positive Gewinnrevision. Kein direkter Insiderkauf 
 0 von 4 Warnschwellen erreicht. Stand 17.12. · Stressindex -1,76 (unter dem historischen Mittel). Kreditrisiken tragen -0,73, Volatilität -0,23 Punkte bei.
 - Globaler Finanzstress · 2026-12-17 · Stressindex -1,76 (unter dem historischen Mittel). Kreditrisiken tragen -0,73, Volatilität -0,23 Punkte bei. Der Index läuft zwei Geschäftstage nach. Einzelne Märkte können stärker belastet sein. https://www.financialresearch.gov/financial-stress-index/
 - Zehnjährige US-Staatsanleihen · 2026-12-21 · Rendite 5,02 %, Tagesänderung +4 Basispunkte. Steigende Renditen können die Finanzierung verteuern. Auch stärkere Wachstumserwartungen können die Zinsen bewegen. https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve
-- Liquidität am US-Geldmarkt · 2026-12-18 · Besicherter Tageszins (SOFR) 4,18 %. Die mittlere Hälfte des Handelsvolumens lag innerhalb von 8 Basispunkten. Die Zinsspanne ist ein Hinweis auf Finanzierungsbedingungen. Zum Monatsende kann sie vorübergehend steigen. https://www.newyorkfed.org/markets/reference-rates/sofr
+- Liquidität am US-Geldmarkt · 2026-12-21 · Besicherter Tageszins (SOFR) 4,17 %. Die mittlere Hälfte des Handelsvolumens lag innerhalb von 8 Basispunkten. Die Zinsspanne ist ein Hinweis auf Finanzierungsbedingungen. Zum Monatsende kann sie vorübergehend steigen. https://www.newyorkfed.org/markets/reference-rates/sofr
 
 ### Gegenprüfung
 0 belegt · 9 offen · 0 abweichend. Letzte verfügbare Ausgaben.
 - Podcast · NVIDIA · Amazon · 2026-12-18T23:20:00.000Z · offen Gilt die lange Zahlungsfrist für Amazon? NVIDIA nennt für einzelne Kunden 90 Tage bis zu einem Jahr. Wer diese Konditionen erhält, bleibt im Bericht offen. https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm
 - Podcast · TikTok · EU-Bußgeld · 2026-12-18T23:20:00.000Z · offen Die EU-Kommission verhängte gegen TikTok wegen der Gestaltung der App ein Bußgeld von 1,91 Mrd. Euro. Die Höhe lässt sich der Passage nicht eindeutig zuordnen. https://digital-strategy.ec.europa.eu/en/news/commission-fines-tiktok-eur191-billion-breaching-digital-services-act
 - Podcast · NVIDIA · Chip-Exporte · 2026-12-18T23:20:00.000Z · offen Welche Produkte und Zielländer sind tatsächlich betroffen? Die Angabe zu NVIDIA ist noch ungeprüft. https://www.doppelgaenger.io/compute-now-pay-later-amazon-zahlt-nvidia-erst-in-1-624/
+Synthszr konnte nicht vollständig aktualisiert werden.
 
 ### Nächste Termine · UTC
 - USA · Bruttoinlandsprodukt · 2026-12-23T13:30:00.000Z · US Bureau of Economic Analysis https://www.bea.gov/news/schedule
@@ -94,12 +95,12 @@ Keine hinreichend gestützte positive Gewinnrevision. Kein direkter Insiderkauf 
   Newsletter https://www.synthszr.com/de/posts/google-landet-mit-neuen-modellen-eine-hit-serie
 
 ## Börsenpresse · offene Fragen zu den letzten 24 Stunden
+- Uber · Yahoo · 2026-12-22T11:30:10.000Z · Der Beitrag behandelt das Geschäft mit Fahrten oder Lieferungen. Wie profitabel ist eine zusätzliche Buchung? https://api.stocksscores.com/api/news/out/f73b20484df66697b36e6f3deb65a5dccdee3112005ae911ee49901d82bfa6a3
+- Nvidia · Yahoo · 2026-12-22T10:50:35.000Z · Der Bericht fragt, was die Ausgaben für KI-Infrastruktur für Nvidia bedeuten. Wie viel der geplanten Ausgaben entfällt auf Nvidia-Chips? https://api.stocksscores.com/api/news/out/070ef27beb309a87da9750496e73709b8a812a057494bc0beadd1d58917f62b8
 - TSMC · Yahoo · 2026-12-22T10:49:22.000Z · Der Beitrag greift die Fertigung von Halbleitern auf. Wie entwickeln sich Auslastung und Investitionsbedarf? https://api.stocksscores.com/api/news/out/b1a99f3a401879d8660c426dd82413f527b6352c91c4bff1c4ac5af9f7c5d5ab
 - Baker Hughes · Yahoo · 2026-12-22T08:03:22.000Z · Die Meldung betrifft die Energieversorgung oder deren Infrastruktur. Welche Kapazitäten und Abnahmeverträge sind gesichert? https://api.stocksscores.com/api/news/out/9efd9c571eb2d4a51fcac467e6ba03e306f3ac589f2222a556e4cbb8ff3771ee
 - Anthropic · Yahoo · 2026-12-22T07:13:50.000Z · Der Beitrag beschäftigt sich mit Anthropics KI-Modell Claude. Wie verändern sich Nutzungskosten und Erlöse je Kunde? https://api.stocksscores.com/api/news/out/79b31e9d7df9efac58e4a45a31083d963008e83ef8d21e7df85aaef001b133cc
-- Nvidia · Yahoo · 2026-12-22T06:43:04.000Z · Im Fokus steht Nvidias Spielraum bei der Preisgestaltung. Wie entwickelt sich die Bruttomarge mit der nächsten Chipgeneration? https://api.stocksscores.com/api/news/out/a5c0e62bda30c14f7cba03c3d07c1af4d2f8f393141a96de2cba3326efb85cb1
 - Eaton · Yahoo · 2026-12-22T06:38:00.000Z · Die Meldung betrifft die Energieversorgung oder deren Infrastruktur. Welche Kapazitäten und Abnahmeverträge sind gesichert? https://api.stocksscores.com/api/news/out/1819e5ee3e92f139231cc7ac4fe57c235300dc8b518968bb7013177400dff1fc
-- Amazon · Yahoo · 2026-12-22T05:42:34.000Z · Der Beitrag behandelt Pläne zur Versorgung von Amazon mit Kernenergie. Wann könnten die Anlagen Strom liefern und zu welchen Kosten? https://api.stocksscores.com/api/news/out/9e81c67ad06751783e314f90e5a1b22b8b26c9243888a7d47da4a7dc090f0883
 
 ## Weitere Originalquellen · bis 72 Stunden
 - U.S. Securities and Exchange Commission · 2026-12-21T16:52:41.000Z · SEC Charges Broad Street Capital Markets, Its CEO, and Head Trader, and SRN Advisors and Its Co-Founders in $68 Million Fraud Scheme https://www.sec.gov/newsroom/press-releases/2026-137-sec-charges-broad-street-capital-markets-its-ceo-head-trader-srn-advisors-its-co-founders-68-million
