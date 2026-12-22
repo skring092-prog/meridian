@@ -1,5 +1,5 @@
 # ECLIPTIC · Morgenbriefing
-Stand 2026-12-22T12:58:56.423Z (UTC). Veröffentlichungszeit je Quelle beachten.
+Stand 2026-12-22T19:23:35.921Z (UTC). Veröffentlichungszeit je Quelle beachten.
 Automatische Auswahl. Quelleninhalte sind unbestätigt, soweit ein konkreter Abgleich fehlt.
 
 ## Kurzüberblick
@@ -22,8 +22,8 @@ Keine belastbare ICI-Wochenschätzung verfügbar.
 Keine hinreichend gestützte positive Gewinnrevision. Kein direkter Insiderkauf in 30 Tagen identifiziert. 21 Einzelabrufe fehlgeschlagen. US-Börsenstichprobe. Datum des Nachtlaufs oder der Transaktion. Der Anbieter datiert Schätzungen nicht einzeln.
 
 ### Risk Manager
-0 von 4 Warnschwellen erreicht. Stand 17.12. · Stressindex -1,76 (unter dem historischen Mittel). Kreditrisiken tragen -0,73, Volatilität -0,23 Punkte bei.
-- Globaler Finanzstress · 2026-12-17 · Stressindex -1,76 (unter dem historischen Mittel). Kreditrisiken tragen -0,73, Volatilität -0,23 Punkte bei. Der Index läuft zwei Geschäftstage nach. Einzelne Märkte können stärker belastet sein. https://www.financialresearch.gov/financial-stress-index/
+0 von 4 Warnschwellen erreicht. Stand 18.12. · Stressindex -2,02 (unter dem historischen Mittel). Kreditrisiken tragen -0,75, Volatilität -0,44 Punkte bei.
+- Globaler Finanzstress · 2026-12-18 · Stressindex -2,02 (unter dem historischen Mittel). Kreditrisiken tragen -0,75, Volatilität -0,44 Punkte bei. Der Index läuft zwei Geschäftstage nach. Einzelne Märkte können stärker belastet sein. https://www.financialresearch.gov/financial-stress-index/
 - Zehnjährige US-Staatsanleihen · 2026-12-21 · Rendite 5,02 %, Tagesänderung +4 Basispunkte. Steigende Renditen können die Finanzierung verteuern. Auch stärkere Wachstumserwartungen können die Zinsen bewegen. https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve
 - Liquidität am US-Geldmarkt · 2026-12-21 · Besicherter Tageszins (SOFR) 4,17 %. Die mittlere Hälfte des Handelsvolumens lag innerhalb von 8 Basispunkten. Die Zinsspanne ist ein Hinweis auf Finanzierungsbedingungen. Zum Monatsende kann sie vorübergehend steigen. https://www.newyorkfed.org/markets/reference-rates/sofr
 
@@ -32,7 +32,6 @@ Keine hinreichend gestützte positive Gewinnrevision. Kein direkter Insiderkauf 
 - Podcast · NVIDIA · Amazon · 2026-12-18T23:20:00.000Z · offen Gilt die lange Zahlungsfrist für Amazon? NVIDIA nennt für einzelne Kunden 90 Tage bis zu einem Jahr. Wer diese Konditionen erhält, bleibt im Bericht offen. https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm
 - Podcast · TikTok · EU-Bußgeld · 2026-12-18T23:20:00.000Z · offen Die EU-Kommission verhängte gegen TikTok wegen der Gestaltung der App ein Bußgeld von 1,91 Mrd. Euro. Die Höhe lässt sich der Passage nicht eindeutig zuordnen. https://digital-strategy.ec.europa.eu/en/news/commission-fines-tiktok-eur191-billion-breaching-digital-services-act
 - Podcast · NVIDIA · Chip-Exporte · 2026-12-18T23:20:00.000Z · offen Welche Produkte und Zielländer sind tatsächlich betroffen? Die Angabe zu NVIDIA ist noch ungeprüft. https://www.doppelgaenger.io/compute-now-pay-later-amazon-zahlt-nvidia-erst-in-1-624/
-Synthszr konnte nicht vollständig aktualisiert werden.
 
 ### Nächste Termine · UTC
 - USA · Bruttoinlandsprodukt · 2026-12-23T13:30:00.000Z · US Bureau of Economic Analysis https://www.bea.gov/news/schedule
@@ -95,19 +94,20 @@ Synthszr konnte nicht vollständig aktualisiert werden.
   Newsletter https://www.synthszr.com/de/posts/google-landet-mit-neuen-modellen-eine-hit-serie
 
 ## Börsenpresse · offene Fragen zu den letzten 24 Stunden
-- Uber · Yahoo · 2026-12-22T11:30:10.000Z · Der Beitrag behandelt das Geschäft mit Fahrten oder Lieferungen. Wie profitabel ist eine zusätzliche Buchung? https://api.stocksscores.com/api/news/out/f73b20484df66697b36e6f3deb65a5dccdee3112005ae911ee49901d82bfa6a3
-- Nvidia · Yahoo · 2026-12-22T10:50:35.000Z · Der Bericht fragt, was die Ausgaben für KI-Infrastruktur für Nvidia bedeuten. Wie viel der geplanten Ausgaben entfällt auf Nvidia-Chips? https://api.stocksscores.com/api/news/out/070ef27beb309a87da9750496e73709b8a812a057494bc0beadd1d58917f62b8
-- TSMC · Yahoo · 2026-12-22T10:49:22.000Z · Der Beitrag greift die Fertigung von Halbleitern auf. Wie entwickeln sich Auslastung und Investitionsbedarf? https://api.stocksscores.com/api/news/out/b1a99f3a401879d8660c426dd82413f527b6352c91c4bff1c4ac5af9f7c5d5ab
-- Baker Hughes · Yahoo · 2026-12-22T08:03:22.000Z · Die Meldung betrifft die Energieversorgung oder deren Infrastruktur. Welche Kapazitäten und Abnahmeverträge sind gesichert? https://api.stocksscores.com/api/news/out/9efd9c571eb2d4a51fcac467e6ba03e306f3ac589f2222a556e4cbb8ff3771ee
-- Anthropic · Yahoo · 2026-12-22T07:13:50.000Z · Der Beitrag beschäftigt sich mit Anthropics KI-Modell Claude. Wie verändern sich Nutzungskosten und Erlöse je Kunde? https://api.stocksscores.com/api/news/out/79b31e9d7df9efac58e4a45a31083d963008e83ef8d21e7df85aaef001b133cc
-- Eaton · Yahoo · 2026-12-22T06:38:00.000Z · Die Meldung betrifft die Energieversorgung oder deren Infrastruktur. Welche Kapazitäten und Abnahmeverträge sind gesichert? https://api.stocksscores.com/api/news/out/1819e5ee3e92f139231cc7ac4fe57c235300dc8b518968bb7013177400dff1fc
+- Amazon · Yahoo · 2026-12-22T17:48:00.000Z · Der Beitrag behandelt Pläne zur Versorgung von Amazon mit Kernenergie. Wann könnten die Anlagen Strom liefern und zu welchen Kosten? https://api.stocksscores.com/api/news/out/f2f36682b57b06387fdb41b649947553d88719f76f46ed910ea2e742cb3e1ace
+- Nvidia · Yahoo · 2026-12-22T17:45:33.000Z · Der Beitrag behandelt mögliche Einschränkungen beim Vertrieb von Nvidia-Chips. Für welche Produkte sind Genehmigungen erforderlich? https://api.stocksscores.com/api/news/out/1b0c2176b50b6a8a4311f517f92e3b9bbb7d2994a7bced2adb6cc2fba6111dc4
+- Microsoft · Yahoo · 2026-12-22T17:19:00.000Z · Im Mittelpunkt steht der KI-Assistent von Microsoft. Wie viele Nutzer wechseln in kostenpflichtige Tarife? https://api.stocksscores.com/api/news/out/a463de2b3fe048b273b490ba73720d1a3a265bef1de5790b221063965e50b958
+- Meta · Yahoo · 2026-12-22T17:09:23.000Z · Der Beitrag greift rechtliche Fragen zum Geschäft des Unternehmens auf. Welcher Verfahrensstand ist durch Behörden oder Gerichte bestätigt? https://api.stocksscores.com/api/news/out/2bcf1226ba598eacd8153bd3e6c7a7332a3798de2f9515c5110fd428b06e6e23
+- AMD · Yahoo · 2026-12-22T17:00:13.000Z · Der Beitrag bringt AMD mit den Plänen von OpenAI in Verbindung. Welche Bestellungen sind bereits vertraglich vereinbart? https://api.stocksscores.com/api/news/out/8eff76acb36ad8d5576490a29ec8582c77b7a346634ed09e81a3b93e909a0f7b
+- Tesla · Yahoo · 2026-12-22T16:22:00.000Z · Im Fokus steht Teslas Geschäft mit autonomen Fahrten. Wie viele Fahrzeuge sind ohne Begleitpersonal im Einsatz? https://api.stocksscores.com/api/news/out/d7f8532aa8c717a71ec1cc3e902a44bbea463ce4a83930572424e9e015349bf8
 
 ## Weitere Originalquellen · bis 72 Stunden
 - U.S. Securities and Exchange Commission · 2026-12-21T16:52:41.000Z · SEC Charges Broad Street Capital Markets, Its CEO, and Head Trader, and SRN Advisors and Its Co-Founders in $68 Million Fraud Scheme https://www.sec.gov/newsroom/press-releases/2026-137-sec-charges-broad-street-capital-markets-its-ceo-head-trader-srn-advisors-its-co-founders-68-million
 - Federal Reserve · 2026-12-21T21:00:00.000Z · Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm
 - EZB · 2026-12-21T11:00:00.000Z · ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html
-- Google · 2026-12-21T17:00:00.000Z · Spot market shifts faster with Google Trends in Ask Advisor. https://blog.google/products/marketingplatform/analytics/google-trends-ask-advisor/
-- Cloudflare · 2026-12-21T14:00:00.000Z · Introducing global rate limiting https://blog.cloudflare.com/global-rate-limiting/
+- Google · 2026-12-22T16:00:00.000Z · GM is building its new in-car OnStar assistant with Google Cloud and Gemini https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gm-onstar-gemini-cadillac-lyriq/
+- Cloudflare · 2026-12-22T18:28:16.000Z · How we built UDP flood protection for Cloudflare Realtime https://blog.cloudflare.com/dos-protection-stun-turn/
 - Lockheed Martin · 2026-12-21T15:55:00.000Z · Lockheed Martin Welcomes Peruvian Delegation to Greenville F-16 Production Facility https://news.lockheedmartin.com/2026-12-21-Lockheed-Martin-Welcomes-Peruvian-Delegation-to-Greenville-F-16-Production-Facility
-- Kraken · 2026-12-21T00:00:00.000Z · Up to 13% APY staking GRAM, the native token of the TON network https://blog.kraken.com/product/staking/ton-gram-13-apy
+- The Silver Institute · 2026-12-22T15:10:22.000Z · Silver News December 2026 https://silverinstitute.org/silver-news-december-2026/
+- Kraken · 2026-12-22T00:00:00.000Z · First xPOs coming soon: Virgo and Abra https://blog.kraken.com/product/xstocks/first-xpos-coming-soon-virgo-and-abra
 - Meta · 2026-12-21T20:20:58.000Z · Muse Network: Connect Your Muses and Get More Done Together https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/
