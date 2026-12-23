@@ -1,5 +1,5 @@
 # ECLIPTIC · Morgenbriefing
-Stand 2026-12-23T11:32:38.360Z (UTC). Veröffentlichungszeit je Quelle beachten.
+Stand 2026-12-23T12:41:32.411Z (UTC). Veröffentlichungszeit je Quelle beachten.
 Automatische Auswahl. Quelleninhalte sind unbestätigt, soweit ein konkreter Abgleich fehlt.
 
 ## Kurzüberblick
@@ -32,6 +32,7 @@ Keine hinreichend gestützte positive Gewinnrevision. Kein direkter Insiderkauf 
 - Podcast · Anthropic · KI-Produkte · 2026-12-22T23:05:00.000Z · offen Welche Funktionen sind bereits für Kunden verfügbar? Die Angabe zu Anthropic ist noch ungeprüft. https://www.doppelgaenger.io/welcher-job-lohnt-sich-noch-wenn-ki-alles-625/
 - Podcast · Google · Werbung · 2026-12-22T23:05:00.000Z · offen Welche Werbeformate sind bereits verfügbar? Die Angabe zu Google ist noch ungeprüft. https://www.doppelgaenger.io/welcher-job-lohnt-sich-noch-wenn-ki-alles-625/
 - Podcast · Google · Ergebnis · 2026-12-22T23:05:00.000Z · offen Wie hoch ist das ausgewiesene Ergebnis nach Steuern? Die Angabe zu Google ist noch ungeprüft. https://www.doppelgaenger.io/welcher-job-lohnt-sich-noch-wenn-ki-alles-625/
+Synthszr konnte nicht vollständig aktualisiert werden.
 
 ### Nächste Termine · UTC
 - USA · Bruttoinlandsprodukt · 2026-12-23T13:30:00.000Z · US Bureau of Economic Analysis https://www.bea.gov/news/schedule
@@ -94,12 +95,12 @@ Keine hinreichend gestützte positive Gewinnrevision. Kein direkter Insiderkauf 
   Newsletter https://www.synthszr.com/de/posts/openais-agenten-streben-nach-unsterblichkeit-und-trainieren-eigene-kinder-modell
 
 ## Börsenpresse · offene Fragen zu den letzten 24 Stunden
-- Nvidia · ChartMill · 2026-12-23T00:51:08.000Z · Der Beitrag behandelt mögliche Einschränkungen beim Vertrieb von Nvidia-Chips. Für welche Produkte sind Genehmigungen erforderlich? https://api.stocksscores.com/api/news/out/db5ca95766ffb6dd627739353f31b71530b8140786fbc8b8b26e7a330c2f6914
-- Amazon · Yahoo · 2026-12-22T21:11:47.000Z · Der Beitrag behandelt Pläne zur Versorgung von Amazon mit Kernenergie. Wann könnten die Anlagen Strom liefern und zu welchen Kosten? https://api.stocksscores.com/api/news/out/772d04e272a7142286c3821887bce016b6324f13388d83427eaede14a02e074e
-- Micron · Yahoo · 2026-12-22T20:06:20.000Z · Der Bericht behandelt den Markt für Microns Speicherbausteine. Welche Speichertypen treiben Absatz und Marge? https://api.stocksscores.com/api/news/out/0131892f81597b0106b5cbe15366ddd1a042ce436345d42e1524fd5ea692ced9
-- Apple · Yahoo · 2026-12-22T17:57:29.000Z · Der Beitrag dreht sich um Apples Smartphonegeschäft. Wie entwickeln sich Absatz und Verkaufspreis je Gerät? https://api.stocksscores.com/api/news/out/be0d7264e3a5eb45964f7234f1174fd92a87443ed3e472bebb318dc5095e534f
-- AMD · Yahoo · 2026-12-22T17:00:13.000Z · Der Beitrag bringt AMD mit den Plänen von OpenAI in Verbindung. Welche Bestellungen sind bereits vertraglich vereinbart? https://api.stocksscores.com/api/news/out/8eff76acb36ad8d5576490a29ec8582c77b7a346634ed09e81a3b93e909a0f7b
-- Tesla · Yahoo · 2026-12-22T16:22:00.000Z · Im Fokus steht Teslas Geschäft mit autonomen Fahrten. Wie viele Fahrzeuge sind ohne Begleitpersonal im Einsatz? https://api.stocksscores.com/api/news/out/d7f8532aa8c717a71ec1cc3e902a44bbea463ce4a83930572424e9e015349bf8
+- Uber · Yahoo · 2026-12-23T11:41:47.000Z · Der Beitrag behandelt das Geschäft mit Fahrten oder Lieferungen. Wie profitabel ist eine zusätzliche Buchung? https://api.stocksscores.com/api/news/out/4c373761674c6847d708d12f0bb36e6f2951ff98bd849f9dc845ff1b342f5adb
+- Amazon · Yahoo · 2026-12-23T11:18:39.000Z · Der Beitrag behandelt Pläne zur Versorgung von Amazon mit Kernenergie. Wann könnten die Anlagen Strom liefern und zu welchen Kosten? https://api.stocksscores.com/api/news/out/03107aa87de674731dd9e2130357e22f09e068a4ebec51ae676baff5332aad6f
+- Alphabet · Yahoo · 2026-12-23T09:48:01.000Z · Im Mittelpunkt steht die Rolle von Waymo im Markt für autonome Fahrten. Wie viele bezahlte Fahrten sind je Fahrzeug möglich? https://api.stocksscores.com/api/news/out/b13b150fd9eb5500a3d63e8e76a293966d75c9587aa40a749e8b26f9a335b367
+- Palantir · Yahoo · 2026-12-23T09:10:54.000Z · Im Fokus steht Palantirs Geschäft mit öffentlichen Auftraggebern. Welche Mittel sind freigegeben und welche nur vorgesehen? https://api.stocksscores.com/api/news/out/f61553c5ff1ad8dee48cf4c5893f712f6e9bf3d58e54e3f92f9a0e5a68d7c82b
+- Microsoft · Yahoo · 2026-12-23T07:50:43.000Z · Im Mittelpunkt steht der KI-Assistent von Microsoft. Wie viele Nutzer wechseln in kostenpflichtige Tarife? https://api.stocksscores.com/api/news/out/8cda9d962d6a33b64ab65b1519665a70f221aa90d86f72589cc13f5e4c89638f
+- Micron · Yahoo · 2026-12-23T06:49:56.000Z · Es geht um die Verfügbarkeit von Speicherchips bei Micron. Welcher Teil der Produktion ist bereits vertraglich gebunden? https://api.stocksscores.com/api/news/out/9940f12a8d7c63bd6e45baf01b4d62580acba09d691c1895f803097bbb8b4f0c
 
 ## Weitere Originalquellen · bis 72 Stunden
 - U.S. Securities and Exchange Commission · 2026-12-21T16:52:41.000Z · SEC Charges Broad Street Capital Markets, Its CEO, and Head Trader, and SRN Advisors and Its Co-Founders in $68 Million Fraud Scheme https://www.sec.gov/newsroom/press-releases/2026-137-sec-charges-broad-street-capital-markets-its-ceo-head-trader-srn-advisors-its-co-founders-68-million
@@ -109,5 +110,5 @@ Keine hinreichend gestützte positive Gewinnrevision. Kein direkter Insiderkauf 
 - Cloudflare · 2026-12-22T20:50:57.000Z · Introducing Autonomous WAF: The attack is in the pattern https://blog.cloudflare.com/autonomous-waf/
 - Lockheed Martin · 2026-12-22T19:42:00.000Z · Navy’s MD-5 Control Station with Skunk Works® MDCX™ Provides Advanced C2 for MQ-25A Ferry Flight https://news.lockheedmartin.com/2026-12-22-Navys-MD-5-Control-Station-with-Skunk-Works-MDCX-Provides-Advanced-C2-for-MQ-25A-Ferry-Flight
 - The Silver Institute · 2026-12-22T15:10:22.000Z · Silver News December 2026 https://silverinstitute.org/silver-news-december-2026/
-- Kraken · 2026-12-22T00:00:00.000Z · WTIC is available for trading! https://blog.kraken.com/product/asset-listings/wtic-is-available-for-trading
+- Ethereum Foundation · 2026-12-23T00:00:00.000Z · EthBench: how well does AI understand Ethereum? https://blog.ethereum.org/en/2026/12/23/ethbench
 - Meta · 2026-12-21T20:20:58.000Z · Muse Network: Connect Your Muses and Get More Done Together https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/
