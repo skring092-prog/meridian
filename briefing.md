@@ -1,5 +1,5 @@
 # ECLIPTIC · Morgenbriefing
-Stand 2026-12-23T12:41:32.411Z (UTC). Veröffentlichungszeit je Quelle beachten.
+Stand 2026-12-23T19:03:28.045Z (UTC). Veröffentlichungszeit je Quelle beachten.
 Automatische Auswahl. Quelleninhalte sind unbestätigt, soweit ein konkreter Abgleich fehlt.
 
 ## Kurzüberblick
@@ -22,21 +22,19 @@ Keine belastbare ICI-Wochenschätzung verfügbar.
 Keine hinreichend gestützte positive Gewinnrevision. Kein direkter Insiderkauf in 30 Tagen identifiziert. 31 Einzelabrufe fehlgeschlagen. US-Börsenstichprobe. Datum des Nachtlaufs oder der Transaktion. Der Anbieter datiert Schätzungen nicht einzeln.
 
 ### Risk Manager
-0 von 4 Warnschwellen erreicht. Stand 18.12. · Stressindex -2,02 (unter dem historischen Mittel). Kreditrisiken tragen -0,75, Volatilität -0,44 Punkte bei.
-- Globaler Finanzstress · 2026-12-18 · Stressindex -2,02 (unter dem historischen Mittel). Kreditrisiken tragen -0,75, Volatilität -0,44 Punkte bei. Der Index läuft zwei Geschäftstage nach. Einzelne Märkte können stärker belastet sein. https://www.financialresearch.gov/financial-stress-index/
+0 von 4 Warnschwellen erreicht. Stand 21.12. · Stressindex -2,24 (unter dem historischen Mittel). Kreditrisiken tragen -0,77, Volatilität -0,62 Punkte bei.
+- Globaler Finanzstress · 2026-12-21 · Stressindex -2,24 (unter dem historischen Mittel). Kreditrisiken tragen -0,77, Volatilität -0,62 Punkte bei. Der Index läuft zwei Geschäftstage nach. Einzelne Märkte können stärker belastet sein. https://www.financialresearch.gov/financial-stress-index/
 - Zehnjährige US-Staatsanleihen · 2026-12-22 · Rendite 5,02 %, Tagesänderung 0 Basispunkte. Steigende Renditen können die Finanzierung verteuern. Auch stärkere Wachstumserwartungen können die Zinsen bewegen. https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve
-- Liquidität am US-Geldmarkt · 2026-12-21 · Besicherter Tageszins (SOFR) 4,17 %. Die mittlere Hälfte des Handelsvolumens lag innerhalb von 8 Basispunkten. Die Zinsspanne ist ein Hinweis auf Finanzierungsbedingungen. Zum Monatsende kann sie vorübergehend steigen. https://www.newyorkfed.org/markets/reference-rates/sofr
+- Liquidität am US-Geldmarkt · 2026-12-22 · Besicherter Tageszins (SOFR) 4,17 %. Die mittlere Hälfte des Handelsvolumens lag innerhalb von 8 Basispunkten. Die Zinsspanne ist ein Hinweis auf Finanzierungsbedingungen. Zum Monatsende kann sie vorübergehend steigen. https://www.newyorkfed.org/markets/reference-rates/sofr
 
 ### Gegenprüfung
 0 belegt · 9 offen · 0 abweichend. Letzte verfügbare Ausgaben.
 - Podcast · Anthropic · KI-Produkte · 2026-12-22T23:05:00.000Z · offen Welche Funktionen sind bereits für Kunden verfügbar? Die Angabe zu Anthropic ist noch ungeprüft. https://www.doppelgaenger.io/welcher-job-lohnt-sich-noch-wenn-ki-alles-625/
 - Podcast · Google · Werbung · 2026-12-22T23:05:00.000Z · offen Welche Werbeformate sind bereits verfügbar? Die Angabe zu Google ist noch ungeprüft. https://www.doppelgaenger.io/welcher-job-lohnt-sich-noch-wenn-ki-alles-625/
 - Podcast · Google · Ergebnis · 2026-12-22T23:05:00.000Z · offen Wie hoch ist das ausgewiesene Ergebnis nach Steuern? Die Angabe zu Google ist noch ungeprüft. https://www.doppelgaenger.io/welcher-job-lohnt-sich-noch-wenn-ki-alles-625/
-Synthszr konnte nicht vollständig aktualisiert werden.
 
 ### Nächste Termine · UTC
-- USA · Bruttoinlandsprodukt · 2026-12-23T13:30:00.000Z · US Bureau of Economic Analysis https://www.bea.gov/news/schedule
-- USA · Persönliche Einkommen, Konsum und PCE-Preise · 2026-12-23T13:30:00.000Z · US Bureau of Economic Analysis https://www.bea.gov/news/schedule
+Keine bestätigten Termine im Kalender.
 
 ### Auswahl der letzten sieben Tage
 2 erfasste Tage. 6 Schwerpunkte aus 41 Meldungen.
@@ -95,15 +93,15 @@ Synthszr konnte nicht vollständig aktualisiert werden.
   Newsletter https://www.synthszr.com/de/posts/openais-agenten-streben-nach-unsterblichkeit-und-trainieren-eigene-kinder-modell
 
 ## Börsenpresse · offene Fragen zu den letzten 24 Stunden
-- Uber · Yahoo · 2026-12-23T11:41:47.000Z · Der Beitrag behandelt das Geschäft mit Fahrten oder Lieferungen. Wie profitabel ist eine zusätzliche Buchung? https://api.stocksscores.com/api/news/out/4c373761674c6847d708d12f0bb36e6f2951ff98bd849f9dc845ff1b342f5adb
-- Amazon · Yahoo · 2026-12-23T11:18:39.000Z · Der Beitrag behandelt Pläne zur Versorgung von Amazon mit Kernenergie. Wann könnten die Anlagen Strom liefern und zu welchen Kosten? https://api.stocksscores.com/api/news/out/03107aa87de674731dd9e2130357e22f09e068a4ebec51ae676baff5332aad6f
-- Alphabet · Yahoo · 2026-12-23T09:48:01.000Z · Im Mittelpunkt steht die Rolle von Waymo im Markt für autonome Fahrten. Wie viele bezahlte Fahrten sind je Fahrzeug möglich? https://api.stocksscores.com/api/news/out/b13b150fd9eb5500a3d63e8e76a293966d75c9587aa40a749e8b26f9a335b367
-- Palantir · Yahoo · 2026-12-23T09:10:54.000Z · Im Fokus steht Palantirs Geschäft mit öffentlichen Auftraggebern. Welche Mittel sind freigegeben und welche nur vorgesehen? https://api.stocksscores.com/api/news/out/f61553c5ff1ad8dee48cf4c5893f712f6e9bf3d58e54e3f92f9a0e5a68d7c82b
-- Microsoft · Yahoo · 2026-12-23T07:50:43.000Z · Im Mittelpunkt steht der KI-Assistent von Microsoft. Wie viele Nutzer wechseln in kostenpflichtige Tarife? https://api.stocksscores.com/api/news/out/8cda9d962d6a33b64ab65b1519665a70f221aa90d86f72589cc13f5e4c89638f
-- Micron · Yahoo · 2026-12-23T06:49:56.000Z · Es geht um die Verfügbarkeit von Speicherchips bei Micron. Welcher Teil der Produktion ist bereits vertraglich gebunden? https://api.stocksscores.com/api/news/out/9940f12a8d7c63bd6e45baf01b4d62580acba09d691c1895f803097bbb8b4f0c
+- Eaton · Yahoo · 2026-12-23T17:42:36.000Z · Die Meldung betrifft die Energieversorgung oder deren Infrastruktur. Welche Kapazitäten und Abnahmeverträge sind gesichert? https://api.stocksscores.com/api/news/out/7ddd6f3df46db3de71ef61d195764f3b84f2247c23915e6607e0a224b4064250
+- Uber · Yahoo · 2026-12-23T17:07:07.000Z · Der Beitrag behandelt das Geschäft mit Fahrten oder Lieferungen. Wie profitabel ist eine zusätzliche Buchung? https://api.stocksscores.com/api/news/out/7787a9f4df07216a05dada4a1fe4682a0e8c31564a0185804d541ae8dcf7f76c
+- Meta · Yahoo · 2026-12-23T17:04:47.000Z · Der Bericht vergleicht Metas Position im Markt für vernetzte Brillen. Wie viele Geräte verkauft Meta an Endkunden? https://api.stocksscores.com/api/news/out/b1fa2106143f49181b7820da31888e6ed7a0ff4dc22a03ff66043fc986619a65
+- Tesla · Yahoo · 2026-12-23T16:39:52.000Z · Im Fokus steht Teslas Geschäft mit autonomen Fahrten. Wie viele Fahrzeuge sind ohne Begleitpersonal im Einsatz? https://api.stocksscores.com/api/news/out/597d94967fae10df8c1bf222d8902847f24de2e57a6f05b881559342a40520a8
+- Anthropic · Yahoo · 2026-12-23T16:22:28.000Z · Der Beitrag beschäftigt sich mit Anthropics KI-Modell Claude. Wie verändern sich Nutzungskosten und Erlöse je Kunde? https://api.stocksscores.com/api/news/out/452eaa5b0fe321d139c435a6876af20c35de02f77c340af6eace1c7dbdf16532
+- Boeing · Yahoo · 2026-12-23T15:55:00.000Z · Die Meldung betrifft das Flugzeuggeschäft. Wie ändern sich Auslieferungstermine und erwartete Kosten? https://api.stocksscores.com/api/news/out/484c495915034a54d2ddbd4a53b5bd0649fa3895028b1a81f59d94e4ab304c2d
 
 ## Weitere Originalquellen · bis 72 Stunden
-- U.S. Securities and Exchange Commission · 2026-12-21T16:52:41.000Z · SEC Charges Broad Street Capital Markets, Its CEO, and Head Trader, and SRN Advisors and Its Co-Founders in $68 Million Fraud Scheme https://www.sec.gov/newsroom/press-releases/2026-137-sec-charges-broad-street-capital-markets-its-ceo-head-trader-srn-advisors-its-co-founders-68-million
+- U.S. Bureau of Economic Analysis · 2026-12-23T13:30:00.000Z · Personal Income and Outlays, November 2026 https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026
 - Federal Reserve · 2026-12-21T21:00:00.000Z · Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm
 - EZB · 2026-12-21T11:00:00.000Z · ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html
 - Google · 2026-12-23T02:00:00.000Z · How we’re partnering with Japan’s creative community to build AI responsibly https://blog.google/company-news/inside-google/around-the-globe/google-asia/japan-creative-community-ai-responsible-2026/
