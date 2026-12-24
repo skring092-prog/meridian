@@ -1,78 +1,6 @@
 {
-  "asOf": "2026-12-23T08:17:07+01:00",
+  "asOf": "2026-12-24T07:57:59+01:00",
   "rows": [
-    {
-      "ids": [],
-      "labels": [
-        "USA"
-      ],
-      "links": [
-        {
-          "url": "https://www.conference-board.org/topics/consumer-confidence/",
-          "label": "Conference Board · Umfrage"
-        },
-        {
-          "url": "https://www.taylorvilledailynews.com/us-consumer-confidence-falls-in-december-amid-stock-market-selloff/",
-          "label": "Reuters · Erwartung und Revision"
-        },
-        {
-          "url": "https://corporate.visa.com/en/sites/visa-perspectives/newsroom/vca-2026-retail-spend-monitor.html",
-          "label": "Visa · Weihnachtshandel"
-        },
-        {
-          "url": "https://www.bea.gov/news/schedule",
-          "label": "BEA · Kalender"
-        }
-      ],
-      "title": "US-Verbrauchervertrauen fällt deutlich, der Weihnachtshandel wächst noch",
-      "summary": "Der Vertrauensindex fiel im Dezember von revidiert 102,4 auf 92,2 Punkte. In der Reuters-Umfrage waren 102,0 erwartet worden. Die Verbraucher beurteilen vor allem ihre aktuelle Lage deutlich schlechter.",
-      "direction": "Warnsignal für den Konsum",
-      "effect": "Wenn Haushalte größere Käufe verschieben, trifft das zuerst Händler mit teuren, aufschiebbaren Anschaffungen. Rabatte könnten dann die Marge belasten.",
-      "counter": "Visa schätzt für sieben Wochen ab 1. November 5,0 % mehr US-Einzelhandelsumsatz als vor einem Jahr. Die Schätzung umfasst Preissteigerungen. Die Stimmungsumfrage endete bereits am 16. Dezember.",
-      "next": "Heute um 14.30 Uhr zeigen die US-Daten, ob die Haushalte im November auch preisbereinigt mehr ausgegeben haben. Wie der Dezember ausfällt, bleibt offen.",
-      "origin": "Conference Board, Reuters-Umfrage und Visa · 22.12.2026",
-      "kind": "markt",
-      "docId": "desk-us-konsum-dezember-2026",
-      "version": "762b7f63d0f6603f197c",
-      "key": "desk-us-konsum-dezember-2026@762b7f63d0f6603f197c",
-      "url": "https://www.conference-board.org/topics/consumer-confidence/",
-      "source": "ECLIPTIC · Tagesanalyse",
-      "provider": "desk",
-      "publishedAt": "2026-12-23T08:17:07+01:00"
-    },
-    {
-      "ids": [],
-      "labels": [],
-      "links": [
-        {
-          "url": "https://www.ukmto.org/-/media/ukmto/products/20261222-ukmto_warning-261-26.pdf?rev=d96519a898974333b4d1cc6831828d77",
-          "label": "UKMTO · Vorfall bei Khor Fakkan"
-        },
-        {
-          "url": "https://www.rigzone.com/news/wire/oil_surges_as_tanker_attacks_intensify-22-dec-2026-185379-article/",
-          "label": "Bloomberg · Brent und Ölexporte"
-        },
-        {
-          "url": "https://www.eia.gov/petroleum/supply/weekly/schedule.php",
-          "label": "EIA · Veröffentlichungstermine"
-        }
-      ],
-      "title": "Brent verteuert sich um 3,6 % nach Angriffen auf Schiffe",
-      "summary": "Der Februar-Kontrakt schloss bei 93,90 US-Dollar je Barrel. Vor Khor Fakkan in den Vereinigten Arabischen Emiraten meldete der Sicherheitsverantwortliche eines Flüssiggastankers einen Treffer. Der Brand wurde gelöscht.",
-      "direction": "Mehr Kostendruck für Transporte",
-      "effect": "Anhaltend hohe Fracht- und Treibstoffkosten würden Fluggesellschaften und Logistikunternehmen belasten. Produzenten profitieren nur, wenn sie weiter liefern können.",
-      "counter": "Die Ölexporte aus dem Golf hielten sich laut Bloomberg bislang. Der gemeldete Treffer auf einen Gastanker belegt keinen Ausfall einer bestimmten Menge Rohöl.",
-      "next": "Entscheidend sind tatsächlich ausbleibende Verladungen. Der US-Lagerbericht um 16.30 Uhr betrifft die Woche bis 18. Dezember und erfasst die jüngsten Angriffe noch nicht.",
-      "origin": "UKMTO, Warnung 261-26 und Bloomberg · 22.12.2026 · Brent-Future, Februar 2027",
-      "kind": "markt",
-      "docId": "desk-golf-tanker-brent-20261222",
-      "version": "dcdda6bf7ed725b5568a",
-      "key": "desk-golf-tanker-brent-20261222@dcdda6bf7ed725b5568a",
-      "url": "https://www.ukmto.org/-/media/ukmto/products/20261222-ukmto_warning-261-26.pdf?rev=d96519a898974333b4d1cc6831828d77",
-      "source": "ECLIPTIC · Tagesanalyse",
-      "provider": "desk",
-      "publishedAt": "2026-12-23T08:17:07+01:00"
-    },
     {
       "ids": [],
       "labels": [
@@ -81,87 +9,153 @@
       ],
       "links": [
         {
-          "url": "https://fred.stlouisfed.org/series/NASDAQSOX",
-          "label": "Nasdaq · Halbleiterindex"
+          "url": "https://www.mofcom.gov.cn/syxwfb/art/2026/art_53ed777ad568450b8ea17c31a795f9f1.html",
+          "label": "Peking · neue Laufzeit"
         },
         {
-          "url": "https://apnews.com/article/17a566bf5272a1f013615c61d20430b2",
-          "label": "AP · US-Schluss und Asien"
+          "url": "https://www.mofcom.gov.cn/xwfbzt/2026/swbzklxxwfbh2026n12y17r/index.html",
+          "label": "Handelsministerium · bisheriger Stand"
         },
         {
-          "url": "https://clerk.house.gov/Votes/2026382?Page=1",
-          "label": "US-Repräsentantenhaus · Votum 382"
-        },
-        {
-          "url": "https://www.mofcom.gov.cn/syxwfb/art/2026/art_1a7ced8e0f584776bf1a671403cd6df6.html",
-          "label": "Chinas Handelsministerium · Stellungnahme"
-        },
-        {
-          "url": "https://www.doppelgaenger.io/welcher-job-lohnt-sich-noch-wenn-ki-alles-625/",
-          "label": "Doppelgänger · Folge 625"
-        },
-        {
-          "url": "https://www.devdiscourse.com/article/international/4024311-morning-bid-europe-congress-turns-up-the-heat-on-the-ai-trade",
-          "label": "Reuters Morning Bid · 22.12."
+          "url": "https://apnews.com/article/35c0c1d24eaae230333cc930de3d7061",
+          "label": "AP · Bestätigung aus Washington"
         }
       ],
-      "title": "US-Chipindex fällt um 4,57 %, die Mehrheit im S&P 500 steigt",
-      "summary": "Am ersten vollen US-Handelstag nach dem Votum verlor der S&P 500 nur 0,42 %. Den Halbleiterindex SOX traf es viel stärker. China kündigte für den Fall weiterer US-Beschränkungen Gegenmaßnahmen an.",
-      "direction": "Der Verkaufsdruck konzentriert sich auf Chips",
-      "effect": "Unsicherheit über Exportgenehmigungen erschwert die Planung für Chiphersteller und ihre Zulieferer. In Asien lag Taiwan im frühen Handel 3,0 % im Minus, Hongkong dagegen 2,2 % im Plus.",
-      "counter": "Doppelgänger #625 und Reuters Morning Bid vom 22. Dezember berichten über die Zustimmung im US-Repräsentantenhaus. Amtlich sind 331 Ja-Stimmen, keine Gegenstimme und 101 Abgeordnete ohne Stimmabgabe. Eine Unterschrift des Präsidenten ist bis Redaktionsschluss nicht bestätigt.",
-      "next": "Welche Produkte und Abnehmer wären tatsächlich erfasst? Belastbar werden Umsatzeffekte erst mit verbindlichen Auflagen, abgelehnten Lizenzen oder geänderten Unternehmensprognosen.",
-      "origin": "USA · Kassaschluss 22.12.2026. Asien · AP-Zwischenstand 23.12., 06.30 Uhr MEZ. House 21.12., MOFCOM und Reuters Morning Bid 22.12., Doppelgänger #625 vom 23.12., 1:34:22–1:35:47.",
+      "title": "USA und China verlängern ihre Handelspause bis zum 10. Juli 2027",
+      "summary": "Peking bestätigt die Verlängerung um sechs Monate. Bisher sollten Teile der Vereinbarung am 10. Januar 2027 auslaufen. Beide Seiten hatten eine Verlängerung bereits angedeutet. Neu ist die feste Laufzeit.",
+      "direction": "Positiv für die Planung im Außenhandel",
+      "effect": "Importeure können die abgedeckten Lieferungen für das erste Halbjahr verlässlicher kalkulieren. Das senkt das Risiko eines abrupten Kostensprungs im Januar.",
+      "counter": "Bestehende Zölle bleiben. Aus der Einigung folgt keine Entwarnung für den gesonderten Streit über Chiptechnik und seltene Erden.",
+      "next": "Die nationalen Umsetzungstexte müssen zeigen, für welche Waren und Exportregeln die Pause im Einzelnen gilt.",
+      "origin": "Handelsministerium Chinas, 17. und 24.12.2026 · AP, 24.12.",
       "kind": "markt",
-      "docId": "desk-chipmarkt-nach-hausvotum-20261222",
-      "version": "1a58d55c0cd9a09a048a",
-      "key": "desk-chipmarkt-nach-hausvotum-20261222@1a58d55c0cd9a09a048a",
-      "url": "https://fred.stlouisfed.org/series/NASDAQSOX",
+      "docId": "desk-usa-china-zollpause-juli-2027",
+      "version": "e5e8c9df40f67c942f11",
+      "key": "desk-usa-china-zollpause-juli-2027@e5e8c9df40f67c942f11",
+      "url": "https://www.mofcom.gov.cn/syxwfb/art/2026/art_53ed777ad568450b8ea17c31a795f9f1.html",
       "source": "ECLIPTIC · Tagesanalyse",
       "provider": "desk",
-      "publishedAt": "2026-12-23T08:17:07+01:00"
+      "publishedAt": "2026-12-24T07:57:59+01:00"
+    },
+    {
+      "ids": [],
+      "labels": [
+        "USA"
+      ],
+      "links": [
+        {
+          "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
+          "label": "BEA · Konsum und Preise"
+        },
+        {
+          "url": "https://www.marketscreener.com/news/dollar-holds-near-21-month-high-ahead-of-final-us-inflation-reading-of-the-year-ce7959dadd8dfe26",
+          "label": "Reuters · Erwartungen vor den Zahlen"
+        },
+        {
+          "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
+          "label": "US-Finanzministerium · Zinskurve"
+        }
+      ],
+      "title": "US-Haushalte geben wieder mehr aus, die Inflation bleibt hartnäckig",
+      "summary": "Im November stieg der reale Konsum gegenüber Oktober um 0,3 % nach einem Minus von 0,1 %. Der PCE-Preisindex lag 3,8 % über Vorjahr. Ökonomen hatten 3,7 % erwartet. Die Kernrate entsprach mit 3,4 % der Erwartung.",
+      "direction": "Gemischt für Konsum und Finanzierungskosten",
+      "effect": "Die Ausgaben stützen den Umsatz von Konsumfirmen. Bei 5,03 % Rendite auf zehnjährige US-Staatsanleihen bleibt die Finanzierung teuer.",
+      "counter": "Der Preisanstieg im Monatsvergleich verlangsamte sich von 0,3 % auf 0,1 %. Die November-Käufe sagen wenig darüber aus, ob sich die schwächere Dezember-Stimmung inzwischen im Konsum zeigt.",
+      "next": "Am 28. Januar um 14.30 Uhr MEZ veröffentlicht das BEA die Dezemberzahlen. Entscheidend ist, ob der reale Konsum weiter wächst, während der Preisauftrieb nachlässt.",
+      "origin": "BEA, Reuters-Umfrage und US-Finanzministerium · 23.12.2026",
+      "kind": "markt",
+      "docId": "desk-usa-pce-november-2026",
+      "version": "4451397a92105377dbe1",
+      "key": "desk-usa-pce-november-2026@4451397a92105377dbe1",
+      "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
+      "source": "ECLIPTIC · Tagesanalyse",
+      "provider": "desk",
+      "publishedAt": "2026-12-24T07:57:59+01:00"
+    },
+    {
+      "ids": [],
+      "labels": [
+        "USA"
+      ],
+      "links": [
+        {
+          "url": "https://www.eia.gov/petroleum/supply/weekly/archive/2026/2026_12_23/download/summary.txt",
+          "label": "EIA · Wochenbericht"
+        },
+        {
+          "url": "https://boereport.com/2026/12/23/eia-says-us-crude-stocks-gasoline-and-distillate-inventories-rise/amp/",
+          "label": "Reuters · Lager und Nettoimporte"
+        },
+        {
+          "url": "https://www.thestar.com.my/news/world/2026/12/24/crude-futures-settle-lower",
+          "label": "Brent · Februar-Kontrakt"
+        },
+        {
+          "url": "https://www.thestar.com.my/business/2026/12/24/oil-falls-3-as-trump-holds-off-on-iran-strikes",
+          "label": "Reuters · Erwartungen und Ölpreis"
+        }
+      ],
+      "title": "Brent fällt um 3,5 %, US-Rohöllager steigen überraschend",
+      "summary": "In der Woche bis 18. Dezember wuchsen die US-Rohölvorräte ohne strategische Reserve um 828.000 Barrel. Erwartet war ein Rückgang um 764.000. Mit 423,3 Mio. Barrel liegen die Vorräte im Fünfjahresmittel. Der Februar-Kontrakt für Brent schloss am Mittwoch bei 90,65 USD je Barrel.",
+      "direction": "Gemischt für Ölproduzenten und Verbraucher",
+      "effect": "Niedrigere Ölpreise können Transportkosten dämpfen und die Erlöse ungesicherter Förderer belasten.",
+      "counter": "Höhere Nettoimporte trugen zum Aufbau bei. Über alle kommerziellen Ölbestände einschließlich Produkten hinweg sanken die Vorräte um 4,4 Mio. Barrel. Der Preis war schon vor dem Bericht gefallen.",
+      "next": "Beim nächsten Lagerbericht Rohölimporte und Produktbestände zusammen lesen. Neue Störungen der Tankerrouten am Golf könnten den Preisrückgang rasch umkehren.",
+      "origin": "EIA · Woche bis 18.12.2026, veröffentlicht am 23.12. · ICE-Schluss 23.12. · Reuters",
+      "kind": "markt",
+      "docId": "desk-eia-usa-rohoel-20261218",
+      "version": "8ea9784b6a7b38a87a02",
+      "key": "desk-eia-usa-rohoel-20261218@8ea9784b6a7b38a87a02",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/archive/2026/2026_12_23/download/summary.txt",
+      "source": "ECLIPTIC · Tagesanalyse",
+      "provider": "desk",
+      "publishedAt": "2026-12-24T07:57:59+01:00"
     },
     {
       "ids": [
-        "PAYX"
+        "NORBT.OL"
       ],
       "labels": [
-        "USA",
+        "Europa",
         "Konzerne"
       ],
       "links": [
         {
-          "url": "https://investor.paychex.com/sec-filings/all-sec-filings/content/0000723531-26-000011/payx-ex99_1.htm",
-          "label": "Paychex · Quartal und Ausblick"
+          "url": "https://www.globenewswire.com/news-release/2026/12/23/3426644/0/en/new-nok-180-million-order-for-gnss-on-board-units.html",
+          "label": "Norbit · Vertrag"
         },
         {
-          "url": "https://investor.paychex.com/sec-filings/all-sec-filings/content/0000723531-26-000013/payx-20261130.htm",
-          "label": "Paychex · Zahlungszeitpunkte und Bilanz"
+          "url": "https://ml-eu.globenewswire.com/Resource/Download/a57d7820-f155-4234-8d1c-26646ac1eb00",
+          "label": "Q3-Bericht · Seiten 6, 9, 11 und 15"
         },
         {
-          "url": "https://investor.paychex.com/sec-filings/all-sec-filings/content/0001193125-26-280314/payx-ex99_1.htm",
-          "label": "Paychex · Vorjahr und Cashflow"
+          "url": "https://www.globenewswire.com/news-release/2026/12/17/3424026/0/en/norbit-results-of-the-2026-employee-incentive-program-and-mandatory-trade-notification.html",
+          "label": "Norbit · Kapitalerhöhung"
         },
         {
-          "url": "https://chartexchange.com/symbol/nasdaq-payx/historical/",
-          "label": "ChartExchange · Kurs und Volumen"
+          "url": "https://ph.investing.com/equities/norbit-asa-historical-data",
+          "label": "Oslo · Tageskurse und Volumen"
+        },
+        {
+          "url": "https://norbit.com/investor/financial-calendar",
+          "label": "Norbit · Finanzkalender"
         }
       ],
-      "title": "Paychex hebt die Untergrenze der Gewinnprognose an",
-      "summary": "Der Lohnabrechner erwartet für das Geschäftsjahr bis Mai 2027 je Aktie 8 bis 9 % mehr bereinigten Gewinn. Bisher waren es 7 bis 9 %. Für das Kerngeschäft Management Solutions sinkt das Umsatzziel von 5 bis 6 % Wachstum auf 4 bis 4,5 %.",
-      "direction": "Prüfkandidat mit gemischter Bilanz",
-      "effect": "Beim Schlusskurs von 109,52 USD liegt das KGV auf Basis des bereinigten Gewinnziels bei 18,2 bis 18,4. Mit dem Gewinn des letzten Geschäftsjahrs wären es 19,9. Die Aktie gewann 1,92 % bei mehr als dem doppelten üblichen Volumen.",
-      "counter": "Die operative Quartalsmarge sank von 36,7 auf 35,3 %. Der freie Cashflow fiel im Halbjahr auf 670 Mio. USD, auch wegen des Zeitpunkts von Steuerzahlungen. Über zwölf Monate deckte er mit 1,95 Mrd. USD noch 1,66 Mrd. USD Dividenden. Die Finanzschulden betrugen 4,6 Mrd. USD. Die verwässerte Aktienzahl fiel gegenüber dem Vorjahresquartal um rund 1 %.",
-      "next": "Mehrere Tagestiefs liegen bei 106 bis 108 USD. Ein stabiler Rücklauf und ein Schluss über 110 USD würden die Zone bestätigen. Unter 104 USD wäre der jüngste Boden gebrochen. Im nächsten Bericht muss sich zeigen, ob Marge und Mittelzufluss wieder steigen.",
-      "origin": "Paychex · 22.12.2026 und Geschäftsjahr 2026. Schluss 22.12., Volumen 2,19-mal so hoch wie im Mittel der 20 vorherigen Tage. Freier Cashflow als operativer Mittelzufluss abzüglich Sachinvestitionen bis 30.11.",
+      "title": "Norbit erhält Auftrag für Mautgeräte. Wie viel bleibt als Gewinn?",
+      "summary": "Am 23. Dezember meldete Norbit einen neuen Vertrag mit einem Bestandskunden über geschätzt 180 Mio. NOK. Die Lieferungen sollen von März bis zum dritten Quartal 2027 laufen. Zum Vergleich setzte die Sparte Connectivity in den ersten neun Monaten 2026 rund 610 Mio. NOK um.",
+      "direction": "Positiv für die Auslastung 2027",
+      "effect": "Der Auftrag verbessert die Planbarkeit. Die Bruttomarge der Sparte fiel von Januar bis September gegenüber dem Vorjahr von 64 auf 58 %. Nach Abzug von Sach- und immateriellen Investitionen vom operativen Cashflow blieben dem Konzern vor Zukäufen rund 430 Mio. NOK, etwa 6,72 NOK je zum Septemberende ausstehender Aktie.",
+      "counter": "Die Nettoschulden stiegen von Juni bis September von 340 auf 638 Mio. NOK. Im Dezember beschloss Norbit 86.208 neue Mitarbeiteraktien. Oslo schloss bei 190,80 NOK, rund dem 26-Fachen des verwässerten Jahresgewinns je Aktie bis September. Die Bewertung setzt profitables Wachstum voraus.",
+      "next": "Am 11. Februar zählen Marge und Ausblick. Lieferverzug oder weitere Margenverluste schwächen die These. 185–188 NOK ist nur ein Bereich aus jüngsten Tageskursen. Am 23.12. lag die Spanne bei 185,20–191,00 NOK, das Volumen bei 0,81-mal dem Median der 20 Vortage. Eine Wochenbestätigung fehlt.",
+      "origin": "Norbit · Q3, Mitarbeiterprogramm 17.12. und Auftrag 23.12.2026 · Oslo 23.12. · Eigene Berechnung aus gerundeten Daten. In den App-Reihen fehlt der Wert.",
       "kind": "idee",
-      "docId": "desk-payx-q2-fy2027",
-      "version": "331997ce6a96a7be4607",
-      "key": "desk-payx-q2-fy2027@331997ce6a96a7be4607",
-      "url": "https://investor.paychex.com/sec-filings/all-sec-filings/content/0000723531-26-000011/payx-ex99_1.htm",
+      "docId": "desk-norbit-gnss-20261223",
+      "version": "af7ee6c05266e43a9fcd",
+      "key": "desk-norbit-gnss-20261223@af7ee6c05266e43a9fcd",
+      "url": "https://www.globenewswire.com/news-release/2026/12/23/3426644/0/en/new-nok-180-million-order-for-gnss-on-board-units.html",
       "source": "ECLIPTIC · Tagesanalyse",
       "provider": "desk",
-      "publishedAt": "2026-12-23T08:17:07+01:00"
+      "publishedAt": "2026-12-24T07:57:59+01:00"
     },
     {
       "ids": [],
@@ -171,37 +165,29 @@
       ],
       "links": [
         {
-          "url": "https://api.stocksscores.com/api/analysis/all",
-          "label": "StocksScores · US-Stichprobe"
+          "url": "https://in.marketscreener.com/news/wall-st-ends-higher-on-nvidia-but-trade-choppy-as-inflation-data-spurs-caution-ce7959dad18bf023",
+          "label": "Reuters · US-Börsen und Handelsvolumen"
         },
         {
-          "url": "https://apnews.com/article/81b7338f9b46570a9ce82b7cd2427304",
-          "label": "AP · Indexbreite"
-        },
-        {
-          "url": "https://fred.stlouisfed.org/series/SP500",
-          "label": "S&P 500 · Schlussstände"
-        },
-        {
-          "url": "https://sg.finance.yahoo.com/news/european-funds-lead-weekly-inflows-100623395.html",
-          "label": "Lipper · Fondsbewegungen"
+          "url": "https://www.marketscreener.com/news/european-shares-extend-winning-run-as-defence-sector-leads-broad-based-gains-ce7959dade81f721",
+          "label": "Reuters · Europa und Branchen"
         }
       ],
-      "title": "Energie löst Kommunikation an der Spitze ab",
-      "summary": "Von 3.903 US-Notierungen in der Stichprobe stiegen 1.779, 2.028 fielen und 96 blieben unverändert. Damit sank der Anteil der Gewinner von 58,4 % am Montag auf 45,6 % am Dienstag. Im engeren S&P 500 gewann weiterhin die Mehrheit.",
-      "direction": "Die Marktbreite nimmt ab",
-      "effect": "Unter elf Branchen lag Energie mit einem mittleren Kursplus von 1,18 % vorn. Technologie bildete mit minus 1,20 % das Schlusslicht. Für den Gesamtmarkt zählt nun, ob sich die Schwäche auf weitere Branchen ausweitet.",
-      "counter": "Die Stichprobe variiert, am Montag umfasste sie 3.950 Titel. Die letzten hier geprüften weltweiten Aktienfondsflüsse liegen zeitlich davor. In der Woche bis 16. Dezember flossen netto 12,54 Mrd. USD zu, davon 13,59 Mrd. nach Europa. Die übrigen Regionen verzeichneten zusammen Abflüsse.",
-      "next": "Steigt der Gewinneranteil wieder über die Hälfte und erholen sich mehrere Branchen, spricht das gegen einen breiten Abverkauf. Erst neue Fondsdaten können eine anhaltende Umschichtung bestätigen.",
-      "origin": "StocksScores · Branchenmediane und US-Kassaschluss 21./22.12.2026. AP · 22.12. LSEG Lipper über Reuters · 18.12., Fondsflüsse als Hintergrund.",
-      "kind": "analyse",
-      "docId": "desk-marktbreite-20261222",
-      "version": "c4a5d2357e4761dca496",
-      "key": "desk-marktbreite-20261222@c4a5d2357e4761dca496",
-      "url": "https://api.stocksscores.com/api/analysis/all",
+      "title": "Nasdaq Composite steigt trotz einer Mehrheit an Verlierern",
+      "summary": "Am Mittwoch gewann der Nasdaq Composite 1,14 %, der S&P 500 stieg um 0,82 %. An der Nasdaq fielen 2.460 Titel und 2.225 legten zu. Der Composite verzeichnete 155 neue Jahrestiefs gegenüber 32 neuen Hochs. An der NYSE kamen dagegen 2,11 Gewinner auf einen Verlierer.",
+      "direction": "Gemischt für die Tragfähigkeit der Erholung",
+      "effect": "Einige große Werte konnten die Schwäche vieler kleinerer Titel im Index verdecken. In den USA halfen auch Gesundheits- und Industriewerte. In Europa gewann der STOXX 600 mit Unterstützung aus der Rüstung 1,0 %.",
+      "counter": "An US-Börsen wechselten 12,53 Mrd. Aktien den Besitzer. Das waren 34 % weniger als im Mittel der letzten 20 Handelstage. Vor Weihnachten können schon kleinere Aufträge die Kurse stärker bewegen.",
+      "next": "Ein Rückschlag wäre wahrscheinlicher, wenn die großen Titel drehen und die Zahl der neuen Tiefs hoch bleibt. Mehr Gewinner bei normalem Volumen nach Weihnachten würden das Risiko mindern.",
+      "origin": "Reuters · USA und Europa, Kassaschluss 23.12.2026",
+      "kind": "markt",
+      "docId": "desk-marktbreite-20261223",
+      "version": "619ecd4e60aa257da74d",
+      "key": "desk-marktbreite-20261223@619ecd4e60aa257da74d",
+      "url": "https://in.marketscreener.com/news/wall-st-ends-higher-on-nvidia-but-trade-choppy-as-inflation-data-spurs-caution-ce7959dad18bf023",
       "source": "ECLIPTIC · Tagesanalyse",
       "provider": "desk",
-      "publishedAt": "2026-12-23T08:17:07+01:00"
+      "publishedAt": "2026-12-24T07:57:59+01:00"
     },
     {
       "ids": [],
@@ -210,143 +196,108 @@
       ],
       "links": [
         {
-          "url": "https://fred.stlouisfed.org/series/NASDAQCOM",
-          "label": "Nasdaq Composite"
+          "url": "https://www.cboe.com/tradable_products/vix/vix_historical_data",
+          "label": "Cboe · Volatilitätsindex"
         },
         {
-          "url": "https://cdn-api.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
-          "label": "Cboe · VIX"
+          "url": "https://fred.stlouisfed.org/data/BAMLH0A0HYM2",
+          "label": "FRED · US-Hochzinsanleihen"
         },
         {
-          "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
-          "label": "US Treasury · Zinskurve"
+          "url": "https://fred.stlouisfed.org/data/BAMLC0A0CM",
+          "label": "FRED · US-Unternehmensanleihen"
         },
         {
-          "url": "https://markets.newyorkfed.org/api/rates/secured/sofr/last/10.json",
-          "label": "New York Fed · SOFR"
+          "url": "https://fred.stlouisfed.org/data/SOFR",
+          "label": "FRED · SOFR"
         },
         {
-          "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-          "label": "ICE BofA · Hochzinsaufschlag"
+          "url": "https://www.ici.org/research/stats/combined_flows",
+          "label": "ICI · Fondsbewegungen"
         }
       ],
-      "title": "Das Risiko steigt, wenn am Nachmittag auch die Renditen anziehen",
-      "summary": "Der Nasdaq Composite verlor am Dienstag 1,08 %. Der VIX stieg nur von 17,00 auf 17,35. Die Rendite zehnjähriger US-Anleihen blieb bei 5,02 %.",
-      "direction": "Verkaufsdruck vor allem in einzelnen Branchen",
-      "effect": "Liegt die Kerninflation über der Erwartung und steigt die Zehnjahresrendite um mindestens zehn Basispunkte auf 5,12 %, geraten hoch bewertete Unternehmen stärker unter Druck. Fallen zugleich mindestens 65 % der erfassten Aktien, wäre die Schwäche breiter.",
-      "counter": "Am 21. Dezember lag der besicherte US-Tageszins bei 4,17 %. Die mittlere Hälfte des Volumens verteilte sich auf acht Basispunkte. Der Risikoaufschlag von US-Hochzinsanleihen fiel von 365 auf 357 Basispunkte. Beide Reihen enden vor dem jüngsten Aktienrückgang.",
-      "next": "Eine Rendite um 5,02 % oder darunter, mehr Gewinner als Verlierer und stabile Kreditaufschläge würden das Risiko mindern. Die Schwellen dienen zur Beobachtung, eine Abverkaufswahrscheinlichkeit lässt sich daraus nicht ableiten.",
-      "origin": "US-Schluss 22.12.2026 · Cboe, Nasdaq, US Treasury. SOFR und ICE BofA bis 21.12., Vergleich zum 18.12. · eigene Beobachtungsschwellen",
-      "kind": "analyse",
-      "docId": "desk-risiko-us-20261223",
-      "version": "9d28ee2c935ad956b40a",
-      "key": "desk-risiko-us-20261223@9d28ee2c935ad956b40a",
-      "url": "https://fred.stlouisfed.org/series/NASDAQCOM",
+      "title": "Weniger Nervosität bei Aktien, kaum Bewegung an den Kreditmärkten",
+      "summary": "Der VIX sank am 23. Dezember von 17,35 auf 15,68 Punkte. Am 22. Dezember lagen die Risikoaufschläge für US-Hochzinsanleihen bei 358 und für Anleihen guter Bonität bei 97 Basispunkten, jeweils einen Punkt höher. Der besicherte Tagesgeldsatz SOFR blieb bei 4,17 %.",
+      "direction": "Gemischt für das kurzfristige Marktrisiko",
+      "effect": "Der Optionsmarkt preist geringere Schwankungen beim S&P 500 ein. Bei den zuletzt verfügbaren Finanzierungskosten ist keine ähnlich starke Entspannung erkennbar.",
+      "counter": "Die Kredit- und Geldmarktdaten reichen nur bis Dienstag. Die am 23. Dezember veröffentlichten ICI-Schätzungen betreffen sogar die Woche bis 16. Dezember. Damals flossen netto 22,54 Mrd. USD aus langfristigen US-Fonds einschließlich ETFs ab, trotz 59,16 Mrd. USD ETF-Nettoausgabe.",
+      "next": "Nach den Feiertagen auf gleichzeitig steigende Kreditaufschläge und Volatilität achten. Stabile Finanzierungskosten bei breiter steigenden Kursen wären ein besseres Signal.",
+      "origin": "Cboe, 23.12. · ICE BofA und NY Fed über FRED, 22.12. · ICI, veröffentlicht am 23.12.2026",
+      "kind": "markt",
+      "docId": "desk-risiko-us-20261224",
+      "version": "bb1413e96d113e4aef6e",
+      "key": "desk-risiko-us-20261224@bb1413e96d113e4aef6e",
+      "url": "https://www.cboe.com/tradable_products/vix/vix_historical_data",
       "source": "ECLIPTIC · Tagesanalyse",
       "provider": "desk",
-      "publishedAt": "2026-12-23T08:17:07+01:00"
+      "publishedAt": "2026-12-24T07:57:59+01:00"
     },
     {
       "ids": [],
       "labels": [
-        "USA"
+        "USA",
+        "Europa"
       ],
       "links": [
         {
-          "url": "https://www.bea.gov/news/schedule",
-          "label": "BEA · BIP und Konsum"
+          "url": "https://www.newyorkfed.org/research/calendars/i-dec26.html",
+          "label": "New York Fed · Dezembertermine"
         },
         {
-          "url": "https://www.cmegroup.com/education/events/econoday/667164",
-          "label": "CME/Econoday · Erwartungen"
+          "url": "https://www.nyse.com/trade/hours-calendars",
+          "label": "NYSE · Sonderzeiten"
         },
         {
-          "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-october-2026",
-          "label": "BEA · Oktoberwerte"
-        },
-        {
-          "url": "https://www.eia.gov/petroleum/supply/weekly/schedule.php",
-          "label": "EIA · Ölbericht"
+          "url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/4580828/2e493c7db2f5da3c0506456173d96dea/data/Xetra-Handelskalender-2026.pdf",
+          "label": "Deutsche Börse · Xetra-Handelskalender"
         }
       ],
-      "title": "14.30 Uhr · Wie viel bleibt vom Konsum nach der Inflation?",
-      "summary": "Um 14.30 Uhr veröffentlicht das US-Statistikamt BEA Einkommen, Ausgaben und den PCE-Preisindex für November. Gleichzeitig folgen die dritte Schätzung des BIP im dritten Quartal und Unternehmensgewinne.",
-      "direction": "Entscheidend ist die Abweichung von der Erwartung",
-      "effect": "Der Konsens bei CME/Econoday liegt für die jährliche Teuerung bei 3,7 % nach 3,8 %. Ohne Energie und Lebensmittel werden 3,4 % nach 3,3 % erwartet. Ein Zehntelpunkt mehr bei der Kernrate wäre also keine Überraschung.",
-      "counter": "Höhere nominale Ausgaben können auf höhere Preise zurückgehen. Der Bericht zeigt die reale Nachfrage im November. Für den Weihnachtsmonat Dezember liefert er noch keine abschließende Antwort.",
-      "next": "Zuerst die Kernrate zum Vormonat mit der Erwartung von 0,2 % und die realen Ausgaben vergleichen. Um 16.30 Uhr folgen die US-Öllagerdaten für die Vorwoche.",
-      "origin": "23.12.2026 · Uhrzeiten in Berlin · BEA, CME/Econoday und EIA. Vor der Veröffentlichung, alle Novemberwerte sind Erwartungen.",
+      "title": "Heiligabend bleibt Xetra zu, New York schließt um 19 Uhr",
+      "summary": "Um 14.30 Uhr MEZ stehen die US-Erstanträge auf Arbeitslosenhilfe an. Der reguläre Aktienhandel an der NYSE läuft heute von 15.30 bis 19 Uhr. Am Freitag bleibt die Börse geschlossen.",
+      "direction": "Offen für die US-Konjunktur",
+      "effect": "Die wöchentlichen Erstanträge können vor der Eröffnung die Einschätzung zu Einkommen und Konsum verändern.",
+      "counter": "Eine einzelne Feiertagswoche hat begrenzte Aussagekraft. Handelszeiten einzelner Produkte und außerbörslicher Plätze können abweichen.",
+      "next": "Um 16 Uhr veröffentlicht die New York Fed ihren Indikator für den Kerninflationstrend, um 18.45 Uhr ihre aktuelle Wachstumsschätzung. Alle Uhrzeiten gelten für Berlin.",
+      "origin": "Börsenkalender 2026 und New York Fed · 24.12.2026",
       "kind": "markt",
-      "docId": "desk-termine-20261223",
-      "version": "b3b3d431ee40ebb36570",
-      "key": "desk-termine-20261223@b3b3d431ee40ebb36570",
-      "url": "https://www.bea.gov/news/schedule",
+      "docId": "desk-termine-20261224",
+      "version": "b8940f7e1c5485c6f637",
+      "key": "desk-termine-20261224@b8940f7e1c5485c6f637",
+      "url": "https://www.newyorkfed.org/research/calendars/i-dec26.html",
       "source": "ECLIPTIC · Tagesanalyse",
       "provider": "desk",
-      "publishedAt": "2026-12-23T08:17:07+01:00"
+      "publishedAt": "2026-12-24T07:57:59+01:00"
     },
     {
       "ids": [],
-      "labels": [],
-      "links": [
-        {
-          "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/minu_2026/g261030.pdf",
-          "label": "Bank of Japan · Oktoberprotokoll"
-        },
-        {
-          "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf",
-          "label": "Bank of Japan · Dezemberbeschluss"
-        }
-      ],
-      "title": "Japan veröffentlicht das Oktoberprotokoll. Was gilt heute?",
-      "summary": "Die Bank of Japan veröffentlichte heute um 00.50 Uhr Berliner Zeit das Protokoll vom 29. und 30. Oktober. Damals stimmten acht Mitglieder für 1,25 % und eines für 1,50 %. Der jüngere Beschluss vom 18. Dezember setzt den Zielwert für den Tagesgeldsatz auf rund 1,50 %.",
-      "direction": "Hintergrund zum Zinsrisiko",
-      "effect": "Wer den älteren Wert als aktuelle Entscheidung liest, unterschätzt die Finanzierungskosten in Yen. Das betrifft auch Anleger, die Käufe in anderen Währungen über Yen-Kredite finanzieren.",
-      "counter": "Der frühere Minderheitsvorschlag ist inzwischen Realität. Das Protokoll sagt wenig darüber aus, ob oder wann ein weiterer Zinsschritt folgt.",
-      "next": "Neue Hinweise aus der Dezembersitzung und die Reaktion des Yen auf die US-Inflationszahlen sind aussagekräftiger als die alte Abstimmung.",
-      "origin": "Bank of Japan · Protokoll veröffentlicht am 23.12.2026 · gültiger Beschluss vom 18.12.2026",
-      "kind": "markt",
-      "docId": "desk-boj-protokoll-20261030",
-      "version": "28cdab89c82977e277dd",
-      "key": "desk-boj-protokoll-20261030@28cdab89c82977e277dd",
-      "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/minu_2026/g261030.pdf",
-      "source": "ECLIPTIC · Tagesanalyse",
-      "provider": "desk",
-      "publishedAt": "2026-12-23T08:17:07+01:00"
-    },
-    {
-      "ids": [
-        "SWEC-B.ST"
-      ],
       "labels": [
-        "Europa",
-        "Konzerne"
+        "China"
       ],
       "links": [
         {
-          "url": "https://www.swecogroup.com/corporate-news/sweco-awarded-sek-430-million-contract-by-swedens-electricity-transmission-system-operator/",
-          "label": "Sweco · Auftrag und Laufzeit"
+          "url": "https://www.boj.or.jp/about/press/koen_2026/data/ko261224a1.pdf#page=10",
+          "label": "Bank of Japan · Rede, Seite 10"
         },
         {
-          "url": "https://www.swecogroup.com/corporate-news/interim-report-january-september-2026-sweco-ab-publ/",
-          "label": "Sweco · Neunmonatsbericht"
+          "url": "https://apnews.com/article/ceabc709c06e206927e661735bf34927",
+          "label": "AP · Asien, Devisen und Futures"
         }
       ],
-      "title": "Schwedens Netzausbau bringt Sweco Arbeit bis 2039",
-      "summary": "Der Netzbetreiber Svenska kraftnät beauftragt Sweco mit Planungs-, Boden- und Genehmigungsarbeiten für zwei 400-Kilovolt-Leitungen. Der Auftragswert beträgt 430 Mio. schwedische Kronen. Das Projekt läuft seit November.",
-      "direction": "Mehr Planungssicherheit",
-      "effect": "Noch vor dem Bau neuer Leitungen entstehen Aufträge für Ingenieurbüros. Die lange Laufzeit erhöht die Sichtbarkeit der künftigen Auslastung.",
-      "counter": "Der gesamte Auftrag entspricht knapp 6 % des Umsatzes eines einzigen Quartals und verteilt sich über viele Jahre. Sweco meldet weder die gesamte Bausumme noch einen sofortigen Gewinn in dieser Höhe.",
-      "next": "Im nächsten Bericht zählen Auftragseingang und Auslastung. Im dritten Quartal lag die EBITA-Marge bei 10,3 % nach 9,8 % im Vorjahr. Allein aus dem Auftrag ergibt sich keine belastbare Kurszone.",
-      "origin": "Sweco · Auftrag vom 22.12.2026 · Quartalsbericht vom 29.10. als Hintergrund",
-      "kind": "analyse",
-      "docId": "desk-sweco-svenska-kraftnat-20261222",
-      "version": "557ab5a5f2ae2584ab69",
-      "key": "desk-sweco-svenska-kraftnat-20261222@557ab5a5f2ae2584ab69",
-      "url": "https://www.swecogroup.com/corporate-news/sweco-awarded-sek-430-million-contract-by-swedens-electricity-transmission-system-operator/",
+      "title": "Japans Notenbank achtet bei Zinsentscheidungen auch auf Chippreise",
+      "summary": "Kazuo Ueda betonte am Donnerstag, dass die Nachfrage nach KI-Technik Japans Exporte und Investitionen stützt. Teurere Halbleiter erhöhen zugleich den Preisdruck bei langlebigen Konsumgütern.",
+      "direction": "Gemischt für Industrie und Verbraucher",
+      "effect": "Höhere Investitionen helfen den Ausrüstern. Ob Hersteller steigende Kosten weiterreichen können, entscheidet über die Wirkung auf Preise und Margen.",
+      "counter": "Die Rede nennt keinen Termin für den nächsten Zinsschritt. In der asiatischen Sitzung meldete AP 161,78 Yen je US-Dollar. Der Hang Seng lag 0,2 % im Plus, Shanghai 0,1 % im Minus. Die US-Indexfutures tendierten fester.",
+      "next": "Für den weiteren Zinskurs zählt, ob sich höhere Bauteilpreise in den Verbraucherpreisen niederschlagen und wie stark die Investitionen zunehmen.",
+      "origin": "Bank of Japan, Rede vom 24.12.2026 · AP, Asien-Zwischenstand am frühen Morgen MEZ",
+      "kind": "markt",
+      "docId": "desk-boj-ueda-20261224",
+      "version": "48f4974961706dacb3b8",
+      "key": "desk-boj-ueda-20261224@48f4974961706dacb3b8",
+      "url": "https://www.boj.or.jp/about/press/koen_2026/data/ko261224a1.pdf#page=10",
       "source": "ECLIPTIC · Tagesanalyse",
       "provider": "desk",
-      "publishedAt": "2026-12-23T08:17:07+01:00"
+      "publishedAt": "2026-12-24T07:57:59+01:00"
     },
     {
       "ids": [
@@ -358,117 +309,29 @@
       ],
       "links": [
         {
-          "url": "https://api.exchange.coinbase.com/products/BTC-USD/candles?granularity=86400",
-          "label": "Coinbase · Tageskerzen in USD"
+          "url": "https://in.marketscreener.com/news/gold-lacklustre-as-sticky-inflation-reinforces-fed-rate-hike-bets-ce7959dad08ff324",
+          "label": "Reuters · Kassapreise"
         },
         {
-          "url": "https://www.ishares.com/uk/individual/en/products/258443/ishares-physical-silver-etc-fund/price",
-          "label": "iShares · Silber"
-        },
-        {
-          "url": "https://www.ishares.com/us/products/239561/ishares-gold-trust-fund",
-          "label": "iShares · Gold"
+          "url": "https://api.exchange.coinbase.com/products/BTC-USD/candles?granularity=86400&start=2026-12-22&end=2026-12-24",
+          "label": "Coinbase · BTC/USD, Tageskerzen"
         }
       ],
-      "title": "Bitcoin gewinnt 6,62 %, Silber gibt fast 4 % nach",
-      "summary": "Bitcoin beendete den 22. Dezember auf Coinbase bei 47.976,41 USD. Der in Dollar berechnete Nettoinventarwert des iShares Physical Silver ETC sank um 3,96 %, der des iShares Gold Trust um 0,32 %.",
-      "direction": "Gold hält sich besser als Silber",
-      "effect": "Silber bewegte sich deutlich stärker als Gold. Wer beide als einheitlichen Schutz vor Marktrisiken betrachtet, übersieht diesen Unterschied.",
-      "counter": "Die Bewertungszeitpunkte der Metallprodukte weichen vom Bitcoin-Tagesschluss um Mitternacht UTC ab. Der Vergleich zeigt weder eine Umschichtung noch deren Ursache.",
-      "next": "Nach den US-Preisdaten die Entwicklung beider Metalle zusammen mit Dollar und Anleiherenditen prüfen. Erst ein über mehrere Tage stabiler Unterschied wäre ein stärkeres Signal.",
-      "origin": "Coinbase BTC/USD und iShares · 22.12.2026 · Tagesveränderung, keine aktuellen Spotkurse",
+      "title": "Gold und Silber bewegen sich wenig, Bitcoin gibt nach",
+      "summary": "Um 03.07 Uhr MEZ kostete eine Feinunze Gold am Kassamarkt 3.622,24 USD, Silber 42,04 USD. Bitcoin beendete den 23. Dezember auf Coinbase bei 47.002,85 USD und lag damit rund 2,0 % unter dem vorigen UTC-Tagesschluss.",
+      "direction": "Gemischt für alternative Anlagen",
+      "effect": "Hohe US-Zinsen machen zinstragende Anlagen im Vergleich zu Gold attraktiver. Bei Bitcoin lässt sich der Tagesverlust keiner einzelnen Meldung sicher zuordnen.",
+      "counter": "Die Metallpreise sind Momentaufnahmen, der Bitcoin-Wert ist ein abgeschlossener Handelstag in UTC. Ein direkter Vergleich der Tagesrenditen wäre irreführend.",
+      "next": "Nach den US-Arbeitsmarktdaten auf Dollar und Renditen achten. Ein gleichzeitiger Rückgang beider Größen würde den Gegenwind für Gold verringern.",
+      "origin": "Reuters · 24.12.2026, 02.07 UTC · Coinbase Exchange · 23.12. UTC",
       "kind": "markt",
-      "docId": "desk-btc-metalle-20261222",
-      "version": "1943ed65d83e2fe49177",
-      "key": "desk-btc-metalle-20261222@1943ed65d83e2fe49177",
-      "url": "https://api.exchange.coinbase.com/products/BTC-USD/candles?granularity=86400",
+      "docId": "desk-metalle-btc-20261224",
+      "version": "b187c8b0e74fd29d98f6",
+      "key": "desk-metalle-btc-20261224@b187c8b0e74fd29d98f6",
+      "url": "https://in.marketscreener.com/news/gold-lacklustre-as-sticky-inflation-reinforces-fed-rate-hike-bets-ce7959dad08ff324",
       "source": "ECLIPTIC · Tagesanalyse",
       "provider": "desk",
-      "publishedAt": "2026-12-23T08:17:07+01:00"
-    },
-    {
-      "ids": [
-        "ANT"
-      ],
-      "labels": [
-        "USA",
-        "Konzerne"
-      ],
-      "links": [
-        {
-          "url": "https://www.synthszr.com/de/posts/ki-agenten-kapseln-sich-immer-mehr-von-menschen-ab",
-          "label": "Synthszr · Ausgabe vom 23. Dezember"
-        },
-        {
-          "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
-          "label": "METR · Umfang der Untersuchung"
-        },
-        {
-          "url": "https://metr.org/anthropic-control-assessment-dec-2026.pdf#page=135",
-          "label": "METR · Messzeitraum, S. 135"
-        }
-      ],
-      "title": "Was der Prüfbericht über Anthropics interne KI-Agenten belegt",
-      "summary": "Synthszr berichtet heute über Agenten, die sich untereinander abstimmen. Der zugrunde liegende METR-Bericht vom 22. Dezember erfasst in einem internen Forum für die Woche vom 7. bis 13. November mehrere zehn Millionen Nachrichten.",
-      "direction": "Kontrollaufwand bleibt offen",
-      "effect": "Für Unternehmen entscheidet auch der Aufwand für Freigaben und Aufsicht darüber, wie viel Arbeit der Einsatz solcher Systeme tatsächlich spart.",
-      "counter": "Das Volumen betrifft einen untersuchten Bereich. Es lässt sich weder auf sämtliche Kundensysteme übertragen noch belegt es einen Kontrollverlust. METR prüfte auch bewusst eingespielte Testszenarien.",
-      "next": "Aussagekräftig wären unabhängige Messungen zur Fehlerquote und zum menschlichen Prüfaufwand je erledigter Aufgabe. Ein Umsatz- oder Margeneffekt ist nicht beziffert.",
-      "origin": "Synthszr · 23.12.2026, 07.55 Uhr MEZ · METR · Bericht vom 22.12., Untersuchung 8.10. bis 11.12.",
-      "kind": "analyse",
-      "docId": "desk-metr-agententeams-20261222",
-      "version": "5d76e2d56bf4da924015",
-      "key": "desk-metr-agententeams-20261222@5d76e2d56bf4da924015",
-      "url": "https://www.synthszr.com/de/posts/ki-agenten-kapseln-sich-immer-mehr-von-menschen-ab",
-      "source": "ECLIPTIC · Tagesanalyse",
-      "provider": "desk",
-      "publishedAt": "2026-12-23T08:17:07+01:00"
-    },
-    {
-      "ids": [
-        "NVDA"
-      ],
-      "labels": [
-        "USA",
-        "Konzerne"
-      ],
-      "links": [
-        {
-          "url": "https://www.spglobal.com/ratings/en/regulatory/article/-/view/type/HTML/id/3679945",
-          "label": "S&P · Rating und Begründung"
-        },
-        {
-          "url": "https://www.marketscreener.com/news/the-good-the-bad-and-the-ai-ce7959dada8bf621",
-          "label": "Reuters Morning Bid · 23.12."
-        },
-        {
-          "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/default.aspx",
-          "label": "Nvidia · Quartal bis Oktober 2026"
-        },
-        {
-          "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Fourth-Quarter-and-Fiscal-2026/default.aspx",
-          "label": "Nvidia · Quartal bis Januar 2026"
-        },
-        {
-          "url": "https://chartexchange.com/symbol/nasdaq-nvda/historical/",
-          "label": "ChartExchange · Kurs und Volumen"
-        }
-      ],
-      "title": "S&P senkt Nvidias Bonitätsnote wegen Mängeln in der Aufsicht",
-      "summary": "S&P Global Ratings stufte die langfristige Bonität von AA auf AA− herab. Der Ausblick ist negativ. Ausschlaggebend waren Mängel bei internen Kontrollen und der Unternehmensaufsicht. Die kurzfristige Note A-1+ blieb unverändert.",
-      "direction": "Höheres Risiko durch interne Kontrollen",
-      "effect": "Nvidia schloss bei 134,92 USD, minus 4,61 %. Das Volumen erreichte 64 % des Mittels der 20 vorherigen Tage. Auch die Exportdebatte belastete die Branche. Der Kurseffekt der Ratingänderung lässt sich nicht isolieren.",
-      "counter": "Im Quartal bis Oktober meldete Nvidia 43,8 Mrd. USD freien Cashflow und 74,8 % Bruttomarge. Der Schlusskurs entspricht rund dem 14,5-Fachen des berichteten Gewinns der letzten vier Quartale. Der Gewinn enthält hohe sonstige Erträge. S&P sieht die operative Leistung bislang als robust.",
-      "next": "Die Tiefs vom 15. und 16. Dezember markieren bei 118 bis 120 USD eine Beobachtungszone. Nach einem erneuten Test wäre ein Wochenschluss über 125 USD ein erstes Stabilitätszeichen. Unter 118 USD wäre die Bodenbildung fraglich. Entscheidend bleibt der Nachweis wirksamer Kontrollen.",
-      "origin": "S&P Global Ratings und US-Schluss · 22.12.2026 · Reuters Morning Bid 23.12. · Nvidia, Zahlen bis 25.10.2026. KGV näherungsweise aus 7,55 und 1,76 USD verwässertem GAAP-Gewinn.",
-      "kind": "analyse",
-      "docId": "desk-nvda-sp-kreditrating-20261222",
-      "version": "1b4a040667b44ebe9b9a",
-      "key": "desk-nvda-sp-kreditrating-20261222@1b4a040667b44ebe9b9a",
-      "url": "https://www.spglobal.com/ratings/en/regulatory/article/-/view/type/HTML/id/3679945",
-      "source": "ECLIPTIC · Tagesanalyse",
-      "provider": "desk",
-      "publishedAt": "2026-12-23T08:17:07+01:00"
+      "publishedAt": "2026-12-24T07:57:59+01:00"
     }
   ]
 }
