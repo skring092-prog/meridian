@@ -1,5 +1,5 @@
 # ECLIPTIC · Morgenbriefing
-Stand 2026-12-24T11:34:12.109Z (UTC). Veröffentlichungszeit je Quelle beachten.
+Stand 2026-12-24T12:48:28.442Z (UTC). Veröffentlichungszeit je Quelle beachten.
 Automatische Auswahl. Quelleninhalte sind unbestätigt, soweit ein konkreter Abgleich fehlt.
 
 ## Kurzüberblick
@@ -32,6 +32,7 @@ Aktuelle Marktbreite fehlt.
 - Podcast · Anthropic · KI-Produkte · 2026-12-22T23:05:00.000Z · offen Welche Funktionen sind bereits für Kunden verfügbar? Die Angabe zu Anthropic ist noch ungeprüft. https://www.doppelgaenger.io/welcher-job-lohnt-sich-noch-wenn-ki-alles-625/
 - Podcast · Google · Werbung · 2026-12-22T23:05:00.000Z · offen Welche Werbeformate sind bereits verfügbar? Die Angabe zu Google ist noch ungeprüft. https://www.doppelgaenger.io/welcher-job-lohnt-sich-noch-wenn-ki-alles-625/
 - Podcast · Google · Ergebnis · 2026-12-22T23:05:00.000Z · offen Wie hoch ist das ausgewiesene Ergebnis nach Steuern? Die Angabe zu Google ist noch ungeprüft. https://www.doppelgaenger.io/welcher-job-lohnt-sich-noch-wenn-ki-alles-625/
+Synthszr konnte nicht vollständig aktualisiert werden.
 
 ### Nächste Termine · UTC
 Keine bestätigten Termine im Kalender.
@@ -90,15 +91,14 @@ Keine bestätigten Termine im Kalender.
   Newsletter https://www.synthszr.com/de/posts/opus-5-6-ist-da-und-muse-agenten-werden-zu-friends-family
 
 ## Börsenpresse · offene Fragen zu den letzten 24 Stunden
-- Alphabet · Yahoo · 2026-12-24T09:11:00.000Z · Der Beitrag greift die Arbeit an Googles KI-Modellen auf. Welche Funktionen nutzen Kunden regelmäßig gegen Bezahlung? https://api.stocksscores.com/api/news/out/338408b0afc0c732ea1f73a62d780b6a958a9a2357f45f5de54c3ae9da207d1b
-- AMD · Yahoo · 2026-12-24T08:11:53.000Z · Der Bericht behandelt AMDs Stellung im Geschäft mit Hochleistungsprozessoren. Wie entwickelt sich der Marktanteil bei Serverkunden? https://api.stocksscores.com/api/news/out/01e4d3cd136e5181cf56ec4f0556f5804ca25012af8b914865b32accea5e8434
+- Anthropic · Yahoo · 2026-12-24T11:55:00.000Z · Der Beitrag beschäftigt sich mit Anthropics KI-Modell Claude. Wie verändern sich Nutzungskosten und Erlöse je Kunde? https://api.stocksscores.com/api/news/out/5cd61c7f6a74e55f50c383cd3d01a9331051e33459f8d809d5b0278356589d9f
+- Meta · Yahoo · 2026-12-24T11:48:11.000Z · Der Bericht vergleicht Metas Position im Markt für vernetzte Brillen. Wie viele Geräte verkauft Meta an Endkunden? https://api.stocksscores.com/api/news/out/9605a4afc1b0c1abf868b24ef95971ceb2edfc8aa1ae7246640313b1a5af54bd
+- Alphabet · Yahoo · 2026-12-24T10:10:02.000Z · Im Mittelpunkt steht die Rolle von Waymo im Markt für autonome Fahrten. Wie viele bezahlte Fahrten sind je Fahrzeug möglich? https://api.stocksscores.com/api/news/out/d9ee340d9d87a723329c7823a505db3f29a4a541e3680f3b56757b8d1a91d382
 - Nvidia · Yahoo · 2026-12-24T04:14:33.000Z · Es geht um Geschäftszahlen oder die Erwartungen an das nächste Quartal. Welche Prognose nennt das Unternehmen selbst? https://api.stocksscores.com/api/news/out/eb58bb7914e8ea9b79231b59956bbb8387acf03d8af71e8f4e9885f0bcb23788
+- Tesla · Yahoo · 2026-12-23T23:39:20.000Z · Im Fokus steht Teslas Geschäft mit autonomen Fahrten. Wie viele Fahrzeuge sind ohne Begleitpersonal im Einsatz? https://api.stocksscores.com/api/news/out/14217db1c822bfcf808736a13a10aef9ce845a3f0386b478e004ca1140ac29b7
 - Lockheed Martin · Yahoo · 2026-12-23T21:11:48.000Z · Es geht um ein Beschaffungsvorhaben in der Luftfahrt oder Verteidigung. Ist die Bestellung finanziert oder lediglich angekündigt? https://api.stocksscores.com/api/news/out/3bb78f2d355610b5ab3d44546d37a2dd9bf61969a578aca61a93927980c65fb6
-- Apple · Yahoo · 2026-12-23T20:55:15.000Z · Der Beitrag dreht sich um Apples Smartphonegeschäft. Wie entwickeln sich Absatz und Verkaufspreis je Gerät? https://api.stocksscores.com/api/news/out/79d048c920e6a332ef206a03b826e8f445a601073d726bd82d9539ccd39921fc
-- Netflix · Yahoo · 2026-12-23T20:17:00.000Z · Im Mittelpunkt steht das Geschäft mit Medieninhalten. Trägt der zusätzliche Umsatz die Kosten für Inhalte? https://api.stocksscores.com/api/news/out/8d1cbf3a65d262e6966fa6b9a0e290d13ddc0d7d95905d2da24e6ca25391c8a1
 
 ## Weitere Originalquellen · bis 72 Stunden
-- National Bureau of Statistics of China · 2026-12-24T01:30:00.000Z · Market Prices of Important Means of Production in Circulation,December 11-20, 2026 https://www.stats.gov.cn/english/PressRelease/202612/t20261223_1966147.html
 - U.S. Bureau of Economic Analysis · 2026-12-23T13:30:00.000Z · Personal Income and Outlays, November 2026 https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026
 - Federal Reserve · 2026-12-21T21:00:00.000Z · Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm
 - EZB · 2026-12-24T07:00:00.000Z · Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html
