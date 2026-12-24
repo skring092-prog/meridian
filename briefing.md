@@ -1,13 +1,13 @@
 # ECLIPTIC · Morgenbriefing
-Stand 2026-12-24T00:26:16.663Z (UTC). Veröffentlichungszeit je Quelle beachten.
+Stand 2026-12-24T11:34:12.109Z (UTC). Veröffentlichungszeit je Quelle beachten.
 Automatische Auswahl. Quelleninhalte sind unbestätigt, soweit ein konkreter Abgleich fehlt.
 
 ## Kurzüberblick
 
 ### Global Markets
-- Result of the tenders of the People's Bank of China RMB Bills held on 23 December 2026 · 2026-12-23T15:59:59.000Z · Die Hongkonger Währungsbehörde nennt nur den Veröffentlichungstag. Die Angabe gilt für Hongkong. https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261223-3/
-- Trade with Côte d’Ivoire · 2026-12-23T15:41:16.000Z · Das Handelsministerium hat das Dokument aktualisiert. Der Eintrag belegt kein Inkrafttreten zum Meldedatum. https://www.gov.uk/guidance/summary-of-the-uk-cote-divoire-stepping-stone-economic-partnership-agreement
-- Auftragseingang im Bauhauptgewerbe im Oktober 2026: +1,1 % zum Vormonat · 2026-12-23T07:00:00.000Z · Der reale (preisbereinigte) Auftragseingang im Bauhauptgewerbe ist im Oktober 2026 gegenüber dem September 2026 kalender- und saisonbereinigt um 1,1 % gestiegen. https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_456_441.html
+- US-Haushalte geben wieder mehr aus, die Inflation bleibt hartnäckig · 2026-12-24T07:57:59+01:00 · Im November stieg der reale Konsum gegenüber Oktober um 0,3 % nach einem Minus von 0,1 %. Der PCE-Preisindex lag 3,8 % über Vorjahr. Ökonomen hatten 3,7 % erwartet. Die Kernrate entsprach mit 3,4 % der Erwartung. https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026
+- Japans Notenbank achtet bei Zinsentscheidungen auch auf Chippreise · 2026-12-24T07:57:59+01:00 · Kazuo Ueda betonte am Donnerstag, dass die Nachfrage nach KI-Technik Japans Exporte und Investitionen stützt. Teurere Halbleiter erhöhen zugleich den Preisdruck bei langlebigen Konsumgütern. https://www.boj.or.jp/about/press/koen_2026/data/ko261224a1.pdf#page=10
+- Brent fällt um 3,5 %, US-Rohöllager steigen überraschend · 2026-12-24T07:57:59+01:00 · In der Woche bis 18. Dezember wuchsen die US-Rohölvorräte ohne strategische Reserve um 828.000 Barrel. Erwartet war ein Rückgang um 764.000. Mit 423,3 Mio. Barrel liegen die Vorräte im Fünfjahresmittel. Der Februar-Kontrakt für Brent schloss am Mittwoch bei 90,65 USD je Barrel. https://www.eia.gov/petroleum/supply/weekly/archive/2026/2026_12_23/download/summary.txt
 
 ### Market Intelligence
 Keine aktuelle, ausreichend breite Stichprobe.
@@ -43,7 +43,18 @@ Keine bestätigten Termine im Kalender.
 - gov.uk (2 aus 7) · boj.or.jp (1 aus 3) · destatis.de (1 aus 2) · consilium.europa.eu (1 aus 1)
 - Außerhalb der Auswahl · 2026-12-23T15:39:40.000Z · Statutory guidance: Trade, aircraft and shipping sanctions, civil enforcement: guidance https://www.gov.uk/government/publications/trade-aircraft-and-shipping-sanctions-civil-enforcement-guidance
 
-## Quellenanhang
+## Geprüfte Tagesanalyse · 2026-12-24T07:57:59+01:00
+- USA und China verlängern ihre Handelspause bis zum 10. Juli 2027 · Positiv für die Planung im Außenhandel · Peking bestätigt die Verlängerung um sechs Monate. Bisher sollten Teile der Vereinbarung am 10. Januar 2027 auslaufen. Beide Seiten hatten eine Verlängerung bereits angedeutet. Neu ist die feste Laufzeit. https://www.mofcom.gov.cn/syxwfb/art/2026/art_53ed777ad568450b8ea17c31a795f9f1.html
+- US-Haushalte geben wieder mehr aus, die Inflation bleibt hartnäckig · Gemischt für Konsum und Finanzierungskosten · Im November stieg der reale Konsum gegenüber Oktober um 0,3 % nach einem Minus von 0,1 %. Der PCE-Preisindex lag 3,8 % über Vorjahr. Ökonomen hatten 3,7 % erwartet. Die Kernrate entsprach mit 3,4 % der Erwartung. https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026
+- Brent fällt um 3,5 %, US-Rohöllager steigen überraschend · Gemischt für Ölproduzenten und Verbraucher · In der Woche bis 18. Dezember wuchsen die US-Rohölvorräte ohne strategische Reserve um 828.000 Barrel. Erwartet war ein Rückgang um 764.000. Mit 423,3 Mio. Barrel liegen die Vorräte im Fünfjahresmittel. Der Februar-Kontrakt für Brent schloss am Mittwoch bei 90,65 USD je Barrel. https://www.eia.gov/petroleum/supply/weekly/archive/2026/2026_12_23/download/summary.txt
+- Norbit erhält Auftrag für Mautgeräte. Wie viel bleibt als Gewinn? · Positiv für die Auslastung 2027 · Am 23. Dezember meldete Norbit einen neuen Vertrag mit einem Bestandskunden über geschätzt 180 Mio. NOK. Die Lieferungen sollen von März bis zum dritten Quartal 2027 laufen. Zum Vergleich setzte die Sparte Connectivity in den ersten neun Monaten 2026 rund 610 Mio. NOK um. https://www.globenewswire.com/news-release/2026/12/23/3426644/0/en/new-nok-180-million-order-for-gnss-on-board-units.html
+- Nasdaq Composite steigt trotz einer Mehrheit an Verlierern · Gemischt für die Tragfähigkeit der Erholung · Am Mittwoch gewann der Nasdaq Composite 1,14 %, der S&P 500 stieg um 0,82 %. An der Nasdaq fielen 2.460 Titel und 2.225 legten zu. Der Composite verzeichnete 155 neue Jahrestiefs gegenüber 32 neuen Hochs. An der NYSE kamen dagegen 2,11 Gewinner auf einen Verlierer. https://in.marketscreener.com/news/wall-st-ends-higher-on-nvidia-but-trade-choppy-as-inflation-data-spurs-caution-ce7959dad18bf023
+- Weniger Nervosität bei Aktien, kaum Bewegung an den Kreditmärkten · Gemischt für das kurzfristige Marktrisiko · Der VIX sank am 23. Dezember von 17,35 auf 15,68 Punkte. Am 22. Dezember lagen die Risikoaufschläge für US-Hochzinsanleihen bei 358 und für Anleihen guter Bonität bei 97 Basispunkten, jeweils einen Punkt höher. Der besicherte Tagesgeldsatz SOFR blieb bei 4,17 %. https://www.cboe.com/tradable_products/vix/vix_historical_data
+- Heiligabend bleibt Xetra zu, New York schließt um 19 Uhr · Offen für die US-Konjunktur · Um 14.30 Uhr MEZ stehen die US-Erstanträge auf Arbeitslosenhilfe an. Der reguläre Aktienhandel an der NYSE läuft heute von 15.30 bis 19 Uhr. Am Freitag bleibt die Börse geschlossen. https://www.newyorkfed.org/research/calendars/i-dec26.html
+- Japans Notenbank achtet bei Zinsentscheidungen auch auf Chippreise · Gemischt für Industrie und Verbraucher · Kazuo Ueda betonte am Donnerstag, dass die Nachfrage nach KI-Technik Japans Exporte und Investitionen stützt. Teurere Halbleiter erhöhen zugleich den Preisdruck bei langlebigen Konsumgütern. https://www.boj.or.jp/about/press/koen_2026/data/ko261224a1.pdf#page=10
+- Gold und Silber bewegen sich wenig, Bitcoin gibt nach · Gemischt für alternative Anlagen · Um 03.07 Uhr MEZ kostete eine Feinunze Gold am Kassamarkt 3.622,24 USD, Silber 42,04 USD. Bitcoin beendete den 23. Dezember auf Coinbase bei 47.002,85 USD und lag damit rund 2,0 % unter dem vorigen UTC-Tagesschluss. https://in.marketscreener.com/news/gold-lacklustre-as-sticky-inflation-reinforces-fed-rate-hike-bets-ce7959dad08ff324
+
+## Automatische Quellenprüfung
 
 ## Letzte verarbeitete Folge · Doppelgänger
 - faster-whisper-small · 2026-12-22T23:05:00.000Z · Welcher Job lohnt sich noch, wenn KI alles kann? #625 https://www.doppelgaenger.io/welcher-job-lohnt-sich-noch-wenn-ki-alles-625/
@@ -63,8 +74,12 @@ Keine bestätigten Termine im Kalender.
 - NVIDIA · Chip-Exporte ab 94:27 · offen · Prüfung · Welche Produkte und Zielländer sind tatsächlich betroffen? Die Angabe zu NVIDIA ist noch ungeprüft. 
 
 ## Synthszr
+- Newsletter · 2026-12-24T07:21:07.565Z · Chipkriege: Xi Jinping setzt Trump unter massiven Druck · KI-Chips: Xi Jinping setzt Trump mit Seltene-Erden-Verbot unter Druck / OpenAI bereitet wegen 90 Milliarden Dollar Compute-Kosten seinen Börsengang vor / Jensen Huang trinkt mit PwC-Chef Paul Griggs auf offener Bühne Whiskey https://www.synthszr.com/de/posts/chipkriege-xi-jinping-setzt-trump-unter-massiven-druck
 - Newsletter · 2026-12-23T06:55:10.373Z · KI-Agenten kapseln sich immer mehr von Menschen ab · Google löscht ein internes Eingeständnis zum Klickschwund durch AI Overviews / Anthropics interne KI-Agenten kommunizieren vor allem untereinander / Mistral bündelt europäische Grundlagenforschung mit CERN und CNRS im Team Discovery https://www.synthszr.com/de/posts/ki-agenten-kapseln-sich-immer-mehr-von-menschen-ab
-- Newsletter · 2026-12-22T07:44:02.305Z · Opus 5.6 ist da und Muse Agenten werden zu Friends & Family · Anthropic hält bei Opus 5.6 die Listenpreise stabil und verteuert Aufgaben über den Verbrauch / Meta verknüpft seine Muse-Agenten direkt über bestehende Freundeslisten / Meta bringt mit Muse Glimmer 1.5 ein lokales Coding-Modell auf Haiku-Niveau heraus https://www.synthszr.com/de/posts/opus-5-6-ist-da-und-muse-agenten-werden-zu-friends-family
+- Google · KI-Produkte · offen · 2026-12-24T07:21:07.565Z · Welche Funktionen sind bereits für Kunden verfügbar? Die Angabe zu Google ist noch ungeprüft. 
+  Newsletter https://www.synthszr.com/de/posts/chipkriege-xi-jinping-setzt-trump-unter-massiven-druck
+- Anthropic · KI-Produkte · offen · 2026-12-24T07:21:07.565Z · Welche Funktionen sind bereits für Kunden verfügbar? Die Angabe zu Anthropic ist noch ungeprüft. 
+  Newsletter https://www.synthszr.com/de/posts/chipkriege-xi-jinping-setzt-trump-unter-massiven-druck
 - OpenAI · KI-Produkte · offen · 2026-12-23T06:55:10.373Z · Welche Funktionen sind bereits für Kunden verfügbar? Die Angabe zu OpenAI ist noch ungeprüft. 
   Newsletter https://www.synthszr.com/de/posts/ki-agenten-kapseln-sich-immer-mehr-von-menschen-ab
 - NVIDIA · Chip-Exporte · offen · 2026-12-23T06:55:10.373Z · Welche Produkte und Zielländer sind tatsächlich betroffen? Die Angabe zu NVIDIA ist noch ungeprüft. 
@@ -73,23 +88,20 @@ Keine bestätigten Termine im Kalender.
   Newsletter https://www.synthszr.com/de/posts/opus-5-6-ist-da-und-muse-agenten-werden-zu-friends-family
 - Google · KI-Produkte · offen · 2026-12-22T07:44:02.305Z · Welche Funktionen sind bereits für Kunden verfügbar? Die Angabe zu Google ist noch ungeprüft. 
   Newsletter https://www.synthszr.com/de/posts/opus-5-6-ist-da-und-muse-agenten-werden-zu-friends-family
-- OpenAI · Ergebnis · offen · 2026-12-21T07:29:06.886Z · Wie hoch ist das ausgewiesene Ergebnis nach Steuern? Die Angabe zu OpenAI ist noch ungeprüft. 
-  Newsletter https://www.synthszr.com/de/posts/openais-agenten-streben-nach-unsterblichkeit-und-trainieren-eigene-kinder-modell
-- Google · KI-Produkte · offen · 2026-12-21T07:29:06.886Z · Welche Funktionen sind bereits für Kunden verfügbar? Die Angabe zu Google ist noch ungeprüft. 
-  Newsletter https://www.synthszr.com/de/posts/openais-agenten-streben-nach-unsterblichkeit-und-trainieren-eigene-kinder-modell
 
 ## Börsenpresse · offene Fragen zu den letzten 24 Stunden
-- Alphabet · Yahoo · 2026-12-23T21:14:22.000Z · Im Mittelpunkt steht die Rolle von Waymo im Markt für autonome Fahrten. Wie viele bezahlte Fahrten sind je Fahrzeug möglich? https://api.stocksscores.com/api/news/out/0913de336a04ebde98dd82a01a2f03c6903c55361b83376ef48b7e5d09545f0e
+- Alphabet · Yahoo · 2026-12-24T09:11:00.000Z · Der Beitrag greift die Arbeit an Googles KI-Modellen auf. Welche Funktionen nutzen Kunden regelmäßig gegen Bezahlung? https://api.stocksscores.com/api/news/out/338408b0afc0c732ea1f73a62d780b6a958a9a2357f45f5de54c3ae9da207d1b
+- AMD · Yahoo · 2026-12-24T08:11:53.000Z · Der Bericht behandelt AMDs Stellung im Geschäft mit Hochleistungsprozessoren. Wie entwickelt sich der Marktanteil bei Serverkunden? https://api.stocksscores.com/api/news/out/01e4d3cd136e5181cf56ec4f0556f5804ca25012af8b914865b32accea5e8434
+- Nvidia · Yahoo · 2026-12-24T04:14:33.000Z · Es geht um Geschäftszahlen oder die Erwartungen an das nächste Quartal. Welche Prognose nennt das Unternehmen selbst? https://api.stocksscores.com/api/news/out/eb58bb7914e8ea9b79231b59956bbb8387acf03d8af71e8f4e9885f0bcb23788
 - Lockheed Martin · Yahoo · 2026-12-23T21:11:48.000Z · Es geht um ein Beschaffungsvorhaben in der Luftfahrt oder Verteidigung. Ist die Bestellung finanziert oder lediglich angekündigt? https://api.stocksscores.com/api/news/out/3bb78f2d355610b5ab3d44546d37a2dd9bf61969a578aca61a93927980c65fb6
 - Apple · Yahoo · 2026-12-23T20:55:15.000Z · Der Beitrag dreht sich um Apples Smartphonegeschäft. Wie entwickeln sich Absatz und Verkaufspreis je Gerät? https://api.stocksscores.com/api/news/out/79d048c920e6a332ef206a03b826e8f445a601073d726bd82d9539ccd39921fc
-- TSMC · Yahoo · 2026-12-23T20:33:54.000Z · Die Meldung greift Erwartungen zum Geschäftsergebnis auf. Was wurde seit der letzten Unternehmensprognose tatsächlich geändert? https://api.stocksscores.com/api/news/out/8ee0b228204caa442703a2e66de27f335d5ad2e19919851b2de0feea6bfd6c49
 - Netflix · Yahoo · 2026-12-23T20:17:00.000Z · Im Mittelpunkt steht das Geschäft mit Medieninhalten. Trägt der zusätzliche Umsatz die Kosten für Inhalte? https://api.stocksscores.com/api/news/out/8d1cbf3a65d262e6966fa6b9a0e290d13ddc0d7d95905d2da24e6ca25391c8a1
-- Tesla · Yahoo · 2026-12-23T18:39:33.000Z · Es geht um Absatzdaten für Tesla-Fahrzeuge. Wie unterscheiden sich Auslieferungen und Neuzulassungen nach Region? https://api.stocksscores.com/api/news/out/2459d0d332268688c8dadaaab28e55c54ee316aa7c8736eb375399f8ed679caf
 
 ## Weitere Originalquellen · bis 72 Stunden
+- National Bureau of Statistics of China · 2026-12-24T01:30:00.000Z · Market Prices of Important Means of Production in Circulation,December 11-20, 2026 https://www.stats.gov.cn/english/PressRelease/202612/t20261223_1966147.html
 - U.S. Bureau of Economic Analysis · 2026-12-23T13:30:00.000Z · Personal Income and Outlays, November 2026 https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026
 - Federal Reserve · 2026-12-21T21:00:00.000Z · Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm
-- EZB · 2026-12-21T11:00:00.000Z · ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html
+- EZB · 2026-12-24T07:00:00.000Z · Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html
 - Google · 2026-12-23T02:00:00.000Z · How we’re partnering with Japan’s creative community to build AI responsibly https://blog.google/company-news/inside-google/around-the-globe/google-asia/japan-creative-community-ai-responsible-2026/
 - Cloudflare · 2026-12-23T20:11:04.000Z · Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation https://blog.cloudflare.com/tepd-disaggregation/
 - Lockheed Martin · 2026-12-22T19:42:00.000Z · Navy’s MD-5 Control Station with Skunk Works® MDCX™ Provides Advanced C2 for MQ-25A Ferry Flight https://news.lockheedmartin.com/2026-12-22-Navys-MD-5-Control-Station-with-Skunk-Works-MDCX-Provides-Advanced-C2-for-MQ-25A-Ferry-Flight
