@@ -1,5 +1,5 @@
 # ECLIPTIC · Morgenbriefing
-Stand 2026-12-24T12:48:28.442Z (UTC). Veröffentlichungszeit je Quelle beachten.
+Stand 2026-12-24T18:48:43.712Z (UTC). Veröffentlichungszeit je Quelle beachten.
 Automatische Auswahl. Quelleninhalte sind unbestätigt, soweit ein konkreter Abgleich fehlt.
 
 ## Kurzüberblick
@@ -14,25 +14,20 @@ Keine aktuelle, ausreichend breite Stichprobe.
 US-Marktbreite und Branchenvergleich fehlen für den letzten Schluss. Keine belastbare ICI-Wochenschätzung verfügbar.
 
 ### Opportunity Scout
-1.661 Aktien aus 11 Branchen gesichtet. 27 von 33 ausgewählten Werten vertieft geprüft.
-- Venture Global, Inc. · Gewinnschätzung steigt · 2026-12-23T22:25:05.920Z · Für das Quartal bis 31.12.2026 liegt der erwartete Gewinn je Aktie 41,6 % über der Schätzung vor 30 Tagen. 5 Aufwärts- und 0 Abwärtsrevisionen. Schätzungen sind keine Ergebnisse. Die Zusammensetzung der Analystengruppe kann sich ändern. Im nächsten Bericht Umsatz, operative Marge und Ausblick gegen die Erwartungen prüfen. https://api.stocksscores.com/api/analysis/fundamental?symbol=VG
-- Blue Owl Technology Finance Corp. · Insiderkauf gemeldet · 2026-12-03T00:00:00.000Z · Der Datenanbieter führt für den 03.12.2026 einen direkten Kauf über 5.000 Aktien. Ein einzelner Kauf belegt keine Unterbewertung. Die Originalmeldung ist noch zu prüfen. Transaktionsart, Preis und mögliche Gegenverkäufe mit der Pflichtmeldung abgleichen. https://api.stocksscores.com/api/analysis/fundamental?symbol=OTF
-- TAL Education Group · Zwei Jahre Umsatzwachstum · 2026-12-24T00:01:19.457Z · Bis 28.02.2026 stieg der Jahresumsatz um 33,7 %, im Vorjahr um 51,0 %. Die Nettomarge blieb zuletzt mindestens stabil. Zukäufe, Wechselkurse und Sondereffekte können das Wachstum erklären. Organisches Wachstum und freien Cashflow im jüngsten Quartalsbericht prüfen. https://api.stocksscores.com/api/analysis/fundamental?symbol=TAL
-6 Einzelabrufe fehlgeschlagen. US-Börsenstichprobe. Datum des Nachtlaufs oder der Transaktion. Der Anbieter datiert Schätzungen nicht einzeln.
+Der Marktscan ist derzeit unvollständig.
+Keine aktuelle Datengrundlage für den Chancenvergleich.
 
 ### Risk Manager
-0 von 3 Warnschwellen erreicht. Stand 21.12. · Stressindex -2,24 (unter dem historischen Mittel). Kreditrisiken tragen -0,77, Volatilität -0,62 Punkte bei.
-- Globaler Finanzstress · 2026-12-21 · Stressindex -2,24 (unter dem historischen Mittel). Kreditrisiken tragen -0,77, Volatilität -0,62 Punkte bei. Der Index läuft zwei Geschäftstage nach. Einzelne Märkte können stärker belastet sein. https://www.financialresearch.gov/financial-stress-index/
-- Zehnjährige US-Staatsanleihen · 2026-12-23 · Rendite 5,03 %, Tagesänderung +1 Basispunkte. Steigende Renditen können die Finanzierung verteuern. Auch stärkere Wachstumserwartungen können die Zinsen bewegen. https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve
-- Liquidität am US-Geldmarkt · 2026-12-22 · Besicherter Tageszins (SOFR) 4,17 %. Die mittlere Hälfte des Handelsvolumens lag innerhalb von 8 Basispunkten. Die Zinsspanne ist ein Hinweis auf Finanzierungsbedingungen. Zum Monatsende kann sie vorübergehend steigen. https://www.newyorkfed.org/markets/reference-rates/sofr
-Aktuelle Marktbreite fehlt.
+0 von 2 Warnschwellen erreicht. Stand 22.12. · Stressindex -2,15 (unter dem historischen Mittel). Kreditrisiken tragen -0,78, Volatilität -0,56 Punkte bei.
+- Globaler Finanzstress · 2026-12-22 · Stressindex -2,15 (unter dem historischen Mittel). Kreditrisiken tragen -0,78, Volatilität -0,56 Punkte bei. Der Index läuft zwei Geschäftstage nach. Einzelne Märkte können stärker belastet sein. https://www.financialresearch.gov/financial-stress-index/
+- Liquidität am US-Geldmarkt · 2026-12-23 · Besicherter Tageszins (SOFR) 4,19 %. Die mittlere Hälfte des Handelsvolumens lag innerhalb von 8 Basispunkten. Die Zinsspanne ist ein Hinweis auf Finanzierungsbedingungen. Zum Monatsende kann sie vorübergehend steigen. https://www.newyorkfed.org/markets/reference-rates/sofr
+Aktuelle Marktbreite fehlt. US-Rendite aktuell offen.
 
 ### Gegenprüfung
 0 belegt · 9 offen · 0 abweichend. Letzte verfügbare Ausgaben.
 - Podcast · Anthropic · KI-Produkte · 2026-12-22T23:05:00.000Z · offen Welche Funktionen sind bereits für Kunden verfügbar? Die Angabe zu Anthropic ist noch ungeprüft. https://www.doppelgaenger.io/welcher-job-lohnt-sich-noch-wenn-ki-alles-625/
 - Podcast · Google · Werbung · 2026-12-22T23:05:00.000Z · offen Welche Werbeformate sind bereits verfügbar? Die Angabe zu Google ist noch ungeprüft. https://www.doppelgaenger.io/welcher-job-lohnt-sich-noch-wenn-ki-alles-625/
 - Podcast · Google · Ergebnis · 2026-12-22T23:05:00.000Z · offen Wie hoch ist das ausgewiesene Ergebnis nach Steuern? Die Angabe zu Google ist noch ungeprüft. https://www.doppelgaenger.io/welcher-job-lohnt-sich-noch-wenn-ki-alles-625/
-Synthszr konnte nicht vollständig aktualisiert werden.
 
 ### Nächste Termine · UTC
 Keine bestätigten Termine im Kalender.
@@ -91,14 +86,15 @@ Keine bestätigten Termine im Kalender.
   Newsletter https://www.synthszr.com/de/posts/opus-5-6-ist-da-und-muse-agenten-werden-zu-friends-family
 
 ## Börsenpresse · offene Fragen zu den letzten 24 Stunden
-- Anthropic · Yahoo · 2026-12-24T11:55:00.000Z · Der Beitrag beschäftigt sich mit Anthropics KI-Modell Claude. Wie verändern sich Nutzungskosten und Erlöse je Kunde? https://api.stocksscores.com/api/news/out/5cd61c7f6a74e55f50c383cd3d01a9331051e33459f8d809d5b0278356589d9f
-- Meta · Yahoo · 2026-12-24T11:48:11.000Z · Der Bericht vergleicht Metas Position im Markt für vernetzte Brillen. Wie viele Geräte verkauft Meta an Endkunden? https://api.stocksscores.com/api/news/out/9605a4afc1b0c1abf868b24ef95971ceb2edfc8aa1ae7246640313b1a5af54bd
-- Alphabet · Yahoo · 2026-12-24T10:10:02.000Z · Im Mittelpunkt steht die Rolle von Waymo im Markt für autonome Fahrten. Wie viele bezahlte Fahrten sind je Fahrzeug möglich? https://api.stocksscores.com/api/news/out/d9ee340d9d87a723329c7823a505db3f29a4a541e3680f3b56757b8d1a91d382
-- Nvidia · Yahoo · 2026-12-24T04:14:33.000Z · Es geht um Geschäftszahlen oder die Erwartungen an das nächste Quartal. Welche Prognose nennt das Unternehmen selbst? https://api.stocksscores.com/api/news/out/eb58bb7914e8ea9b79231b59956bbb8387acf03d8af71e8f4e9885f0bcb23788
-- Tesla · Yahoo · 2026-12-23T23:39:20.000Z · Im Fokus steht Teslas Geschäft mit autonomen Fahrten. Wie viele Fahrzeuge sind ohne Begleitpersonal im Einsatz? https://api.stocksscores.com/api/news/out/14217db1c822bfcf808736a13a10aef9ce845a3f0386b478e004ca1140ac29b7
-- Lockheed Martin · Yahoo · 2026-12-23T21:11:48.000Z · Es geht um ein Beschaffungsvorhaben in der Luftfahrt oder Verteidigung. Ist die Bestellung finanziert oder lediglich angekündigt? https://api.stocksscores.com/api/news/out/3bb78f2d355610b5ab3d44546d37a2dd9bf61969a578aca61a93927980c65fb6
+- Anthropic · Yahoo · 2026-12-24T17:56:02.000Z · Im Mittelpunkt steht die Beteiligung anderer Unternehmen an Anthropic. Welcher Anteil ist durch aktuelle Unternehmensberichte belegt? https://api.stocksscores.com/api/news/out/74cc863ce8fd5f5085cbe6f01c7129cdcbee9b9aab987b27b38cac3f27d72112
+- Amazon · Yahoo · 2026-12-24T17:38:41.000Z · Es geht um Regeln und Kosten für Amazons Lieferungen in New York. Welche Gebühren ändern sich tatsächlich für Kunden und Händler? https://api.stocksscores.com/api/news/out/411744629f11baf7ae9633741db5b59078994a8a9a8de41e81361aeb953b6f58
+- Micron · Yahoo · 2026-12-24T14:57:02.000Z · Es geht um die Verfügbarkeit von Speicherchips bei Micron. Welcher Teil der Produktion ist bereits vertraglich gebunden? https://api.stocksscores.com/api/news/out/1efccad1958f6b8b35cea7672014aa38d3dc1dae774ccdc19a35b105e277ea3f
+- Nvidia · Yahoo · 2026-12-24T14:53:52.000Z · Der Beitrag behandelt mögliche Einschränkungen beim Vertrieb von Nvidia-Chips. Für welche Produkte sind Genehmigungen erforderlich? https://api.stocksscores.com/api/news/out/babe62f791de72b7e8a20b15741d70f01be8cb91976ddb7985354fee38d61134
+- Meta · Yahoo · 2026-12-24T14:06:54.000Z · Der Bericht vergleicht Metas Position im Markt für vernetzte Brillen. Wie viele Geräte verkauft Meta an Endkunden? https://api.stocksscores.com/api/news/out/c0c23dae4b66449e7f4750d0c4d21dab9a3248cc3e9f227d25b497314ad353a6
+- Alphabet · Yahoo · 2026-12-24T12:09:41.000Z · Im Fokus steht das Geschäft mit Cloud-Diensten von Google. Wie entwickeln sich Auftragsbestand und operative Marge? https://api.stocksscores.com/api/news/out/4e21f57c36be9116f6bf55b6b8009cf826891c4a97861f78c11b80be02cccc2a
 
 ## Weitere Originalquellen · bis 72 Stunden
+- National Bureau of Statistics of China · 2026-12-24T01:30:00.000Z · Market Prices of Important Means of Production in Circulation,December 11-20, 2026 https://www.stats.gov.cn/english/PressRelease/202612/t20261223_1966147.html
 - U.S. Bureau of Economic Analysis · 2026-12-23T13:30:00.000Z · Personal Income and Outlays, November 2026 https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026
 - Federal Reserve · 2026-12-21T21:00:00.000Z · Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm
 - EZB · 2026-12-24T07:00:00.000Z · Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html
