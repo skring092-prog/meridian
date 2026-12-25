@@ -1,5 +1,5 @@
 # ECLIPTIC · Morgenbriefing
-Stand 2026-12-25T12:38:02.127Z (UTC). Veröffentlichungszeit je Quelle beachten.
+Stand 2026-12-25T18:45:06.577Z (UTC). Veröffentlichungszeit je Quelle beachten.
 Automatische Auswahl. Quelleninhalte sind unbestätigt, soweit ein konkreter Abgleich fehlt.
 
 ## Kurzüberblick
@@ -20,8 +20,8 @@ Keine belastbare ICI-Wochenschätzung verfügbar.
 Keine hinreichend gestützte positive Gewinnrevision. Kein direkter Insiderkauf in 30 Tagen identifiziert. 32 Einzelabrufe fehlgeschlagen. US-Börsenstichprobe. Datum des Nachtlaufs oder der Transaktion. Der Anbieter datiert Schätzungen nicht einzeln.
 
 ### Risk Manager
-0 von 4 Warnschwellen erreicht. Stand 22.12. · Stressindex -2,15 (unter dem historischen Mittel). Kreditrisiken tragen -0,78, Volatilität -0,56 Punkte bei.
-- Globaler Finanzstress · 2026-12-22 · Stressindex -2,15 (unter dem historischen Mittel). Kreditrisiken tragen -0,78, Volatilität -0,56 Punkte bei. Der Index läuft zwei Geschäftstage nach. Einzelne Märkte können stärker belastet sein. https://www.financialresearch.gov/financial-stress-index/
+0 von 4 Warnschwellen erreicht. Stand 23.12. · Stressindex -2,26 (unter dem historischen Mittel). Kreditrisiken tragen -0,78, Volatilität -0,66 Punkte bei.
+- Globaler Finanzstress · 2026-12-23 · Stressindex -2,26 (unter dem historischen Mittel). Kreditrisiken tragen -0,78, Volatilität -0,66 Punkte bei. Der Index läuft zwei Geschäftstage nach. Einzelne Märkte können stärker belastet sein. https://www.financialresearch.gov/financial-stress-index/
 - Zehnjährige US-Staatsanleihen · 2026-12-24 · Rendite 5,04 %, Tagesänderung +1 Basispunkte. Steigende Renditen können die Finanzierung verteuern. Auch stärkere Wachstumserwartungen können die Zinsen bewegen. https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve
 - Liquidität am US-Geldmarkt · 2026-12-23 · Besicherter Tageszins (SOFR) 4,19 %. Die mittlere Hälfte des Handelsvolumens lag innerhalb von 8 Basispunkten. Die Zinsspanne ist ein Hinweis auf Finanzierungsbedingungen. Zum Monatsende kann sie vorübergehend steigen. https://www.newyorkfed.org/markets/reference-rates/sofr
 
@@ -30,7 +30,6 @@ Keine hinreichend gestützte positive Gewinnrevision. Kein direkter Insiderkauf 
 - Podcast · Anthropic · KI-Produkte · 2026-12-22T23:05:00.000Z · offen Welche Funktionen sind bereits für Kunden verfügbar? Die Angabe zu Anthropic ist noch ungeprüft. https://www.doppelgaenger.io/welcher-job-lohnt-sich-noch-wenn-ki-alles-625/
 - Podcast · Google · Werbung · 2026-12-22T23:05:00.000Z · offen Welche Werbeformate sind bereits verfügbar? Die Angabe zu Google ist noch ungeprüft. https://www.doppelgaenger.io/welcher-job-lohnt-sich-noch-wenn-ki-alles-625/
 - Podcast · Google · Ergebnis · 2026-12-22T23:05:00.000Z · offen Wie hoch ist das ausgewiesene Ergebnis nach Steuern? Die Angabe zu Google ist noch ungeprüft. https://www.doppelgaenger.io/welcher-job-lohnt-sich-noch-wenn-ki-alles-625/
-Synthszr konnte nicht vollständig aktualisiert werden.
 
 ### Nächste Termine · UTC
 Keine bestätigten Termine im Kalender.
@@ -78,12 +77,12 @@ Keine bestätigten Termine im Kalender.
   Newsletter https://www.synthszr.com/de/posts/ki-agenten-kapseln-sich-immer-mehr-von-menschen-ab
 
 ## Börsenpresse · offene Fragen zu den letzten 24 Stunden
+- Microsoft · Yahoo · 2026-12-25T14:50:45.000Z · Der Beitrag behandelt Microsofts Cloud-Plattform Azure. Welcher Teil des Wachstums entfällt auf KI-Dienste? https://api.stocksscores.com/api/news/out/aaa0c4b811b0f94981a5a40d70edad8e7d80181029d5cd7d64ef4ac50d774a10
+- AMD · Yahoo · 2026-12-25T14:08:25.000Z · Der Bericht behandelt AMDs Stellung im Geschäft mit Hochleistungsprozessoren. Wie entwickelt sich der Marktanteil bei Serverkunden? https://api.stocksscores.com/api/news/out/47a617edb0716a180d361bbd383907cca2cf5a3f318d22d53d2be3fd9ab57924
+- Apple · Yahoo · 2026-12-25T12:06:18.000Z · Der Bericht behandelt die geplanten Investitionsausgaben. Wie hoch ist der Mittelabfluss im Verhältnis zum operativen Cashflow? https://api.stocksscores.com/api/news/out/25cb442359f6fc56c46c6d9cdd5fcb4fbfc35c2fef951e0a93148a63c1e9b022
+- Boeing · Yahoo · 2026-12-25T12:00:00.000Z · Es geht um ein Beschaffungsvorhaben in der Luftfahrt oder Verteidigung. Ist die Bestellung finanziert oder lediglich angekündigt? https://api.stocksscores.com/api/news/out/9ee45fa167f52ae4a8ae85233b5da166ded3b994f3c1d835fa63f9c342d81379
 - Micron · Yahoo · 2026-12-25T10:20:25.000Z · Es geht um die Verfügbarkeit von Speicherchips bei Micron. Welcher Teil der Produktion ist bereits vertraglich gebunden? https://api.stocksscores.com/api/news/out/8320a842b892f52ddba7cb84416219ec5de8911c9e3fc2936b5d854012ff2837
 - Amazon · Yahoo · 2026-12-25T10:12:39.000Z · Im Fokus steht Amazons Cloud-Geschäft. Wie entwickeln sich Auslastung und Marge von AWS? https://api.stocksscores.com/api/news/out/ac8355e0ee75d89151cdcb9bb4f0a2f90a9d560da17627caa576edba6ef72bc4
-- Palantir · Yahoo · 2026-12-25T07:08:37.000Z · Es geht um die Nachfrage nach Palantirs Software. Wie viel wächst der Umsatz mit bestehenden Kunden? https://api.stocksscores.com/api/news/out/cdf549026726b4c3aa28433a8aa28096c84ad2384ad926cc263876ce213b1f56
-- Uber · Yahoo · 2026-12-25T00:11:18.000Z · Der Beitrag behandelt das Geschäft mit Fahrten oder Lieferungen. Wie profitabel ist eine zusätzliche Buchung? https://api.stocksscores.com/api/news/out/ca28804a5cd124f0da224d5fb1bee1b25c3314967a28bb1b711d72c6313797a5
-- Tesla · Yahoo · 2026-12-24T21:45:20.000Z · Im Fokus steht Teslas Geschäft mit autonomen Fahrten. Wie viele Fahrzeuge sind ohne Begleitpersonal im Einsatz? https://api.stocksscores.com/api/news/out/ada54b130956faf51e96211a14f590d73693fc9873f96f7426a1c2032ae90869
-- Apple · Yahoo · 2026-12-24T21:20:02.000Z · Der Beitrag dreht sich um Apples Smartphonegeschäft. Wie entwickeln sich Absatz und Verkaufspreis je Gerät? https://api.stocksscores.com/api/news/out/a0a824887eb4a250eef9865f546b1c8f5227c2081daf5e8eed7dd8c6dd535ee1
 
 ## Weitere Originalquellen · bis 72 Stunden
 - National Bureau of Statistics of China · 2026-12-24T01:30:00.000Z · Market Prices of Important Means of Production in Circulation,December 11-20, 2026 https://www.stats.gov.cn/english/PressRelease/202612/t20261223_1966147.html
@@ -92,5 +91,4 @@ Keine bestätigten Termine im Kalender.
 - Google · 2026-12-23T02:00:00.000Z · How we’re partnering with Japan’s creative community to build AI responsibly https://blog.google/company-news/inside-google/around-the-globe/google-asia/japan-creative-community-ai-responsible-2026/
 - Cloudflare · 2026-12-23T20:11:04.000Z · Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation https://blog.cloudflare.com/tepd-disaggregation/
 - Lockheed Martin · 2026-12-22T19:42:00.000Z · Navy’s MD-5 Control Station with Skunk Works® MDCX™ Provides Advanced C2 for MQ-25A Ferry Flight https://news.lockheedmartin.com/2026-12-22-Navys-MD-5-Control-Station-with-Skunk-Works-MDCX-Provides-Advanced-C2-for-MQ-25A-Ferry-Flight
-- The Silver Institute · 2026-12-22T15:10:22.000Z · Silver News December 2026 https://silverinstitute.org/silver-news-december-2026/
 - Ethereum Foundation · 2026-12-23T00:00:00.000Z · EthBench: how well does AI understand Ethereum? https://blog.ethereum.org/en/2026/12/23/ethbench
