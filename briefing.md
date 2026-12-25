@@ -1,16 +1,17 @@
 # ECLIPTIC · Morgenbriefing
-Stand 2026-12-25T00:18:22.936Z (UTC). Veröffentlichungszeit je Quelle beachten.
+Stand 2026-12-25T11:35:30.866Z (UTC). Veröffentlichungszeit je Quelle beachten.
 Automatische Auswahl. Quelleninhalte sind unbestätigt, soweit ein konkreter Abgleich fehlt.
 
 ## Kurzüberblick
 
 ### Global Markets
 - Statutory guidance: Reference Documents for The Customs Tariff (Preferential Trade Arrangements) (EU Exit) Reg · 2026-12-24T12:34:52.000Z · Das Handelsministerium hat das Dokument aktualisiert. Der Eintrag belegt kein Inkrafttreten zum Meldedatum. https://www.gov.uk/government/publications/reference-documents-for-the-customs-tariff-preferential-trade-arrangements-eu-exit-regulations-2020
-- Minutes of the Twenty-fifth Round of the "Bond Market Group" Meetings (December 7-8, 2026) · 2026-12-24T07:00:00.000Z · Was zeigen Kreditvolumen, Ausfallrisiken und Refinanzierungskosten? https://www.boj.or.jp/en/paym/bond/mbond_list/mbond261224.pdf
 
 ### Market Intelligence
-Keine aktuelle, ausreichend breite Stichprobe.
-US-Marktbreite und Branchenvergleich fehlen für den letzten Schluss. Keine belastbare ICI-Wochenschätzung verfügbar.
+Am 24.12. stiegen 72 % der 3.806 erfassten US-Notierungen. Kommunikation +0,91 %, Gesundheit +0,27 %.
+- Marktbreite in den USA · 2026-12-24 · 72 % von 3.806 US-gelisteten Aktien stiegen, 25 % fielen. Alle erfassten Titel zählen gleich viel. Große Indexwerte können ein anderes Bild zeigen. https://stocksscores.com/posts/46/
+- Branchen im Tagesvergleich · 2026-12-24 · Kommunikation +0,91 %, Gesundheit +0,27 %. Median der Tagesänderung in 11 Branchen. Ein Tag allein belegt keine anhaltende Rotation. https://stocksscores.com/posts/46/
+Keine belastbare ICI-Wochenschätzung verfügbar.
 
 ### Opportunity Scout
 1.477 Aktien aus 11 Branchen gesichtet. 1 von 33 ausgewählten Werten vertieft geprüft.
@@ -19,11 +20,10 @@ US-Marktbreite und Branchenvergleich fehlen für den letzten Schluss. Keine bela
 Keine hinreichend gestützte positive Gewinnrevision. Kein direkter Insiderkauf in 30 Tagen identifiziert. 32 Einzelabrufe fehlgeschlagen. US-Börsenstichprobe. Datum des Nachtlaufs oder der Transaktion. Der Anbieter datiert Schätzungen nicht einzeln.
 
 ### Risk Manager
-0 von 3 Warnschwellen erreicht. Stand 22.12. · Stressindex -2,15 (unter dem historischen Mittel). Kreditrisiken tragen -0,78, Volatilität -0,56 Punkte bei.
+0 von 4 Warnschwellen erreicht. Stand 22.12. · Stressindex -2,15 (unter dem historischen Mittel). Kreditrisiken tragen -0,78, Volatilität -0,56 Punkte bei.
 - Globaler Finanzstress · 2026-12-22 · Stressindex -2,15 (unter dem historischen Mittel). Kreditrisiken tragen -0,78, Volatilität -0,56 Punkte bei. Der Index läuft zwei Geschäftstage nach. Einzelne Märkte können stärker belastet sein. https://www.financialresearch.gov/financial-stress-index/
 - Zehnjährige US-Staatsanleihen · 2026-12-24 · Rendite 5,04 %, Tagesänderung +1 Basispunkte. Steigende Renditen können die Finanzierung verteuern. Auch stärkere Wachstumserwartungen können die Zinsen bewegen. https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve
 - Liquidität am US-Geldmarkt · 2026-12-23 · Besicherter Tageszins (SOFR) 4,19 %. Die mittlere Hälfte des Handelsvolumens lag innerhalb von 8 Basispunkten. Die Zinsspanne ist ein Hinweis auf Finanzierungsbedingungen. Zum Monatsende kann sie vorübergehend steigen. https://www.newyorkfed.org/markets/reference-rates/sofr
-Aktuelle Marktbreite fehlt.
 
 ### Gegenprüfung
 0 belegt · 9 offen · 0 abweichend. Letzte verfügbare Ausgaben.
@@ -61,8 +61,12 @@ Keine bestätigten Termine im Kalender.
 - NVIDIA · Chip-Exporte ab 94:27 · offen · Prüfung · Welche Produkte und Zielländer sind tatsächlich betroffen? Die Angabe zu NVIDIA ist noch ungeprüft. 
 
 ## Synthszr
+- Newsletter · 2026-12-25T08:04:44.591Z · Gericht verbietet Metas Brillen und Agenten suchen ihre Liebe bei der Arbeit · Amsterdamer Gericht verbietet den Verkauf von Metas KI-Brillen / Pete Hegseth richtet die Cyberstrategie des Pentagons auf offensive Schläge aus / Moonshot AI schaltet Kimi K3.2 Flash zuerst in seinen eigenen Produkten frei https://www.synthszr.com/de/posts/gericht-verbietet-metas-brillen-und-agenten-suchen-ihre-liebe-bei-der-arbeit
 - Newsletter · 2026-12-24T07:21:07.565Z · Chipkriege: Xi Jinping setzt Trump unter massiven Druck · KI-Chips: Xi Jinping setzt Trump mit Seltene-Erden-Verbot unter Druck / OpenAI bereitet wegen 90 Milliarden Dollar Compute-Kosten seinen Börsengang vor / Jensen Huang trinkt mit PwC-Chef Paul Griggs auf offener Bühne Whiskey https://www.synthszr.com/de/posts/chipkriege-xi-jinping-setzt-trump-unter-massiven-druck
-- Newsletter · 2026-12-23T06:55:10.373Z · KI-Agenten kapseln sich immer mehr von Menschen ab · Google löscht ein internes Eingeständnis zum Klickschwund durch AI Overviews / Anthropics interne KI-Agenten kommunizieren vor allem untereinander / Mistral bündelt europäische Grundlagenforschung mit CERN und CNRS im Team Discovery https://www.synthszr.com/de/posts/ki-agenten-kapseln-sich-immer-mehr-von-menschen-ab
+- Google · KI-Produkte · offen · 2026-12-25T08:04:44.591Z · Welche Funktionen sind bereits für Kunden verfügbar? Die Angabe zu Google ist noch ungeprüft. 
+  Newsletter https://www.synthszr.com/de/posts/gericht-verbietet-metas-brillen-und-agenten-suchen-ihre-liebe-bei-der-arbeit
+- Meta · Verfahren · offen · 2026-12-25T08:04:44.591Z · Welche Entscheidung ist bereits rechtskräftig? Die Angabe zu Meta ist noch ungeprüft. 
+  Newsletter https://www.synthszr.com/de/posts/gericht-verbietet-metas-brillen-und-agenten-suchen-ihre-liebe-bei-der-arbeit
 - Google · KI-Produkte · offen · 2026-12-24T07:21:07.565Z · Welche Funktionen sind bereits für Kunden verfügbar? Die Angabe zu Google ist noch ungeprüft. 
   Newsletter https://www.synthszr.com/de/posts/chipkriege-xi-jinping-setzt-trump-unter-massiven-druck
 - Anthropic · KI-Produkte · offen · 2026-12-24T07:21:07.565Z · Welche Funktionen sind bereits für Kunden verfügbar? Die Angabe zu Anthropic ist noch ungeprüft. 
@@ -71,18 +75,14 @@ Keine bestätigten Termine im Kalender.
   Newsletter https://www.synthszr.com/de/posts/ki-agenten-kapseln-sich-immer-mehr-von-menschen-ab
 - NVIDIA · Chip-Exporte · offen · 2026-12-23T06:55:10.373Z · Welche Produkte und Zielländer sind tatsächlich betroffen? Die Angabe zu NVIDIA ist noch ungeprüft. 
   Newsletter https://www.synthszr.com/de/posts/ki-agenten-kapseln-sich-immer-mehr-von-menschen-ab
-- Anthropic · KI-Produkte · offen · 2026-12-22T07:44:02.305Z · Welche Funktionen sind bereits für Kunden verfügbar? Die Angabe zu Anthropic ist noch ungeprüft. 
-  Newsletter https://www.synthszr.com/de/posts/opus-5-6-ist-da-und-muse-agenten-werden-zu-friends-family
-- Google · KI-Produkte · offen · 2026-12-22T07:44:02.305Z · Welche Funktionen sind bereits für Kunden verfügbar? Die Angabe zu Google ist noch ungeprüft. 
-  Newsletter https://www.synthszr.com/de/posts/opus-5-6-ist-da-und-muse-agenten-werden-zu-friends-family
 
 ## Börsenpresse · offene Fragen zu den letzten 24 Stunden
+- Palantir · Yahoo · 2026-12-25T07:08:37.000Z · Es geht um die Nachfrage nach Palantirs Software. Wie viel wächst der Umsatz mit bestehenden Kunden? https://api.stocksscores.com/api/news/out/cdf549026726b4c3aa28433a8aa28096c84ad2384ad926cc263876ce213b1f56
+- Uber · Yahoo · 2026-12-25T00:11:18.000Z · Der Beitrag behandelt das Geschäft mit Fahrten oder Lieferungen. Wie profitabel ist eine zusätzliche Buchung? https://api.stocksscores.com/api/news/out/ca28804a5cd124f0da224d5fb1bee1b25c3314967a28bb1b711d72c6313797a5
+- Tesla · Yahoo · 2026-12-24T21:45:20.000Z · Im Fokus steht Teslas Geschäft mit autonomen Fahrten. Wie viele Fahrzeuge sind ohne Begleitpersonal im Einsatz? https://api.stocksscores.com/api/news/out/ada54b130956faf51e96211a14f590d73693fc9873f96f7426a1c2032ae90869
+- Apple · Yahoo · 2026-12-24T21:20:02.000Z · Der Beitrag dreht sich um Apples Smartphonegeschäft. Wie entwickeln sich Absatz und Verkaufspreis je Gerät? https://api.stocksscores.com/api/news/out/a0a824887eb4a250eef9865f546b1c8f5227c2081daf5e8eed7dd8c6dd535ee1
 - Micron · Yahoo · 2026-12-24T21:20:02.000Z · Es geht um die Verfügbarkeit von Speicherchips bei Micron. Welcher Teil der Produktion ist bereits vertraglich gebunden? https://api.stocksscores.com/api/news/out/f7b3e5143e7ba5cd984d88c52542cba4ef7de08bc2dc11dbb0acfbb7be199357
-- Nvidia · Yahoo · 2026-12-24T18:50:55.000Z · Im Fokus steht Nvidias Spielraum bei der Preisgestaltung. Wie entwickelt sich die Bruttomarge mit der nächsten Chipgeneration? https://api.stocksscores.com/api/news/out/ca35677b455b6fb65698c8c84483dc3d13317a1fde48da52597f0d02be33b776
-- Anthropic · Yahoo · 2026-12-24T17:56:02.000Z · Im Mittelpunkt steht die Beteiligung anderer Unternehmen an Anthropic. Welcher Anteil ist durch aktuelle Unternehmensberichte belegt? https://api.stocksscores.com/api/news/out/74cc863ce8fd5f5085cbe6f01c7129cdcbee9b9aab987b27b38cac3f27d72112
-- Amazon · Yahoo · 2026-12-24T17:38:41.000Z · Es geht um Regeln und Kosten für Amazons Lieferungen in New York. Welche Gebühren ändern sich tatsächlich für Kunden und Händler? https://api.stocksscores.com/api/news/out/411744629f11baf7ae9633741db5b59078994a8a9a8de41e81361aeb953b6f58
-- Meta · Yahoo · 2026-12-24T14:06:54.000Z · Der Bericht vergleicht Metas Position im Markt für vernetzte Brillen. Wie viele Geräte verkauft Meta an Endkunden? https://api.stocksscores.com/api/news/out/c0c23dae4b66449e7f4750d0c4d21dab9a3248cc3e9f227d25b497314ad353a6
-- Tesla · Yahoo · 2026-12-24T12:06:23.000Z · Im Fokus steht Teslas Geschäft mit autonomen Fahrten. Wie viele Fahrzeuge sind ohne Begleitpersonal im Einsatz? https://api.stocksscores.com/api/news/out/bc99071da0934cd17e45edfb85a2afcfd5d3491143c3d0eb5a16b932d9f232b7
+- TSMC · Yahoo · 2026-12-24T18:05:02.000Z · Der Beitrag greift die Fertigung von Halbleitern auf. Wie entwickeln sich Auslastung und Investitionsbedarf? https://api.stocksscores.com/api/news/out/c1b424b074fc3ab958d2fcbb600fb3b4ab98d82718e5efcb11497f6818f9af83
 
 ## Weitere Originalquellen · bis 72 Stunden
 - National Bureau of Statistics of China · 2026-12-24T01:30:00.000Z · Market Prices of Important Means of Production in Circulation,December 11-20, 2026 https://www.stats.gov.cn/english/PressRelease/202612/t20261223_1966147.html
