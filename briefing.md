@@ -1,11 +1,11 @@
 # ECLIPTIC · Morgenbriefing
-Stand 2026-12-25T11:35:30.866Z (UTC). Veröffentlichungszeit je Quelle beachten.
+Stand 2026-12-25T12:38:02.127Z (UTC). Veröffentlichungszeit je Quelle beachten.
 Automatische Auswahl. Quelleninhalte sind unbestätigt, soweit ein konkreter Abgleich fehlt.
 
 ## Kurzüberblick
 
 ### Global Markets
-- Statutory guidance: Reference Documents for The Customs Tariff (Preferential Trade Arrangements) (EU Exit) Reg · 2026-12-24T12:34:52.000Z · Das Handelsministerium hat das Dokument aktualisiert. Der Eintrag belegt kein Inkrafttreten zum Meldedatum. https://www.gov.uk/government/publications/reference-documents-for-the-customs-tariff-preferential-trade-arrangements-eu-exit-regulations-2020
+Keine ausreichend belegte neue Hauptmeldung.
 
 ### Market Intelligence
 Am 24.12. stiegen 72 % der 3.806 erfassten US-Notierungen. Kommunikation +0,91 %, Gesundheit +0,27 %.
@@ -30,6 +30,7 @@ Keine hinreichend gestützte positive Gewinnrevision. Kein direkter Insiderkauf 
 - Podcast · Anthropic · KI-Produkte · 2026-12-22T23:05:00.000Z · offen Welche Funktionen sind bereits für Kunden verfügbar? Die Angabe zu Anthropic ist noch ungeprüft. https://www.doppelgaenger.io/welcher-job-lohnt-sich-noch-wenn-ki-alles-625/
 - Podcast · Google · Werbung · 2026-12-22T23:05:00.000Z · offen Welche Werbeformate sind bereits verfügbar? Die Angabe zu Google ist noch ungeprüft. https://www.doppelgaenger.io/welcher-job-lohnt-sich-noch-wenn-ki-alles-625/
 - Podcast · Google · Ergebnis · 2026-12-22T23:05:00.000Z · offen Wie hoch ist das ausgewiesene Ergebnis nach Steuern? Die Angabe zu Google ist noch ungeprüft. https://www.doppelgaenger.io/welcher-job-lohnt-sich-noch-wenn-ki-alles-625/
+Synthszr konnte nicht vollständig aktualisiert werden.
 
 ### Nächste Termine · UTC
 Keine bestätigten Termine im Kalender.
@@ -77,12 +78,12 @@ Keine bestätigten Termine im Kalender.
   Newsletter https://www.synthszr.com/de/posts/ki-agenten-kapseln-sich-immer-mehr-von-menschen-ab
 
 ## Börsenpresse · offene Fragen zu den letzten 24 Stunden
+- Micron · Yahoo · 2026-12-25T10:20:25.000Z · Es geht um die Verfügbarkeit von Speicherchips bei Micron. Welcher Teil der Produktion ist bereits vertraglich gebunden? https://api.stocksscores.com/api/news/out/8320a842b892f52ddba7cb84416219ec5de8911c9e3fc2936b5d854012ff2837
+- Amazon · Yahoo · 2026-12-25T10:12:39.000Z · Im Fokus steht Amazons Cloud-Geschäft. Wie entwickeln sich Auslastung und Marge von AWS? https://api.stocksscores.com/api/news/out/ac8355e0ee75d89151cdcb9bb4f0a2f90a9d560da17627caa576edba6ef72bc4
 - Palantir · Yahoo · 2026-12-25T07:08:37.000Z · Es geht um die Nachfrage nach Palantirs Software. Wie viel wächst der Umsatz mit bestehenden Kunden? https://api.stocksscores.com/api/news/out/cdf549026726b4c3aa28433a8aa28096c84ad2384ad926cc263876ce213b1f56
 - Uber · Yahoo · 2026-12-25T00:11:18.000Z · Der Beitrag behandelt das Geschäft mit Fahrten oder Lieferungen. Wie profitabel ist eine zusätzliche Buchung? https://api.stocksscores.com/api/news/out/ca28804a5cd124f0da224d5fb1bee1b25c3314967a28bb1b711d72c6313797a5
 - Tesla · Yahoo · 2026-12-24T21:45:20.000Z · Im Fokus steht Teslas Geschäft mit autonomen Fahrten. Wie viele Fahrzeuge sind ohne Begleitpersonal im Einsatz? https://api.stocksscores.com/api/news/out/ada54b130956faf51e96211a14f590d73693fc9873f96f7426a1c2032ae90869
 - Apple · Yahoo · 2026-12-24T21:20:02.000Z · Der Beitrag dreht sich um Apples Smartphonegeschäft. Wie entwickeln sich Absatz und Verkaufspreis je Gerät? https://api.stocksscores.com/api/news/out/a0a824887eb4a250eef9865f546b1c8f5227c2081daf5e8eed7dd8c6dd535ee1
-- Micron · Yahoo · 2026-12-24T21:20:02.000Z · Es geht um die Verfügbarkeit von Speicherchips bei Micron. Welcher Teil der Produktion ist bereits vertraglich gebunden? https://api.stocksscores.com/api/news/out/f7b3e5143e7ba5cd984d88c52542cba4ef7de08bc2dc11dbb0acfbb7be199357
-- TSMC · Yahoo · 2026-12-24T18:05:02.000Z · Der Beitrag greift die Fertigung von Halbleitern auf. Wie entwickeln sich Auslastung und Investitionsbedarf? https://api.stocksscores.com/api/news/out/c1b424b074fc3ab958d2fcbb600fb3b4ab98d82718e5efcb11497f6818f9af83
 
 ## Weitere Originalquellen · bis 72 Stunden
 - National Bureau of Statistics of China · 2026-12-24T01:30:00.000Z · Market Prices of Important Means of Production in Circulation,December 11-20, 2026 https://www.stats.gov.cn/english/PressRelease/202612/t20261223_1966147.html
