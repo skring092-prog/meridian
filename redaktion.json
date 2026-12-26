@@ -1,38 +1,216 @@
 {
-  "asOf": "2026-12-25T20:33:43+01:00",
+  "asOf": "2026-12-26T12:21:59+01:00",
   "rows": [
     {
       "ids": [],
-      "labels": [],
+      "labels": [
+        "China"
+      ],
       "links": [
         {
-          "url": "https://www.stat.go.jp/data/cpi/sokuhou/tsuki/pdf/kubu.pdf",
-          "label": "Statistikamt · Vorläufige Dezemberwerte"
+          "url": "https://wap.stockstar.com/detail/KX2026122600004456",
+          "label": "iFinD · ETF-Flüsse am Freitag"
         },
         {
-          "url": "https://www.investing.com/news/economy-news/core-inflation-in-japans-capital-accelerates-cements-case-for-more-boj-hikes-5104047",
-          "label": "Reuters · Umfrage und Einordnung"
+          "url": "https://stock.10jqka.com.cn/20261225/c683258528.shtml",
+          "label": "iFinD · Donnerstag"
         },
         {
-          "url": "https://www.stat.go.jp/english/data/cpi/1582.html",
-          "label": "Statistikamt · Termine"
+          "url": "https://m.thepaper.cn/newsDetail_forward_34785550",
+          "label": "Wind · Marktbreite am Freitag"
+        },
+        {
+          "url": "https://www.thepaper.cn/newsDetail_forward_34777025",
+          "label": "Wind · Donnerstag"
+        },
+        {
+          "url": "https://stock.stockstar.com/RB2026122600000995.shtml",
+          "label": "Stockstar · Berechnung aus Anteilsänderungen"
         }
       ],
-      "title": "Tokios Inflation steigt auf 3,1 %, bleibt aber unter der Erwartung",
-      "summary": "Im Dezember lagen die Preise ohne frische Lebensmittel in Tokios 23 Bezirken 3,1 % über dem Vorjahr. Im November waren es revidiert 2,8 %. Ökonomen hatten laut Reuters mit 3,2 % gerechnet.",
-      "direction": "Gemischt für Japans Zinsausblick",
-      "effect": "Rechnet man zusätzlich Energie heraus, stieg die Rate von 2,5 auf 2,6 %. Hält der Preisdruck landesweit an, hat Japans Notenbank mehr Spielraum für höhere Zinsen. Damit könnte sich die Finanzierung in Yen verteuern.",
-      "counter": "Die vorläufigen Daten für Tokio liegen knapp unter der Prognose. Wie stark die Preise im ganzen Land gestiegen sind, bleibt offen.",
-      "next": "Am 22. Januar veröffentlicht Japan die landesweiten Dezemberdaten. Steigt auch dort die Rate ohne frische Lebensmittel und Energie, spricht das für breiteren Preisdruck.",
-      "origin": "Statistikamt Japan und Reuters · 25.12.2026",
+      "title": "In China fallen 86 % der Aktien, zugleich fließt mehr Geld in ETFs",
+      "summary": "An den Börsen Shanghai, Shenzhen und Peking stiegen am Freitag nur 734 von 5.582 Titeln. 4.786 fielen, 62 blieben unverändert. Der Anteil der Gewinner sank von 52,7 auf 13,1 %. Die heute veröffentlichten Zahlen zu Aktien-ETFs zeigen die Gegenbewegung.",
+      "direction": "Gemischt für die Stabilität des chinesischen Aktienmarkts",
+      "effect": "Die geschätzten Nettozuflüsse in Aktien-ETFs stiegen von 6,75 auf 19,81 Mrd. Yuan. Allein drei Fonds auf STAR 50, CSI 300 und ChiNext verzeichneten zusammen 18,92 Mrd. Yuan. Die Nachfrage nach diesen Fonds kann mit Schwäche bei vielen Einzelwerten einhergehen.",
+      "counter": "Wer Anteile erworben hat, bleibt offen. Aus dem Nettosaldo lässt sich weder auf staatliche Stützung noch auf ausländische Zuflüsse schließen.",
+      "next": "Am Montag zählt, ob wieder mehr Branchen zulegen. Bleibt die Mehrheit der Aktien trotz hoher ETF-Zuflüsse im Minus, fehlt dem Markt weiter eine breite Erholung.",
+      "origin": "Wind über The Paper · 24. und 25.12.2026 · iFinD, veröffentlicht am 25. und 26.12.2026",
       "kind": "markt",
-      "docId": "desk-tokio-verbraucherpreise-202612",
-      "version": "1432423886bf4e3bad40",
-      "key": "desk-tokio-verbraucherpreise-202612@1432423886bf4e3bad40",
-      "url": "https://www.stat.go.jp/data/cpi/sokuhou/tsuki/pdf/kubu.pdf",
+      "docId": "desk-china-etf-breite-20261225",
+      "version": "5a0c928f28aae9e82f3e",
+      "key": "desk-china-etf-breite-20261225@5a0c928f28aae9e82f3e",
+      "url": "https://wap.stockstar.com/detail/KX2026122600004456",
       "source": "ECLIPTIC · Tagesanalyse",
       "provider": "desk",
-      "publishedAt": "2026-12-25T20:33:43+01:00"
+      "publishedAt": "2026-12-26T12:21:59+01:00"
+    },
+    {
+      "ids": [],
+      "labels": [
+        "Europa"
+      ],
+      "links": [
+        {
+          "url": "https://t.me/vitaliy_klitschko/8563",
+          "label": "Bürgermeister · Wasserversorgung"
+        },
+        {
+          "url": "https://t.me/vitaliy_klitschko/8562",
+          "label": "Bürgermeister · Infrastruktur"
+        },
+        {
+          "url": "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/",
+          "label": "Kyiv Independent · Zeitpunkt des Angriffs"
+        },
+        {
+          "url": "https://www.president.gov.ua/en/news/sogodni-vvecheri-o-23-j-za-kiyevom-maye-pochatisya-pershij-e-107945",
+          "label": "Ukraine · Zeitplan der Feuerpause"
+        },
+        {
+          "url": "https://www.cmegroup.com/tools-information/holiday-calendar/files/2026/christmas-holiday-settlement-times-2026.pdf",
+          "label": "CME · Feiertagskalender"
+        }
+      ],
+      "title": "Nach Ende der Feuerpause trifft ein Angriff die Infrastruktur in Kyjiw",
+      "summary": "Nach Ablauf der ersten 48-stündigen Weihnachtspause meldete der Bürgermeister von Kyjiw einen Raketentreffer. In der Nacht fiel am linken Dnipro-Ufer und in Teilen des rechten Ufers die Wasserversorgung aus.",
+      "direction": "Belastend für die lokale Versorgung",
+      "effect": "Die Stadt musste Reparaturen einleiten. Für Unternehmen in den betroffenen Bezirken hängt das Betriebsrisiko davon ab, wie lange die Versorgung unterbrochen bleibt.",
+      "counter": "Die Meldung belegt weder einen stadtweiten Ausfall noch eine Unterbrechung europäischer Energielieferungen. Die letzten regulären Ölterminkurse lagen zeitlich vor dem Angriff.",
+      "next": "Maßgeblich sind bestätigte Angaben zur Wiederherstellung der Versorgung und mögliche weitere Schäden. Erst dann lässt sich die wirtschaftliche Tragweite einordnen.",
+      "origin": "Präsidialamt Ukraine · 23.12.2026 · Bürgermeister von Kyjiw und Kyiv Independent · 26.12.2026",
+      "kind": "markt",
+      "docId": "desk-kyjiw-wasser-20261226",
+      "version": "a66b8ace5630b3f7137e",
+      "key": "desk-kyjiw-wasser-20261226@a66b8ace5630b3f7137e",
+      "url": "https://t.me/vitaliy_klitschko/8563",
+      "source": "ECLIPTIC · Tagesanalyse",
+      "provider": "desk",
+      "publishedAt": "2026-12-26T12:21:59+01:00"
+    },
+    {
+      "ids": [],
+      "labels": [
+        "USA",
+        "China"
+      ],
+      "links": [
+        {
+          "url": "https://www.mofcom.gov.cn/xwfb/xwfyrth/art/2026/art_4f1aca32e418439db04c76bdc83e97a6.html",
+          "label": "Chinas Handelsministerium · Erklärung"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/pdf/BILLS-119s6088enr.pdf",
+          "label": "US-Kongress · S. 6088, Abschnitt 2"
+        },
+        {
+          "url": "https://poddtoppen.se/podcast/1519234952/doppelganger/warum-bremst-mckinsey-seine-grossten-ki-nutzer-626",
+          "label": "Doppelgänger · Folge 626"
+        },
+        {
+          "url": "https://www.synthszr.com/de/posts/chipkriege-xi-jinping-setzt-trump-unter-massiven-druck",
+          "label": "Synthszr · Chipkontrollen"
+        },
+        {
+          "url": "https://today.thefinancialexpress.com.bd/stock-corporate/china-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-1798133288",
+          "label": "Reuters · Bericht über erwogene Beschränkungen"
+        }
+      ],
+      "title": "Was Chinas Antwort auf die US-Chippläne für Lieferketten bedeutet",
+      "summary": "Im Podcast und im Newsletter geht es um ein mögliches Ausfuhrverbot für Seltene Erden. Chinas Handelsministerium kündigte am 25. Dezember Gegenmaßnahmen an. Es nannte weder betroffene Rohstoffe noch einen Starttermin.",
+      "direction": "Offen bleibt die Wirkung auf die Beschaffungskosten",
+      "effect": "Erst wenn sich Lieferungen tatsächlich verzögern, könnten Hersteller von Elektromotoren und Maschinen teurere Alternativen für bestimmte Magnete brauchen.",
+      "counter": "Der US-Kongress sieht Einzelgenehmigungen für bestimmte Chips vor. Das ist kein pauschales Chipverbot. Eine Unterzeichnung konnte bis Redaktionsschluss nicht bestätigt werden. Auch ein neues chinesisches Exportverbot ist nicht belegt.",
+      "next": "Entscheidend wären eine amtliche Produktliste mit Inkrafttreten und längere Lieferfristen. Bleiben die Genehmigungen unverändert, verliert das Engpassszenario an Gewicht.",
+      "origin": "Doppelgänger 626 · 26.12., Minute 1:33–6:48 · Synthszr 24.12. · US-Kongress 22.12. und Chinas Handelsministerium 25.12.2026",
+      "kind": "analyse",
+      "docId": "desk-china-seltene-erden-20261225",
+      "version": "80d4475bc7ed2ec35007",
+      "key": "desk-china-seltene-erden-20261225@80d4475bc7ed2ec35007",
+      "url": "https://www.mofcom.gov.cn/xwfb/xwfyrth/art/2026/art_4f1aca32e418439db04c76bdc83e97a6.html",
+      "source": "ECLIPTIC · Tagesanalyse",
+      "provider": "desk",
+      "publishedAt": "2026-12-26T12:21:59+01:00"
+    },
+    {
+      "ids": [
+        "7921.T"
+      ],
+      "labels": [
+        "Konzerne"
+      ],
+      "links": [
+        {
+          "url": "https://www.release.tdnet.info/inbs/140120261223502143.pdf",
+          "label": "TAKARA · Zahlen, Prognose und Cashflow"
+        },
+        {
+          "url": "https://s.kabutan.jp/stocks/7921/historical_prices/daily/",
+          "label": "Kabutan · Kurse und Volumen"
+        },
+        {
+          "url": "https://minkabu.jp/news/4692940",
+          "label": "Minkabu · Zeitpunkt und Dividende"
+        }
+      ],
+      "title": "TAKARA verdient mehr an Unternehmensberichten. Wie viel davon bleibt?",
+      "summary": "Der japanische Dienstleister steigerte von Juni bis November den Umsatz gegenüber dem Vorjahr um 8,1 % und den Betriebsgewinn um 44,9 % auf 3,32 Mrd. Yen. Das Jahresziel blieb am 25. Dezember bei 4,9 Mrd. Yen. Rund 68 % davon sind erreicht.",
+      "direction": "Positiv für die operative Marge",
+      "effect": "Nach Sachinvestitionen und Investitionen in immaterielle Werte blieben rechnerisch 2,90 Mrd. Yen aus dem laufenden Geschäft. Allerdings setzte der Abbau offener Kundenforderungen allein 1,33 Mrd. Yen frei. Dieser Beitrag lässt sich kaum fortschreiben. Die Aktienzahl blieb nach Bereinigung um den Aktiensplit stabil.",
+      "counter": "Tokio schloss bei 1.579 Yen nach 1.404 Yen, die Tagesspanne lag bei 1.415 bis 1.580 Yen. Auf Basis der Gewinnprognose von 90,37 Yen je Aktie beträgt das KGV 17,5. Mit 948.100 Aktien lag das Volumen beim Zehnfachen des Medians der 20 vorigen Sitzungen. Der Abgleich mit der App ist offen.",
+      "next": "Am 8. Januar im Halbjahresbericht prüfen, wie viel der höheren Marge aus dem Berichtsgeschäft dauerhaft erscheint. Bei einem Rücksetzer sind die früheren Tageshochs zwischen 1.434 und 1.453 Yen interessant. Ein Schluss darunter schwächt den Ausbruch. Eine Unterstützung im Wochenchart ist dort nicht bestätigt.",
+      "origin": "TAKARA & COMPANY · Halbjahr bis 30.11.2026, veröffentlicht 25.12. · Kabutan · Tokio 25.12.2026",
+      "kind": "idee",
+      "docId": "desk-takara-bericht-202611",
+      "version": "78362f1b76d69a97e786",
+      "key": "desk-takara-bericht-202611@78362f1b76d69a97e786",
+      "url": "https://www.release.tdnet.info/inbs/140120261223502143.pdf",
+      "source": "ECLIPTIC · Tagesanalyse",
+      "provider": "desk",
+      "publishedAt": "2026-12-26T12:21:59+01:00"
+    },
+    {
+      "ids": [],
+      "labels": [
+        "Europa",
+        "USA"
+      ],
+      "links": [
+        {
+          "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
+          "label": "FRED · US-Hochzinsanleihen"
+        },
+        {
+          "url": "https://fred.stlouisfed.org/series/BAMLHE00EHYIOAS",
+          "label": "FRED · Euro-Hochzinsanleihen"
+        },
+        {
+          "url": "https://fred.stlouisfed.org/series/BAMLEMCBPIOAS",
+          "label": "FRED · Emerging Markets Corporate Plus"
+        },
+        {
+          "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
+          "label": "US-Finanzministerium · Zinskurve"
+        },
+        {
+          "url": "https://www.cboe.com/tradable-products/vix",
+          "label": "Cboe · VIX"
+        }
+      ],
+      "title": "Was die Kreditdaten vor dem Wochenstart aussagen",
+      "summary": "Vom 18. bis 23. Dezember sanken die Risikoaufschläge für US-Hochzinsanleihen von 365 auf 355 Basispunkte und für Euro-Hochzinsanleihen von 360 auf 352. Bei Unternehmensanleihen aus Schwellenländern sank der Vergleichswert von 197 auf 193.",
+      "direction": "Gemischt für das Rückschlagrisiko am Montag",
+      "effect": "Vor Weihnachten verlangten Anleiheinvestoren etwas weniger Aufschlag für Kreditrisiken. Die Rendite zehnjähriger US-Staatsanleihen lag am 24. Dezember aber bei 5,04 %. Damit bleibt die Basis für neue Finanzierungen teuer.",
+      "counter": "Die Kreditreihen enden vor den jüngsten Kursverlusten in Asien. Auch der US-Volatilitätsindex VIX mit 14,82 Punkten stammt noch vom verkürzten Donnerstag.",
+      "next": "Ein Warnsignal wäre eine erneute Ausweitung der Aufschläge über das Niveau vom 18. Dezember zusammen mit einer Mehrheit fallender Aktien. Stabile Aufschläge und mehr Gewinner würden das Risiko mindern.",
+      "origin": "Hintergrund · ICE BofA über FRED · 18.–23.12.2026 · US-Finanzministerium und Cboe · 24.12.2026",
+      "kind": "analyse",
+      "docId": "desk-risiko-kredit-20261226",
+      "version": "2c6319ae4447e3c752e7",
+      "key": "desk-risiko-kredit-20261226@2c6319ae4447e3c752e7",
+      "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
+      "source": "ECLIPTIC · Tagesanalyse",
+      "provider": "desk",
+      "publishedAt": "2026-12-26T12:21:59+01:00"
     },
     {
       "ids": [],
@@ -41,265 +219,60 @@
       ],
       "links": [
         {
-          "url": "https://www.mof.gov.cn/zhengwuxinxi/caizhengxinwen/202612/t20261225_4007323.htm",
-          "label": "Finanzministerium · Konferenz vom 25. Dezember"
+          "url": "https://www.stats.gov.cn/xw/tjxw/tzgg/202512/t20251224_1962137.html",
+          "label": "Statistikamt · Veröffentlichungskalender, Zeile 15"
         },
         {
-          "url": "https://www.mof.gov.cn/zhengwuxinxi/caizhengxinwen/202612/t20261212_4006396.htm",
-          "label": "Finanzministerium · Bisheriger Kurs"
+          "url": "https://www.stats.gov.cn/sj/zxfbhjd/202611/t20261127_1965949.html",
+          "label": "Statistikamt · Industriegewinne bis Oktober"
         }
       ],
-      "title": "China will 2027 mehr Geld für die Binnennachfrage bereitstellen",
-      "summary": "Chinas Finanzministerium hat die Pläne vom 12. Dezember konkretisiert. Der Staat will die Ausgaben erhöhen, mehr Geld an lokale Verwaltungen überweisen und private Investitionen fördern.",
-      "direction": "Offen bleibt die Stärke des Nachfrageimpulses",
-      "effect": "Wenn Kommunen Projekte schneller bezahlen, könnten Auftragnehmer früher an ihr Geld kommen. Für den Konsum zählt, wie viel bei den Haushalten ankommt.",
-      "counter": "Eine expansivere Politik war bereits angekündigt. Eine Gesamtsumme fehlt. Ein Teil der Mittel könnte in die Bereinigung alter Schulden fließen.",
-      "next": "Beim Haushalt 2027 auf zusätzliche Investitionsmittel und den Zeitplan der Auszahlungen achten. Neue Aufträge würden die Wirkung besser zeigen als höhere Kreditobergrenzen.",
-      "origin": "Finanzministerium China · 12. und 25.12.2026",
+      "title": "In der Nacht zum Sonntag kommen Chinas Industriegewinne",
+      "summary": "Für Sonntag, 27. Dezember, um 02:30 Uhr MEZ stehen die Gewinne größerer chinesischer Industrieunternehmen von Januar bis November im Kalender. Bis Oktober lagen sie 16,0 % über dem Vorjahreszeitraum.",
+      "direction": "Offen bleibt die Breite des Gewinnwachstums",
+      "effect": "Die Aufschlüsselung nach Branchen zeigt, ob die Erträge in vielen Teilen der Industrie wachsen oder ob wenige große Branchen den Durchschnitt hochziehen.",
+      "counter": "Die Zahlen reichen nur bis November. Sie können noch keine Wirkung der im Dezember angekündigten Haushaltspolitik für 2027 zeigen.",
+      "next": "Die kumulierte Wachstumsrate mit den ersten zehn Monaten vergleichen. Für die jüngste Dynamik zusätzlich den November für sich betrachten.",
+      "origin": "Nationales Statistikamt China · Kalender 2026 und Vergleichsdaten vom 27.11.2026",
       "kind": "markt",
-      "docId": "desk-china-fiskalplan-2027",
-      "version": "1c2ba604dac1e5d9ec37",
-      "key": "desk-china-fiskalplan-2027@1c2ba604dac1e5d9ec37",
-      "url": "https://www.mof.gov.cn/zhengwuxinxi/caizhengxinwen/202612/t20261225_4007323.htm",
+      "docId": "desk-termine-20261226",
+      "version": "607a772e534db27b7233",
+      "key": "desk-termine-20261226@607a772e534db27b7233",
+      "url": "https://www.stats.gov.cn/xw/tjxw/tzgg/202512/t20251224_1962137.html",
       "source": "ECLIPTIC · Tagesanalyse",
       "provider": "desk",
-      "publishedAt": "2026-12-25T20:33:43+01:00"
+      "publishedAt": "2026-12-26T12:21:59+01:00"
     },
     {
       "ids": [],
       "labels": [
-        "USA"
+        "Europa"
       ],
       "links": [
         {
-          "url": "https://www.streetinsider.com/Reuters/Wall%2BStreet%2Brises%2Bon%2Btrade%2Boptimism%2C%2Bmegacap%2Bgains%2Bahead%2Bof%2BChristmas/27514280.html",
-          "label": "Reuters · Donnerstag"
+          "url": "https://www.lme.com/-/media/files/news/notices/2026/12/general-updates-26-305-lme-aluminium--amendment-to-the-backwardation-cap-and-delivery-deferral-mecha.pdf",
+          "label": "LME · Änderung und erster Handelstag"
         },
         {
-          "url": "https://in.marketscreener.com/news/wall-st-ends-higher-on-nvidia-but-trade-choppy-as-inflation-data-spurs-caution-ce7959dad18bf023",
-          "label": "Reuters · Mittwoch"
-        },
-        {
-          "url": "https://www.nyse.com/trade/hours-calendars",
-          "label": "NYSE · Handelszeiten"
-        },
-        {
-          "url": "https://www.spglobal.com/spdji/en/landing/investment-themes/sectors/",
-          "label": "S&P Global · Branchen"
+          "url": "https://www.lme.com/Trading/Trading-venues/Trading-times",
+          "label": "LME · Handelszeiten"
         }
       ],
-      "title": "Mehr US-Aktien steigen, doch an der Nasdaq überwiegen weiter die Jahrestiefs",
-      "summary": "Am verkürzten Donnerstag stieg der S&P 500 um 0,71 %, der Nasdaq Composite um 0,63 %. An der Nasdaq drehten die Mehrheitsverhältnisse. Auf 3.144 Gewinner kamen 1.446 Verlierer, am Mittwoch waren es 2.225 zu 2.460.",
-      "direction": "Gemischt für die Stabilität der Erholung",
-      "effect": "Alle elf Sektoren im S&P 500 legten zu. Immobilien (+1,19 %) übertrafen IT (+0,51 %). Im Nasdaq Composite sank die Zahl neuer 52-Wochen-Tiefs von 155 auf 110, die der Hochs stieg von 32 auf 47. Der US-Halbleiterindex verlor über die Woche 4,4 %.",
-      "counter": "Reuters meldete 10,42 Mrd. gehandelte Aktien gegenüber 18,6 Mrd. im 20-Tage-Mittel. Der Vergleich berücksichtigt den frühen Schluss um 19 Uhr MEZ nicht. Das Volumen misst keine Kapitalzuflüsse.",
-      "next": "Am Montag zählt, ob beim regulären Handel wieder mehr Aktien neue Hochs als neue Tiefs erreichen. Eine Rückkehr zur Verlierermehrheit würde die Erholung infrage stellen.",
-      "origin": "S&P Dow Jones Indices und Reuters · US-Kassaschluss 23. und 24.12.2026",
-      "kind": "markt",
-      "docId": "desk-marktbreite-20261224",
-      "version": "711717382483f73cd34d",
-      "key": "desk-marktbreite-20261224@711717382483f73cd34d",
-      "url": "https://www.streetinsider.com/Reuters/Wall%2BStreet%2Brises%2Bon%2Btrade%2Boptimism%2C%2Bmegacap%2Bgains%2Bahead%2Bof%2BChristmas/27514280.html",
-      "source": "ECLIPTIC · Tagesanalyse",
-      "provider": "desk",
-      "publishedAt": "2026-12-25T20:33:43+01:00"
-    },
-    {
-      "ids": [
-        "4465.T"
-      ],
-      "labels": [
-        "Konzerne"
-      ],
-      "links": [
-        {
-          "url": "https://cdn.ticker-code.com/tdnet/pdf/4465/140120261224502713.pdf",
-          "label": "Niitaka · Prognoseänderung"
-        },
-        {
-          "url": "https://www2.jpx.co.jp/disc/44650/140120261224502674.pdf",
-          "label": "JPX · Zwischenbilanz und Termine"
-        },
-        {
-          "url": "https://s.kabutan.jp/stocks/4465/historical_prices/daily/",
-          "label": "Kabutan · Tageskurse und Volumen"
-        }
-      ],
-      "title": "Niitaka erwartet trotz niedrigerer Umsatzprognose deutlich mehr Gewinn",
-      "summary": "Der japanische Reinigungsmittelhersteller hat am 24. Dezember den erwarteten Betriebsgewinn bis Mai 2027 von 1,80 auf 2,25 Mrd. Yen erhöht. Die Umsatzprognose sinkt von 27,5 auf 27,3 Mrd. Yen.",
-      "direction": "Positiv für die erwartete operative Marge",
-      "effect": "Die geplante Marge steigt rechnerisch von 6,5 auf 8,2 %. Die Aktie schloss am 25. Dezember in Tokio bei 2.770 Yen nach 2.620 Yen. Das entspricht dem Zehnfachen des prognostizierten Gewinns von 276,02 Yen je Aktie.",
-      "counter": "Die Vorräte stiegen seit Ende Mai um rund 32 % und binden Kapital. Am Freitag wurden 44.800 Aktien gehandelt, das 4,1-Fache des Medians der 20 vorigen Sitzungen. Die Tagesspanne betrug 2.720 bis 2.789 Yen. Der Abgleich mit der App ist offen.",
-      "next": "Am 14. Januar zählt im Halbjahresbericht der operative Cashflow. Hält bei einem Rücksetzer der Bereich vom früheren 20-Tage-Hoch bei 2.671 Yen bis zum jüngsten Tagestief bei 2.720 Yen? Ein Schluss darunter würde den Ausbruch infrage stellen. Eine Wochenstütze ist noch unbestätigt.",
-      "origin": "Niitaka und JPX · 24.12.2026 · Kabutan, Tokio 25.12.2026",
-      "kind": "idee",
-      "docId": "desk-niitaka-prognose-202705",
-      "version": "ca4d2b889247aaea0613",
-      "key": "desk-niitaka-prognose-202705@ca4d2b889247aaea0613",
-      "url": "https://cdn.ticker-code.com/tdnet/pdf/4465/140120261224502713.pdf",
-      "source": "ECLIPTIC · Tagesanalyse",
-      "provider": "desk",
-      "publishedAt": "2026-12-25T20:33:43+01:00"
-    },
-    {
-      "ids": [
-        "META"
-      ],
-      "labels": [
-        "Europa",
-        "Konzerne"
-      ],
-      "links": [
-        {
-          "url": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2026/12/verkoop-meta-bril-in-nederland-verboden",
-          "label": "Rechtbank Amsterdam · Beschluss und Geltungsbereich"
-        },
-        {
-          "url": "https://www.synthszr.com/de/posts/gericht-verbietet-metas-brillen-und-agenten-suchen-ihre-liebe-bei-der-arbeit",
-          "label": "Synthszr · Ausgabe 361"
-        },
-        {
-          "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/meta-20260930.htm",
-          "label": "SEC · Meta, Quartalsbericht"
-        },
-        {
-          "url": "https://investor.atmeta.com/stock-info/?section=stockdata",
-          "label": "Meta · Schlusskurs"
-        },
-        {
-          "url": "https://stockanalysis.com/stocks/meta/history/",
-          "label": "Stock Analysis · Kurse und Volumen"
-        }
-      ],
-      "title": "Meta muss den Brillenverkauf in den Niederlanden stoppen",
-      "summary": "Das Amsterdamer Gericht hat den Verkauf am 24. Dezember per Eilentscheidung untersagt. Meta darf Aufnahmen von Menschen mit Wohnsitz in den Niederlanden auch nicht mehr für das KI-Training verwenden.",
-      "direction": "Belastend für den lokalen Brillenabsatz",
-      "effect": "Der Verkaufsstopp trifft einen Teil von Reality Labs. Die gesamte Sparte erzielte im dritten Quartal 443 Mio. USD Umsatz, knapp 0,7 % des Konzernumsatzes. Wie viel davon auf Brillen in den Niederlanden entfiel, ist offen.",
-      "counter": "Ein Schaden im Werbegeschäft ist nicht belegt. Am 24. Dezember lag der US-Schluss wie in der App bei 736,89 USD nach 730,22 USD. Der Kurs blieb damit knapp unter dem Hoch der vorigen 20 Sitzungen von 737 USD. Das Volumen am verkürzten Handelstag erreichte 37 % des 20-Tage-Medians. Daraus lässt sich keine Urteilswirkung ablesen.",
-      "next": "Ab 18. Januar 2027 droht bei Verstößen ein Zwangsgeld. Ähnliche Entscheidungen in weiteren Absatzmärkten würden das Risiko vergrößern. Eine gerichtliche Aufhebung würde es mindern.",
-      "origin": "Synthszr · 25.12.2026 · Gericht Amsterdam · 24.12.2026 · Meta, Quartal bis 30.09.2026",
+      "title": "Aluminium kann ab Dienstag weniger knapp wirken, als es ist",
+      "summary": "Hintergrund zur Wiedereröffnung in London am 29. Dezember. Die London Metal Exchange hat die zulässige Tagesprämie für Aluminium mit Lieferung am nächsten statt am übernächsten Geschäftstag von 0,50 auf 0,25 % des Kassapreises gesenkt.",
+      "direction": "Gemischt für die Beurteilung von Lieferengpässen",
+      "effect": "Der Deckel kann den sichtbaren Preisaufschlag drücken, obwohl kurzfristig kaum zusätzliches Metall verfügbar ist.",
+      "counter": "Die vorläufige Regel begrenzt den Preisabstand zwischen den Lieferterminen. Sie sagt wenig über die Entwicklung des Aluminiumpreises insgesamt aus.",
+      "next": "Ab Dienstag den Aufschlag mit verfügbaren Lagerbeständen und Lieferzeiten vergleichen. Erst steigende Bestände und kürzere Fristen würden eine Entspannung stützen.",
+      "origin": "London Metal Exchange · Mitteilung 26/305 vom 24.12.2026",
       "kind": "analyse",
-      "docId": "desk-meta-brillen-niederlande-20261224",
-      "version": "e3a4a9349632e56a3028",
-      "key": "desk-meta-brillen-niederlande-20261224@e3a4a9349632e56a3028",
-      "url": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2026/12/verkoop-meta-bril-in-nederland-verboden",
+      "docId": "desk-lme-aluminium-tom-next-20261224",
+      "version": "94df605c31ac5c45df04",
+      "key": "desk-lme-aluminium-tom-next-20261224@94df605c31ac5c45df04",
+      "url": "https://www.lme.com/-/media/files/news/notices/2026/12/general-updates-26-305-lme-aluminium--amendment-to-the-backwardation-cap-and-delivery-deferral-mecha.pdf",
       "source": "ECLIPTIC · Tagesanalyse",
       "provider": "desk",
-      "publishedAt": "2026-12-25T20:33:43+01:00"
-    },
-    {
-      "ids": [],
-      "labels": [
-        "USA"
-      ],
-      "links": [
-        {
-          "url": "https://www.cboe.com/tradable-products/vix",
-          "label": "Cboe · VIX"
-        },
-        {
-          "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-          "label": "FRED · Hochzinsanleihen"
-        },
-        {
-          "url": "https://fred.stlouisfed.org/series/BAMLC0A0CM",
-          "label": "FRED · Investment Grade"
-        },
-        {
-          "url": "https://finance.yahoo.com/markets/options/articles/daily-etf-flows-rsp-demand-231225805.html",
-          "label": "ETF.com · Tagesflüsse"
-        },
-        {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/etf-league-tables-jpmorgan-etfs-231227546.html",
-          "label": "ETF.com · Stichtag der Anbietertabelle"
-        }
-      ],
-      "title": "US-Risikoaufschläge sinken leicht, die Feiertagsdaten bleiben lückenhaft",
-      "summary": "Der VIX sank am 24. Dezember von 15,68 auf 14,82 Punkte. Die jüngsten geprüften US-Kreditdaten stammen vom 23. Dezember. Bei Hochzinsanleihen fiel der Risikoaufschlag um drei auf 355 Basispunkte, bei guter Bonität um einen auf 96.",
-      "direction": "Gemischt für den nächsten Handelstag",
-      "effect": "Geringere Aufschläge entlasten Unternehmen, die Schulden refinanzieren müssen. Für den 23. Dezember meldete ETF.com netto rund 9,64 Mrd. USD Zuflüsse in US-gelistete ETFs. Davon entfielen rund 3,26 Mrd. USD auf US-Aktienfonds.",
-      "counter": "Die Flüsse liegen einen Tag vor dem jüngsten US-Börsenschluss. Niedrige erwartete Schwankungen vor den Feiertagen schließen abrupte Bewegungen bei dünnem Handel nicht aus.",
-      "next": "Das Rückschlagrisiko steigt, wenn am Montag wieder mehr Titel fallen als steigen und die Kreditaufschläge anziehen. Mehr neue Hochs als Tiefs bei stabilen Aufschlägen würden entlasten.",
-      "origin": "Cboe · 24.12.2026 · ICE BofA und ETF.com · Daten vom 23.12.2026",
-      "kind": "analyse",
-      "docId": "desk-risiko-us-20261225",
-      "version": "fca79865da37eaa3fd66",
-      "key": "desk-risiko-us-20261225@fca79865da37eaa3fd66",
-      "url": "https://www.cboe.com/tradable-products/vix",
-      "source": "ECLIPTIC · Tagesanalyse",
-      "provider": "desk",
-      "publishedAt": "2026-12-25T20:33:43+01:00"
-    },
-    {
-      "ids": [],
-      "labels": [
-        "Gold & Silber"
-      ],
-      "links": [
-        {
-          "url": "https://www.dtnpf.com/agriculture/web/ag/news/world-policy/article/2026/12/24/oil-ends-christmas-week-lower-amid",
-          "label": "DTN · Ölkontrakte"
-        },
-        {
-          "url": "https://www.nasdaq.com/articles/dollar-slips-stocks-rally-and-crude-prices-fall",
-          "label": "Barchart · Gold und Silber"
-        }
-      ],
-      "title": "Silber legt stärker zu als Gold, die Ölsorten laufen auseinander",
-      "summary": "Am 24. Dezember gewann der März-Kontrakt für Silber 2,26 %, der Februar-Kontrakt für Gold 0,78 %. Bei Öl stieg Brent für Februar auf 90,80 USD je Barrel, während WTI für denselben Monat auf 80,93 USD fiel.",
-      "direction": "Gemischt für Rohstoffkosten",
-      "effect": "Für Abnehmer mit Brent als Preisreferenz kam der Rückgang der US-Sorte WTI nicht an. Zwischen beiden lagen zum Schluss 9,87 USD je Barrel.",
-      "counter": "Das sind Terminpreise vom Donnerstag. Die Bewegung bei den Metallen belegt für sich genommen keine Flucht in sichere Anlagen.",
-      "next": "Nach den Feiertagen zählt, ob sich der Abstand zwischen Brent und WTI bei regulärem Handelsvolumen hält.",
-      "origin": "DTN und Barchart über Nasdaq · Terminbörsen, 24.12.2026",
-      "kind": "markt",
-      "docId": "desk-rohstoffe-20261224",
-      "version": "1d3c05c394a9f2128270",
-      "key": "desk-rohstoffe-20261224@1d3c05c394a9f2128270",
-      "url": "https://www.dtnpf.com/agriculture/web/ag/news/world-policy/article/2026/12/24/oil-ends-christmas-week-lower-amid",
-      "source": "ECLIPTIC · Tagesanalyse",
-      "provider": "desk",
-      "publishedAt": "2026-12-25T20:33:43+01:00"
-    },
-    {
-      "ids": [],
-      "labels": [
-        "Europa",
-        "USA"
-      ],
-      "links": [
-        {
-          "url": "https://www.president.gov.ua/en/news/sogodni-vvecheri-o-23-j-za-kiyevom-maye-pochatisya-pershij-e-107945",
-          "label": "Ukraine · Zeitplan"
-        },
-        {
-          "url": "https://www.presidentti.fi/joint-statement-by-the-leaders-of-the-nordic-baltic-eight/",
-          "label": "Präsidialamt Finnland · Gemeinsame Erklärung"
-        },
-        {
-          "url": "https://www.cashmarket.deutsche-boerse.com/cash-de/Handel/handelskalender-und-zeiten",
-          "label": "Deutsche Börse · Kalender"
-        },
-        {
-          "url": "https://www.nyse.com/trade/hours-calendars",
-          "label": "NYSE · Handelskalender"
-        }
-      ],
-      "title": "Die erste Weihnachtspause in der Ukraine soll um 22 Uhr MEZ enden",
-      "summary": "Die erste 48-stündige Feuerpause war ab 23. Dezember um 22 Uhr MEZ geplant. Am 25. Dezember meldeten die nordischen und baltischen Länder, dass es auch nach Beginn noch Angriffe gab.",
-      "direction": "Offen bleibt das Risiko für die Energieversorgung",
-      "effect": "Neue Schäden an der Energieinfrastruktur könnten den Importbedarf der Ukraine erhöhen. Ein konkreter Ausfall lässt sich aus dem Zeitplan allein nicht ableiten.",
-      "counter": "Xetra und die US-Aktienbörsen blieben am Freitag geschlossen. Der letzte reguläre Handel war auf Xetra am Mittwoch und in den USA am Donnerstag.",
-      "next": "Entscheidend sind bestätigte Schäden oder eine Verlängerung der Feuerpause. Der nächste reguläre Haupthandel beginnt am Montag, 28. Dezember, auf Xetra um 9 Uhr und an der NYSE um 15.30 Uhr MEZ.",
-      "origin": "Präsidialamt Ukraine · 23.12.2026 · Nordisch-baltische Erklärung · 25.12.2026 · Börsenkalender 2026",
-      "kind": "markt",
-      "docId": "desk-termine-20261225",
-      "version": "41ff6561d7f4cfa05b76",
-      "key": "desk-termine-20261225@41ff6561d7f4cfa05b76",
-      "url": "https://www.president.gov.ua/en/news/sogodni-vvecheri-o-23-j-za-kiyevom-maye-pochatisya-pershij-e-107945",
-      "source": "ECLIPTIC · Tagesanalyse",
-      "provider": "desk",
-      "publishedAt": "2026-12-25T20:33:43+01:00"
+      "publishedAt": "2026-12-26T12:21:59+01:00"
     }
   ]
 }
