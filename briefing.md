@@ -1,5 +1,5 @@
 # ECLIPTIC · Morgenbriefing
-Stand 2026-12-26T11:56:39.468Z (UTC). Veröffentlichungszeit je Quelle beachten.
+Stand 2026-12-26T17:42:30.452Z (UTC). Veröffentlichungszeit je Quelle beachten.
 Automatische Auswahl. Quelleninhalte sind unbestätigt, soweit ein konkreter Abgleich fehlt.
 
 ## Kurzüberblick
@@ -32,7 +32,6 @@ Keine hinreichend gestützte positive Gewinnrevision. Kein direkter Insiderkauf 
 - Podcast · OpenAI · Werbung · 2026-12-25T23:15:00.000Z · offen Welche Werbeformate sind bereits verfügbar? Die Angabe zu OpenAI ist noch ungeprüft. https://www.doppelgaenger.io/warum-bremst-mckinsey-seine-groessten-ki-626/
 - Podcast · OpenAI · Modellvergleich · 2026-12-25T23:15:00.000Z · offen Welche Modelle wurden wann und mit welcher Kennzahl verglichen? Die Angabe zu OpenAI ist noch ungeprüft. https://www.doppelgaenger.io/warum-bremst-mckinsey-seine-groessten-ki-626/
 - Podcast · Anthropic · KI-Produkte · 2026-12-25T23:15:00.000Z · offen Welche Funktionen sind bereits für Kunden verfügbar? Die Angabe zu Anthropic ist noch ungeprüft. https://www.doppelgaenger.io/warum-bremst-mckinsey-seine-groessten-ki-626/
-Synthszr konnte nicht vollständig aktualisiert werden.
 
 ### Nächste Termine · UTC
 Keine bestätigten Termine im Kalender.
@@ -87,15 +86,14 @@ Keine bestätigten Termine im Kalender.
   Newsletter https://www.synthszr.com/de/posts/chipkriege-xi-jinping-setzt-trump-unter-massiven-druck
 
 ## Börsenpresse · offene Fragen zu den letzten 24 Stunden
+- Costco · Yahoo · 2026-12-26T14:33:00.000Z · Der Bericht behandelt die Nachfrage im Handel. Was entfällt auf höhere Stückzahlen, was auf Preise und Rabatte? https://api.stocksscores.com/api/news/out/dc7867e0cc4a2c5f76321f58fcd8fd70d54e2d20cedd182329d6f50265b747b2
+- Anthropic · Yahoo · 2026-12-26T13:09:07.000Z · Der Beitrag fragt nach der Rolle von Anthropic bei den KI-Ausgaben von Unternehmen. Wie viele Firmen haben bereits verbindliche Verträge geschlossen? https://api.stocksscores.com/api/news/out/c771e412bb3fcbdb1e2efa70efb1dd2e8c06c8b03f64b9c665a58671070f345e
+- Meta · Benzinga · 2026-12-26T09:58:24.000Z · Der Bericht vergleicht Metas Position im Markt für vernetzte Brillen. Wie viele Geräte verkauft Meta an Endkunden? https://api.stocksscores.com/api/news/out/db7f038d9705a265f13ebaeb47ed829939c177e9cecea464a20266557dea24cc
+- Amazon · SeekingAlpha · 2026-12-26T06:54:37.000Z · Im Fokus steht Amazons Cloud-Geschäft. Wie entwickeln sich Auslastung und Marge von AWS? https://api.stocksscores.com/api/news/out/ab80cfe48f376d231911dfeebf49d7145a87b32bf270b2e98fcbf929351e4421
+- Tesla · Yahoo · 2026-12-26T06:46:46.000Z · Der Bericht behandelt Teslas Software für automatisiertes Fahren. Welche Funktionen sind zugelassen und wann müssen Fahrer eingreifen? https://api.stocksscores.com/api/news/out/a8a692dd17eddeb77ccd999165689dfbc8826ecb668ad8c4d02beefa35f57def
 - Boeing · Yahoo · 2026-12-26T05:09:08.000Z · Es geht um ein Beschaffungsvorhaben in der Luftfahrt oder Verteidigung. Ist die Bestellung finanziert oder lediglich angekündigt? https://api.stocksscores.com/api/news/out/c0a724c8ee005da80673c0acc84d31d5db72ed477403caeb269e1821bb9d5bfd
-- Meta · Yahoo · 2026-12-26T04:09:54.000Z · Der Bericht vergleicht Metas Position im Markt für vernetzte Brillen. Wie viele Geräte verkauft Meta an Endkunden? https://api.stocksscores.com/api/news/out/a07d3f3d67f1559d0af795a76b7551fa2e92eb9d18878d223617592e1f708ae3
-- Tesla · Yahoo · 2026-12-26T03:08:25.000Z · Es geht um Absatzdaten für Tesla-Fahrzeuge. Wie unterscheiden sich Auslieferungen und Neuzulassungen nach Region? https://api.stocksscores.com/api/news/out/62cc119e2a07620ac7c3f7745a62b4cbeedc4bdacf9c3d763f3f1ff2455f841c
-- Alphabet · Yahoo · 2026-12-26T00:17:00.000Z · Der Beitrag ordnet YouTube im Geschäft mit Onlinevideos ein. Wie entwickeln sich Sehdauer und Werbeerlöse je Nutzer? https://api.stocksscores.com/api/news/out/a1f66d6b94cc37ddc5d4da91c6640270a503146a4b8cc94dd0c25fa173936abf
-- Anthropic · Yahoo · 2026-12-25T22:15:00.000Z · Der Beitrag beschäftigt sich mit Anthropics KI-Modell Claude. Wie verändern sich Nutzungskosten und Erlöse je Kunde? https://api.stocksscores.com/api/news/out/204fc559f3e30458c9de3fb9c60e9670eecdeebedd1d228a860f91530956350d
-- Microsoft · Yahoo · 2026-12-25T14:50:45.000Z · Der Beitrag behandelt Microsofts Cloud-Plattform Azure. Welcher Teil des Wachstums entfällt auf KI-Dienste? https://api.stocksscores.com/api/news/out/aaa0c4b811b0f94981a5a40d70edad8e7d80181029d5cd7d64ef4ac50d774a10
 
 ## Weitere Originalquellen · bis 72 Stunden
 - National Bureau of Statistics of China · 2026-12-24T01:30:00.000Z · Market Prices of Important Means of Production in Circulation,December 11-20, 2026 https://www.stats.gov.cn/english/PressRelease/202612/t20261223_1966147.html
-- U.S. Bureau of Economic Analysis · 2026-12-23T13:30:00.000Z · Personal Income and Outlays, November 2026 https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026
 - EZB · 2026-12-24T07:00:00.000Z · Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html
 - Cloudflare · 2026-12-23T20:11:04.000Z · Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation https://blog.cloudflare.com/tepd-disaggregation/
