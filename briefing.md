@@ -1,11 +1,13 @@
 # ECLIPTIC · Morgenbriefing
-Stand 2026-12-26T11:00:28.808Z (UTC). Veröffentlichungszeit je Quelle beachten.
+Stand 2026-12-26T11:56:39.468Z (UTC). Veröffentlichungszeit je Quelle beachten.
 Automatische Auswahl. Quelleninhalte sind unbestätigt, soweit ein konkreter Abgleich fehlt.
 
 ## Kurzüberblick
 
 ### Global Markets
-Keine ausreichend belegte neue Hauptmeldung.
+- In China fallen 86 % der Aktien, zugleich fließt mehr Geld in ETFs · 2026-12-26T12:21:59+01:00 · An den Börsen Shanghai, Shenzhen und Peking stiegen am Freitag nur 734 von 5.582 Titeln. 4.786 fielen, 62 blieben unverändert. Der Anteil der Gewinner sank von 52,7 auf 13,1 %. Die heute veröffentlichten Zahlen zu Aktien-ETFs zeigen die Gegenbewegung. https://wap.stockstar.com/detail/KX2026122600004456
+- In der Nacht zum Sonntag kommen Chinas Industriegewinne · 2026-12-26T12:21:59+01:00 · Für Sonntag, 27. Dezember, um 02:30 Uhr MEZ stehen die Gewinne größerer chinesischer Industrieunternehmen von Januar bis November im Kalender. Bis Oktober lagen sie 16,0 % über dem Vorjahreszeitraum. https://www.stats.gov.cn/xw/tjxw/tzgg/202512/t20251224_1962137.html
+- Aluminium kann ab Dienstag weniger knapp wirken, als es ist · 2026-12-26T12:21:59+01:00 · Hintergrund zur Wiedereröffnung in London am 29. Dezember. Die London Metal Exchange hat die zulässige Tagesprämie für Aluminium mit Lieferung am nächsten statt am übernächsten Geschäftstag von 0,50 auf 0,25 % des Kassapreises gesenkt. https://www.lme.com/-/media/files/news/notices/2026/12/general-updates-26-305-lme-aluminium--amendment-to-the-backwardation-cap-and-delivery-deferral-mecha.pdf
 
 ### Market Intelligence
 Am 24.12. stiegen 72 % der 3.806 erfassten US-Notierungen. Kommunikation +0,91 %, Gesundheit +0,27 %.
@@ -30,18 +32,28 @@ Keine hinreichend gestützte positive Gewinnrevision. Kein direkter Insiderkauf 
 - Podcast · OpenAI · Werbung · 2026-12-25T23:15:00.000Z · offen Welche Werbeformate sind bereits verfügbar? Die Angabe zu OpenAI ist noch ungeprüft. https://www.doppelgaenger.io/warum-bremst-mckinsey-seine-groessten-ki-626/
 - Podcast · OpenAI · Modellvergleich · 2026-12-25T23:15:00.000Z · offen Welche Modelle wurden wann und mit welcher Kennzahl verglichen? Die Angabe zu OpenAI ist noch ungeprüft. https://www.doppelgaenger.io/warum-bremst-mckinsey-seine-groessten-ki-626/
 - Podcast · Anthropic · KI-Produkte · 2026-12-25T23:15:00.000Z · offen Welche Funktionen sind bereits für Kunden verfügbar? Die Angabe zu Anthropic ist noch ungeprüft. https://www.doppelgaenger.io/warum-bremst-mckinsey-seine-groessten-ki-626/
+Synthszr konnte nicht vollständig aktualisiert werden.
 
 ### Nächste Termine · UTC
 Keine bestätigten Termine im Kalender.
 
 ### Auswahl der letzten sieben Tage
-5 erfasste Tage. 11 Schwerpunkte aus 105 Meldungen.
-- Welthandel (5 aus 12) · Finanzen (2 aus 4) · Geldpolitik (2 aus 3) · Inflation (1 aus 2)
-- Großbritannien (3 aus 8) · Japan (2 aus 4) · China (2 aus 3) · USA (1 aus 4)
-- gov.uk (3 aus 8) · boj.or.jp (2 aus 4) · destatis.de (1 aus 2) · consilium.europa.eu (1 aus 1)
-- Außerhalb der Auswahl · 2026-12-23T15:39:40.000Z · Statutory guidance: Trade, aircraft and shipping sanctions, civil enforcement: guidance https://www.gov.uk/government/publications/trade-aircraft-and-shipping-sanctions-civil-enforcement-guidance
+5 erfasste Tage. 14 Schwerpunkte aus 112 Meldungen.
+- Welthandel (5 aus 12) · Finanzen (2 aus 5) · Geldpolitik (2 aus 3) · Weitere Unternehmen (1 aus 43)
+- China (4 aus 5) · Großbritannien (3 aus 8) · Europa (2 aus 6) · Japan (2 aus 4)
+- gov.uk (3 aus 8) · boj.or.jp (2 aus 4) · destatis.de (1 aus 2) · stats.gov.cn (1 aus 2)
+- Außerhalb der Auswahl · 2026-12-26T12:21:59+01:00 · Was Chinas Antwort auf die US-Chippläne für Lieferketten bedeutet https://www.mofcom.gov.cn/xwfb/xwfyrth/art/2026/art_4f1aca32e418439db04c76bdc83e97a6.html
 
-## Quellenanhang
+## Geprüfte Tagesanalyse · 2026-12-26T12:21:59+01:00
+- In China fallen 86 % der Aktien, zugleich fließt mehr Geld in ETFs · Gemischt für die Stabilität des chinesischen Aktienmarkts · An den Börsen Shanghai, Shenzhen und Peking stiegen am Freitag nur 734 von 5.582 Titeln. 4.786 fielen, 62 blieben unverändert. Der Anteil der Gewinner sank von 52,7 auf 13,1 %. Die heute veröffentlichten Zahlen zu Aktien-ETFs zeigen die Gegenbewegung. https://wap.stockstar.com/detail/KX2026122600004456
+- Nach Ende der Feuerpause trifft ein Angriff die Infrastruktur in Kyjiw · Belastend für die lokale Versorgung · Nach Ablauf der ersten 48-stündigen Weihnachtspause meldete der Bürgermeister von Kyjiw einen Raketentreffer. In der Nacht fiel am linken Dnipro-Ufer und in Teilen des rechten Ufers die Wasserversorgung aus. https://t.me/vitaliy_klitschko/8563
+- Was Chinas Antwort auf die US-Chippläne für Lieferketten bedeutet · Offen bleibt die Wirkung auf die Beschaffungskosten · Im Podcast und im Newsletter geht es um ein mögliches Ausfuhrverbot für Seltene Erden. Chinas Handelsministerium kündigte am 25. Dezember Gegenmaßnahmen an. Es nannte weder betroffene Rohstoffe noch einen Starttermin. https://www.mofcom.gov.cn/xwfb/xwfyrth/art/2026/art_4f1aca32e418439db04c76bdc83e97a6.html
+- TAKARA verdient mehr an Unternehmensberichten. Wie viel davon bleibt? · Positiv für die operative Marge · Der japanische Dienstleister steigerte von Juni bis November den Umsatz gegenüber dem Vorjahr um 8,1 % und den Betriebsgewinn um 44,9 % auf 3,32 Mrd. Yen. Das Jahresziel blieb am 25. Dezember bei 4,9 Mrd. Yen. Rund 68 % davon sind erreicht. https://www.release.tdnet.info/inbs/140120261223502143.pdf
+- Was die Kreditdaten vor dem Wochenstart aussagen · Gemischt für das Rückschlagrisiko am Montag · Vom 18. bis 23. Dezember sanken die Risikoaufschläge für US-Hochzinsanleihen von 365 auf 355 Basispunkte und für Euro-Hochzinsanleihen von 360 auf 352. Bei Unternehmensanleihen aus Schwellenländern sank der Vergleichswert von 197 auf 193. https://fred.stlouisfed.org/series/BAMLH0A0HYM2
+- In der Nacht zum Sonntag kommen Chinas Industriegewinne · Offen bleibt die Breite des Gewinnwachstums · Für Sonntag, 27. Dezember, um 02:30 Uhr MEZ stehen die Gewinne größerer chinesischer Industrieunternehmen von Januar bis November im Kalender. Bis Oktober lagen sie 16,0 % über dem Vorjahreszeitraum. https://www.stats.gov.cn/xw/tjxw/tzgg/202512/t20251224_1962137.html
+- Aluminium kann ab Dienstag weniger knapp wirken, als es ist · Gemischt für die Beurteilung von Lieferengpässen · Hintergrund zur Wiedereröffnung in London am 29. Dezember. Die London Metal Exchange hat die zulässige Tagesprämie für Aluminium mit Lieferung am nächsten statt am übernächsten Geschäftstag von 0,50 auf 0,25 % des Kassapreises gesenkt. https://www.lme.com/-/media/files/news/notices/2026/12/general-updates-26-305-lme-aluminium--amendment-to-the-backwardation-cap-and-delivery-deferral-mecha.pdf
+
+## Automatische Quellenprüfung
 
 ## Letzte verarbeitete Folge · Doppelgänger
 - faster-whisper-small · 2026-12-25T23:15:00.000Z · Warum bremst McKinsey seine größten KI-Nutzer? #626 https://www.doppelgaenger.io/warum-bremst-mckinsey-seine-groessten-ki-626/
