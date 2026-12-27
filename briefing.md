@@ -1,5 +1,5 @@
 # ECLIPTIC · Morgenbriefing
-Stand 2026-12-27T18:06:09.019Z (UTC). Veröffentlichungszeit je Quelle beachten.
+Stand 2026-12-27T22:21:24.243Z (UTC). Veröffentlichungszeit je Quelle beachten.
 Automatische Auswahl. Quelleninhalte sind unbestätigt, soweit ein konkreter Abgleich fehlt.
 
 ## Kurzüberblick
@@ -30,13 +30,14 @@ Keine hinreichend gestützte positive Gewinnrevision. Kein direkter Insiderkauf 
 - Podcast · OpenAI · Werbung · 2026-12-25T23:15:00.000Z · offen Welche Werbeformate sind bereits verfügbar? Die Angabe zu OpenAI ist noch ungeprüft. https://www.doppelgaenger.io/warum-bremst-mckinsey-seine-groessten-ki-626/
 - Podcast · OpenAI · Modellvergleich · 2026-12-25T23:15:00.000Z · offen Welche Modelle wurden wann und mit welcher Kennzahl verglichen? Die Angabe zu OpenAI ist noch ungeprüft. https://www.doppelgaenger.io/warum-bremst-mckinsey-seine-groessten-ki-626/
 - Podcast · Anthropic · KI-Produkte · 2026-12-25T23:15:00.000Z · offen Welche Funktionen sind bereits für Kunden verfügbar? Die Angabe zu Anthropic ist noch ungeprüft. https://www.doppelgaenger.io/warum-bremst-mckinsey-seine-groessten-ki-626/
+Synthszr konnte nicht vollständig aktualisiert werden.
 
 ### Nächste Termine · UTC
 Keine bestätigten Termine im Kalender.
 
 ### Auswahl der letzten sieben Tage
-6 erfasste Tage. 14 Schwerpunkte aus 119 Meldungen.
-- Welthandel (5 aus 12) · Finanzen (2 aus 5) · Geldpolitik (2 aus 3) · Weitere Unternehmen (1 aus 48)
+6 erfasste Tage. 14 Schwerpunkte aus 116 Meldungen.
+- Welthandel (5 aus 12) · Finanzen (2 aus 5) · Geldpolitik (2 aus 3) · Weitere Unternehmen (1 aus 47)
 - China (4 aus 5) · Großbritannien (3 aus 8) · Europa (2 aus 6) · Japan (2 aus 4)
 - gov.uk (3 aus 8) · boj.or.jp (2 aus 4) · destatis.de (1 aus 2) · stats.gov.cn (1 aus 2)
 - Außerhalb der Auswahl · 2026-12-26T12:21:59+01:00 · Was Chinas Antwort auf die US-Chippläne für Lieferketten bedeutet https://www.mofcom.gov.cn/xwfb/xwfyrth/art/2026/art_4f1aca32e418439db04c76bdc83e97a6.html
@@ -75,11 +76,9 @@ Keine bestätigten Termine im Kalender.
   Newsletter https://www.synthszr.com/de/posts/gericht-verbietet-metas-brillen-und-agenten-suchen-ihre-liebe-bei-der-arbeit
 
 ## Börsenpresse · offene Fragen zu den letzten 24 Stunden
+- Micron · Yahoo · 2026-12-27T17:06:43.000Z · Es geht um die Verfügbarkeit von Speicherchips bei Micron. Welcher Teil der Produktion ist bereits vertraglich gebunden? https://api.stocksscores.com/api/news/out/c88e66eee2ca6bc3858f82f7b22309b1900b5bb3ae54c0f4929d668311ea086f
+- Amazon · Yahoo · 2026-12-27T15:36:50.000Z · Im Fokus steht Amazons Cloud-Geschäft. Wie entwickeln sich Auslastung und Marge von AWS? https://api.stocksscores.com/api/news/out/92990c172d55c72d05a35fff4572ce16344a5f14c1a3435f8314bb57757ca834
 - AMD · Yahoo · 2026-12-27T15:20:09.000Z · Die Meldung greift Erwartungen zum Geschäftsergebnis auf. Was wurde seit der letzten Unternehmensprognose tatsächlich geändert? https://api.stocksscores.com/api/news/out/ecd891d9dc46a8d201f8186656f1b03f84c7ea63ed5aea1b529a418dbfe8052a
 - Netflix · Yahoo · 2026-12-27T13:25:37.000Z · Im Mittelpunkt steht das Geschäft mit Medieninhalten. Trägt der zusätzliche Umsatz die Kosten für Inhalte? https://api.stocksscores.com/api/news/out/6d519dd64b75ba578c9bff77a9c7824e2d470abc993c36baf314a98d61710d33
-- Novo Nordisk · Yahoo · 2026-12-27T13:07:03.000Z · Im Fokus steht die Entwicklung oder Zulassung eines Präparats. Sind klinische Ergebnisse, Zulassung und Erstattung bereits getrennt belegt? https://api.stocksscores.com/api/news/out/4528815d642172ab3d24a014422a0e29ebbf87f8aa1a0be6d6738e9af35b07c9
-- Alphabet · Yahoo · 2026-12-27T12:45:00.000Z · Im Mittelpunkt steht die Rolle von Waymo im Markt für autonome Fahrten. Wie viele bezahlte Fahrten sind je Fahrzeug möglich? https://api.stocksscores.com/api/news/out/3e070aae92e6e5700f09eb51ed712338ab283da54bbc671a73fd939a666305ad
-- Micron · Yahoo · 2026-12-27T11:25:01.000Z · Es geht um die Verfügbarkeit von Speicherchips bei Micron. Welcher Teil der Produktion ist bereits vertraglich gebunden? https://api.stocksscores.com/api/news/out/75b4e24720218fececeb7b1157835493a4d5a4deb928e22a86959184d727c477
-- Tesla · Yahoo · 2026-12-27T09:17:08.000Z · Im Fokus steht Teslas Geschäft mit autonomen Fahrten. Wie viele Fahrzeuge sind ohne Begleitpersonal im Einsatz? https://api.stocksscores.com/api/news/out/244ff61fe919a00d6a3ee497fc93a0ee03f66516db03d7846bd7d510472a06b5
 
 ## Weitere Originalquellen · bis 72 Stunden
