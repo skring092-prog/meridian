@@ -1,5 +1,5 @@
 # ECLIPTIC · Morgenbriefing
-Stand 2026-12-27T01:34:42.164Z (UTC). Veröffentlichungszeit je Quelle beachten.
+Stand 2026-12-27T11:12:11.403Z (UTC). Veröffentlichungszeit je Quelle beachten.
 Automatische Auswahl. Quelleninhalte sind unbestätigt, soweit ein konkreter Abgleich fehlt.
 
 ## Kurzüberblick
@@ -35,8 +35,8 @@ Keine hinreichend gestützte positive Gewinnrevision. Kein direkter Insiderkauf 
 Keine bestätigten Termine im Kalender.
 
 ### Auswahl der letzten sieben Tage
-6 erfasste Tage. 14 Schwerpunkte aus 120 Meldungen.
-- Welthandel (5 aus 12) · Finanzen (2 aus 5) · Geldpolitik (2 aus 3) · Weitere Unternehmen (1 aus 49)
+6 erfasste Tage. 14 Schwerpunkte aus 117 Meldungen.
+- Welthandel (5 aus 12) · Finanzen (2 aus 5) · Geldpolitik (2 aus 3) · Weitere Unternehmen (1 aus 46)
 - China (4 aus 5) · Großbritannien (3 aus 8) · Europa (2 aus 6) · Japan (2 aus 4)
 - gov.uk (3 aus 8) · boj.or.jp (2 aus 4) · destatis.de (1 aus 2) · stats.gov.cn (1 aus 2)
 - Außerhalb der Auswahl · 2026-12-26T12:21:59+01:00 · Was Chinas Antwort auf die US-Chippläne für Lieferketten bedeutet https://www.mofcom.gov.cn/xwfb/xwfyrth/art/2026/art_4f1aca32e418439db04c76bdc83e97a6.html
@@ -59,8 +59,12 @@ Keine bestätigten Termine im Kalender.
 - NVIDIA · Umsatz ab 66:33 · offen · Prüfung · Auf welchen Zeitraum und welchen Geschäftsbereich bezieht sich die Angabe? Die Angabe zu NVIDIA ist noch ungeprüft. 
 
 ## Synthszr
+- Newsletter · 2026-12-27T08:11:04.675Z · ChatGPT wird zum Meta-Interface und verdrängt andere Apps · ChatGPT baut Bedienoberflächen jetzt mitten in der Antwort mit eigenem Compiler / Nordkoreanische Hacker wählten per KI aus 1.400 Opfern Gesichter für Videocalls / Mistral veröffentlicht Large 4 mit Spitzenwerten bei defensiver Cybersicherheit https://www.synthszr.com/de/posts/chatgpt-wird-zum-meta-interface-und-verdraengt-andere-apps
 - Newsletter · 2026-12-26T07:37:44.951Z · Papst Leo XIV. warnt zu Weihnachten vor Risiken der KI · Papst Leo XIV. fordert zu Weihnachten internationale Grenzen für KI / 40C3: Hacker hacken Hamburger Hacker Kongress / Tencent drückt mit Hy4.1-flash und zwölf Milliarden aktiven Parametern die Inferenzkosten https://www.synthszr.com/de/posts/papst-leo-xiv-warnt-zu-weihnachten-vor-risiken-der-ki
-- Newsletter · 2026-12-25T08:04:44.591Z · Gericht verbietet Metas Brillen und Agenten suchen ihre Liebe bei der Arbeit · Amsterdamer Gericht verbietet den Verkauf von Metas KI-Brillen / Pete Hegseth richtet die Cyberstrategie des Pentagons auf offensive Schläge aus / Moonshot AI schaltet Kimi K3.2 Flash zuerst in seinen eigenen Produkten frei https://www.synthszr.com/de/posts/gericht-verbietet-metas-brillen-und-agenten-suchen-ihre-liebe-bei-der-arbeit
+- OpenAI · KI-Produkte · offen · 2026-12-27T08:11:04.675Z · Welche Funktionen sind bereits für Kunden verfügbar? Die Angabe zu OpenAI ist noch ungeprüft. 
+  Newsletter https://www.synthszr.com/de/posts/chatgpt-wird-zum-meta-interface-und-verdraengt-andere-apps
+- Anthropic · KI-Produkte · offen · 2026-12-27T08:11:04.675Z · Welche Funktionen sind bereits für Kunden verfügbar? Die Angabe zu Anthropic ist noch ungeprüft. 
+  Newsletter https://www.synthszr.com/de/posts/chatgpt-wird-zum-meta-interface-und-verdraengt-andere-apps
 - Google · Forderungen · offen · 2026-12-26T07:37:44.951Z · Welche Forderungen stehen an den beiden Bilanzstichtagen aus? Die Angabe zu Google ist noch ungeprüft. 
   Newsletter https://www.synthszr.com/de/posts/papst-leo-xiv-warnt-zu-weihnachten-vor-risiken-der-ki
 - Amazon · KI-Produkte · offen · 2026-12-26T07:37:44.951Z · Welche Funktionen sind bereits für Kunden verfügbar? Die Angabe zu Amazon ist noch ungeprüft. 
@@ -69,18 +73,12 @@ Keine bestätigten Termine im Kalender.
   Newsletter https://www.synthszr.com/de/posts/gericht-verbietet-metas-brillen-und-agenten-suchen-ihre-liebe-bei-der-arbeit
 - Meta · Verfahren · offen · 2026-12-25T08:04:44.591Z · Welche Entscheidung ist bereits rechtskräftig? Die Angabe zu Meta ist noch ungeprüft. 
   Newsletter https://www.synthszr.com/de/posts/gericht-verbietet-metas-brillen-und-agenten-suchen-ihre-liebe-bei-der-arbeit
-- Google · KI-Produkte · offen · 2026-12-24T07:21:07.565Z · Welche Funktionen sind bereits für Kunden verfügbar? Die Angabe zu Google ist noch ungeprüft. 
-  Newsletter https://www.synthszr.com/de/posts/chipkriege-xi-jinping-setzt-trump-unter-massiven-druck
-- Anthropic · KI-Produkte · offen · 2026-12-24T07:21:07.565Z · Welche Funktionen sind bereits für Kunden verfügbar? Die Angabe zu Anthropic ist noch ungeprüft. 
-  Newsletter https://www.synthszr.com/de/posts/chipkriege-xi-jinping-setzt-trump-unter-massiven-druck
 
 ## Börsenpresse · offene Fragen zu den letzten 24 Stunden
+- Tesla · Yahoo · 2026-12-27T09:17:08.000Z · Im Fokus steht Teslas Geschäft mit autonomen Fahrten. Wie viele Fahrzeuge sind ohne Begleitpersonal im Einsatz? https://api.stocksscores.com/api/news/out/244ff61fe919a00d6a3ee497fc93a0ee03f66516db03d7846bd7d510472a06b5
+- Netflix · Yahoo · 2026-12-27T04:17:00.000Z · Im Mittelpunkt steht das Geschäft mit Medieninhalten. Trägt der zusätzliche Umsatz die Kosten für Inhalte? https://api.stocksscores.com/api/news/out/e74b6f871d0e32bd140d54e28e423221587b11df390924f58c3c0e4b3a383664
 - Uber · Yahoo · 2026-12-26T22:05:17.000Z · Der Beitrag behandelt das Geschäft mit Fahrten oder Lieferungen. Wie profitabel ist eine zusätzliche Buchung? https://api.stocksscores.com/api/news/out/d4978a12f2b070a55be6d5bd173f1606b913cc4f0b3fe487c1db9bbdbf1ff6aa
 - Costco · Yahoo · 2026-12-26T14:33:00.000Z · Der Bericht behandelt die Nachfrage im Handel. Was entfällt auf höhere Stückzahlen, was auf Preise und Rabatte? https://api.stocksscores.com/api/news/out/dc7867e0cc4a2c5f76321f58fcd8fd70d54e2d20cedd182329d6f50265b747b2
 - Anthropic · Yahoo · 2026-12-26T13:09:07.000Z · Der Beitrag fragt nach der Rolle von Anthropic bei den KI-Ausgaben von Unternehmen. Wie viele Firmen haben bereits verbindliche Verträge geschlossen? https://api.stocksscores.com/api/news/out/c771e412bb3fcbdb1e2efa70efb1dd2e8c06c8b03f64b9c665a58671070f345e
-- Meta · Benzinga · 2026-12-26T09:58:24.000Z · Der Bericht vergleicht Metas Position im Markt für vernetzte Brillen. Wie viele Geräte verkauft Meta an Endkunden? https://api.stocksscores.com/api/news/out/db7f038d9705a265f13ebaeb47ed829939c177e9cecea464a20266557dea24cc
-- Amazon · SeekingAlpha · 2026-12-26T06:54:37.000Z · Im Fokus steht Amazons Cloud-Geschäft. Wie entwickeln sich Auslastung und Marge von AWS? https://api.stocksscores.com/api/news/out/ab80cfe48f376d231911dfeebf49d7145a87b32bf270b2e98fcbf929351e4421
-- Tesla · Yahoo · 2026-12-26T06:46:46.000Z · Der Bericht behandelt Teslas Software für automatisiertes Fahren. Welche Funktionen sind zugelassen und wann müssen Fahrer eingreifen? https://api.stocksscores.com/api/news/out/a8a692dd17eddeb77ccd999165689dfbc8826ecb668ad8c4d02beefa35f57def
 
 ## Weitere Originalquellen · bis 72 Stunden
-- EZB · 2026-12-24T07:00:00.000Z · Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html
