@@ -1,5 +1,5 @@
 # ECLIPTIC · Morgenbriefing
-Stand 2026-12-27T11:12:11.403Z (UTC). Veröffentlichungszeit je Quelle beachten.
+Stand 2026-12-27T12:06:35.613Z (UTC). Veröffentlichungszeit je Quelle beachten.
 Automatische Auswahl. Quelleninhalte sind unbestätigt, soweit ein konkreter Abgleich fehlt.
 
 ## Kurzüberblick
@@ -30,6 +30,7 @@ Keine hinreichend gestützte positive Gewinnrevision. Kein direkter Insiderkauf 
 - Podcast · OpenAI · Werbung · 2026-12-25T23:15:00.000Z · offen Welche Werbeformate sind bereits verfügbar? Die Angabe zu OpenAI ist noch ungeprüft. https://www.doppelgaenger.io/warum-bremst-mckinsey-seine-groessten-ki-626/
 - Podcast · OpenAI · Modellvergleich · 2026-12-25T23:15:00.000Z · offen Welche Modelle wurden wann und mit welcher Kennzahl verglichen? Die Angabe zu OpenAI ist noch ungeprüft. https://www.doppelgaenger.io/warum-bremst-mckinsey-seine-groessten-ki-626/
 - Podcast · Anthropic · KI-Produkte · 2026-12-25T23:15:00.000Z · offen Welche Funktionen sind bereits für Kunden verfügbar? Die Angabe zu Anthropic ist noch ungeprüft. https://www.doppelgaenger.io/warum-bremst-mckinsey-seine-groessten-ki-626/
+Synthszr konnte nicht vollständig aktualisiert werden.
 
 ### Nächste Termine · UTC
 Keine bestätigten Termine im Kalender.
