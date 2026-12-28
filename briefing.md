@@ -1,11 +1,13 @@
 # ECLIPTIC · Morgenbriefing
-Stand 2026-12-27T22:21:24.243Z (UTC). Veröffentlichungszeit je Quelle beachten.
+Stand 2026-12-28T13:14:29.177Z (UTC). Veröffentlichungszeit je Quelle beachten.
 Automatische Auswahl. Quelleninhalte sind unbestätigt, soweit ein konkreter Abgleich fehlt.
 
 ## Kurzüberblick
 
 ### Global Markets
-Keine ausreichend belegte neue Hauptmeldung.
+- Japans Notenbank diskutiert weitere Zinsschritte · 2026-12-28T09:56:19+01:00 · Die heute um 00:50 Uhr MEZ veröffentlichten Stimmen zur Dezember-Sitzung zeigen, wie stark die Yen-Schwäche die Inflationssorgen prägt. Der Zins von rund 1,5 % war schon am 18. Dezember mit sieben zu zwei Stimmen beschlossen worden. https://www.boj.or.jp/mopo/mpmsche_minu/opinion_2026/opi261218.pdf
+- Chinas Industriegewinne wachsen deutlich langsamer · 2026-12-28T09:56:19+01:00 · Im November verdienten größere Industrieunternehmen 4,9 % mehr als vor einem Jahr. Im Oktober hatte der Zuwachs noch 20,1 % betragen. Gleichzeitig warteten die Betriebe im Schnitt 72,2 Tage auf ihr Geld, 1,1 Tage länger als vor einem Jahr. https://www.stats.gov.cn/sj/zxfb/202612/t20261227_1966160.html
+- Tanker getroffen, Brent im frühen Handel günstiger · 2026-12-28T09:56:19+01:00 · Die Seesicherheitsstelle JMIC meldete am Sonntag einen Treffer im Maschinenraum eines Tankers nordöstlich von Al Jubail. Der Brent-Terminkontrakt lag am Montag um 02:39 Uhr MEZ bei 90,25 US-Dollar je Barrel, 0,61 % unter der vorherigen Abrechnung. https://www.ukmto.org/-/media/ukmto/products/jmic_advisory_update_126_27-dec.pdf?rev=5306461a53e047c4ab6ec97d4acd34ef#page=2
 
 ### Market Intelligence
 Am 24.12. stiegen 72 % der 3.806 erfassten US-Notierungen. Kommunikation +0,91 %, Gesundheit +0,27 %.
@@ -23,26 +25,34 @@ Keine hinreichend gestützte positive Gewinnrevision. Kein direkter Insiderkauf 
 0 von 4 Warnschwellen erreicht. Stand 23.12. · Stressindex -2,26 (unter dem historischen Mittel). Kreditrisiken tragen -0,78, Volatilität -0,66 Punkte bei.
 - Globaler Finanzstress · 2026-12-23 · Stressindex -2,26 (unter dem historischen Mittel). Kreditrisiken tragen -0,78, Volatilität -0,66 Punkte bei. Der Index läuft zwei Geschäftstage nach. Einzelne Märkte können stärker belastet sein. https://www.financialresearch.gov/financial-stress-index/
 - Zehnjährige US-Staatsanleihen · 2026-12-24 · Rendite 5,04 %, Tagesänderung +1 Basispunkte. Steigende Renditen können die Finanzierung verteuern. Auch stärkere Wachstumserwartungen können die Zinsen bewegen. https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve
-- Liquidität am US-Geldmarkt · 2026-12-23 · Besicherter Tageszins (SOFR) 4,19 %. Die mittlere Hälfte des Handelsvolumens lag innerhalb von 8 Basispunkten. Die Zinsspanne ist ein Hinweis auf Finanzierungsbedingungen. Zum Monatsende kann sie vorübergehend steigen. https://www.newyorkfed.org/markets/reference-rates/sofr
+- Liquidität am US-Geldmarkt · 2026-12-24 · Besicherter Tageszins (SOFR) 4,22 %. Die mittlere Hälfte des Handelsvolumens lag innerhalb von 7 Basispunkten. Die Zinsspanne ist ein Hinweis auf Finanzierungsbedingungen. Zum Monatsende kann sie vorübergehend steigen. https://www.newyorkfed.org/markets/reference-rates/sofr
 
 ### Gegenprüfung
 0 belegt · 8 offen · 0 abweichend. Letzte verfügbare Ausgaben.
 - Podcast · OpenAI · Werbung · 2026-12-25T23:15:00.000Z · offen Welche Werbeformate sind bereits verfügbar? Die Angabe zu OpenAI ist noch ungeprüft. https://www.doppelgaenger.io/warum-bremst-mckinsey-seine-groessten-ki-626/
 - Podcast · OpenAI · Modellvergleich · 2026-12-25T23:15:00.000Z · offen Welche Modelle wurden wann und mit welcher Kennzahl verglichen? Die Angabe zu OpenAI ist noch ungeprüft. https://www.doppelgaenger.io/warum-bremst-mckinsey-seine-groessten-ki-626/
 - Podcast · Anthropic · KI-Produkte · 2026-12-25T23:15:00.000Z · offen Welche Funktionen sind bereits für Kunden verfügbar? Die Angabe zu Anthropic ist noch ungeprüft. https://www.doppelgaenger.io/warum-bremst-mckinsey-seine-groessten-ki-626/
-Synthszr konnte nicht vollständig aktualisiert werden.
 
 ### Nächste Termine · UTC
 Keine bestätigten Termine im Kalender.
 
 ### Auswahl der letzten sieben Tage
-6 erfasste Tage. 14 Schwerpunkte aus 116 Meldungen.
-- Welthandel (5 aus 12) · Finanzen (2 aus 5) · Geldpolitik (2 aus 3) · Weitere Unternehmen (1 aus 47)
-- China (4 aus 5) · Großbritannien (3 aus 8) · Europa (2 aus 6) · Japan (2 aus 4)
-- gov.uk (3 aus 8) · boj.or.jp (2 aus 4) · destatis.de (1 aus 2) · stats.gov.cn (1 aus 2)
-- Außerhalb der Auswahl · 2026-12-26T12:21:59+01:00 · Was Chinas Antwort auf die US-Chippläne für Lieferketten bedeutet https://www.mofcom.gov.cn/xwfb/xwfyrth/art/2026/art_4f1aca32e418439db04c76bdc83e97a6.html
+7 erfasste Tage. 17 Schwerpunkte aus 139 Meldungen.
+- Welthandel (5 aus 12) · Geldpolitik (3 aus 5) · Finanzen (2 aus 5) · Gesamtmarkt (2 aus 4)
+- China (5 aus 6) · Großbritannien (3 aus 8) · Japan (3 aus 6) · Europa (2 aus 6)
+- gov.uk (3 aus 8) · boj.or.jp (3 aus 6) · stats.gov.cn (2 aus 3) · destatis.de (1 aus 2)
+- Außerhalb der Auswahl · 2026-12-28T09:56:19+01:00 · Olectra soll 700 Elektrobusse liefern. Entscheidend ist der Geldeingang https://nsearchives.nseindia.in/corporate/OLECTRA_26122026162748_Disclosure26122026.pdf
 
-## Quellenanhang
+## Geprüfte Tagesanalyse · 2026-12-28T09:56:19+01:00
+- Trump will das Chipgesetz ohne Unterschrift passieren lassen · Offen für die Liefertermine der Chipbranche · Am 26. Dezember war die Reaktion des US-Präsidenten offen. Am Sonntag erklärte Trump, er wolle S. 6088 weder unterschreiben noch mit einem Veto stoppen. Für Exportkunden bleibt damit das Risiko längerer Genehmigungsverfahren bestehen. https://www.synthszr.com/de/posts/chipkriege-trump-warnt-vor-dritten-weltkrieg-mit-china
+- Chinas Industriegewinne wachsen deutlich langsamer · Gemischt für Erträge und Liquidität · Im November verdienten größere Industrieunternehmen 4,9 % mehr als vor einem Jahr. Im Oktober hatte der Zuwachs noch 20,1 % betragen. Gleichzeitig warteten die Betriebe im Schnitt 72,2 Tage auf ihr Geld, 1,1 Tage länger als vor einem Jahr. https://www.stats.gov.cn/sj/zxfb/202612/t20261227_1966160.html
+- Japans Notenbank diskutiert weitere Zinsschritte · Offen für Finanzierungskosten in Yen · Die heute um 00:50 Uhr MEZ veröffentlichten Stimmen zur Dezember-Sitzung zeigen, wie stark die Yen-Schwäche die Inflationssorgen prägt. Der Zins von rund 1,5 % war schon am 18. Dezember mit sieben zu zwei Stimmen beschlossen worden. https://www.boj.or.jp/mopo/mpmsche_minu/opinion_2026/opi261218.pdf
+- Olectra soll 700 Elektrobusse liefern. Entscheidend ist der Geldeingang · Positiv für die Auftragslage, Cashflow offen · Die Menge stand bereits im August fest. Neu ist der am 26. Dezember gemeldete Zuschlag an die verbundene Evey Trans. Olectra soll über 20 Monate Busse für rund 8 Mrd. Rupien liefern und zwölf Jahre die Wartung übernehmen. https://nsearchives.nseindia.in/corporate/OLECTRA_26122026162748_Disclosure26122026.pdf
+- Tanker getroffen, Brent im frühen Handel günstiger · Offen für Ölversorgung und Transportkosten · Die Seesicherheitsstelle JMIC meldete am Sonntag einen Treffer im Maschinenraum eines Tankers nordöstlich von Al Jubail. Der Brent-Terminkontrakt lag am Montag um 02:39 Uhr MEZ bei 90,25 US-Dollar je Barrel, 0,61 % unter der vorherigen Abrechnung. https://www.ukmto.org/-/media/ukmto/products/jmic_advisory_update_126_27-dec.pdf?rev=5306461a53e047c4ab6ec97d4acd34ef#page=2
+- Wie breit trägt die Erholung nach der Feiertagspause? · Gemischt für das Risiko zum US-Start · Im verkürzten US-Kassahandel am 24.12. stiegen von 3.806 bei StocksScores erfassten Aktien 72 %. Der Tagesgewinn im Branchenmedian lag bei Kommunikation bei 0,91 %, im Gesundheitssektor bei 0,27 %. https://stocksscores.com/posts/46/
+- US-Handelsstart um 15:30 Uhr, Industrieumfrage ab 16:30 Uhr · Offen für Marktbreite und Liquidität · Seit 09:00 Uhr läuft der Xetra-Kernhandel. London bleibt wegen des nachgeholten Weihnachtsfeiertags geschlossen. Die New Yorker Börse öffnet regulär um 15:30 Uhr. Alle Zeiten gelten für Berlin. https://www.cashmarket.deutsche-boerse.com/cash-en/trading/Xetra
+
+## Automatische Quellenprüfung
 
 ## Letzte verarbeitete Folge · Doppelgänger
 - faster-whisper-small · 2026-12-25T23:15:00.000Z · Warum bremst McKinsey seine größten KI-Nutzer? #626 https://www.doppelgaenger.io/warum-bremst-mckinsey-seine-groessten-ki-626/
@@ -60,8 +70,12 @@ Keine bestätigten Termine im Kalender.
 - NVIDIA · Umsatz ab 66:33 · offen · Prüfung · Auf welchen Zeitraum und welchen Geschäftsbereich bezieht sich die Angabe? Die Angabe zu NVIDIA ist noch ungeprüft. 
 
 ## Synthszr
+- Newsletter · 2026-12-28T07:38:11.525Z · Chipkriege: Trump warnt vor Dritten Weltkrieg mit China · Trump warnt Republikaner vor einem Dritten Weltkrieg durch das Chip-Exportgesetz / Google schottet Workspace-Daten für externe KI-Agenten über eigene Server ab / Google sperrt Gemini für Kryptografie-Forschung im Gleichschritt mit der Konkurrenz https://www.synthszr.com/de/posts/chipkriege-trump-warnt-vor-dritten-weltkrieg-mit-china
 - Newsletter · 2026-12-27T08:11:04.675Z · ChatGPT wird zum Meta-Interface und verdrängt andere Apps · ChatGPT baut Bedienoberflächen jetzt mitten in der Antwort mit eigenem Compiler / Nordkoreanische Hacker wählten per KI aus 1.400 Opfern Gesichter für Videocalls / Mistral veröffentlicht Large 4 mit Spitzenwerten bei defensiver Cybersicherheit https://www.synthszr.com/de/posts/chatgpt-wird-zum-meta-interface-und-verdraengt-andere-apps
-- Newsletter · 2026-12-26T07:37:44.951Z · Papst Leo XIV. warnt zu Weihnachten vor Risiken der KI · Papst Leo XIV. fordert zu Weihnachten internationale Grenzen für KI / 40C3: Hacker hacken Hamburger Hacker Kongress / Tencent drückt mit Hy4.1-flash und zwölf Milliarden aktiven Parametern die Inferenzkosten https://www.synthszr.com/de/posts/papst-leo-xiv-warnt-zu-weihnachten-vor-risiken-der-ki
+- Google · KI-Produkte · offen · 2026-12-28T07:38:11.525Z · Welche Funktionen sind bereits für Kunden verfügbar? Die Angabe zu Google ist noch ungeprüft. 
+  Newsletter https://www.synthszr.com/de/posts/chipkriege-trump-warnt-vor-dritten-weltkrieg-mit-china
+- Anthropic · KI-Produkte · offen · 2026-12-28T07:38:11.525Z · Welche Funktionen sind bereits für Kunden verfügbar? Die Angabe zu Anthropic ist noch ungeprüft. 
+  Newsletter https://www.synthszr.com/de/posts/chipkriege-trump-warnt-vor-dritten-weltkrieg-mit-china
 - OpenAI · KI-Produkte · offen · 2026-12-27T08:11:04.675Z · Welche Funktionen sind bereits für Kunden verfügbar? Die Angabe zu OpenAI ist noch ungeprüft. 
   Newsletter https://www.synthszr.com/de/posts/chatgpt-wird-zum-meta-interface-und-verdraengt-andere-apps
 - Anthropic · KI-Produkte · offen · 2026-12-27T08:11:04.675Z · Welche Funktionen sind bereits für Kunden verfügbar? Die Angabe zu Anthropic ist noch ungeprüft. 
@@ -70,15 +84,13 @@ Keine bestätigten Termine im Kalender.
   Newsletter https://www.synthszr.com/de/posts/papst-leo-xiv-warnt-zu-weihnachten-vor-risiken-der-ki
 - Amazon · KI-Produkte · offen · 2026-12-26T07:37:44.951Z · Welche Funktionen sind bereits für Kunden verfügbar? Die Angabe zu Amazon ist noch ungeprüft. 
   Newsletter https://www.synthszr.com/de/posts/papst-leo-xiv-warnt-zu-weihnachten-vor-risiken-der-ki
-- Google · KI-Produkte · offen · 2026-12-25T08:04:44.591Z · Welche Funktionen sind bereits für Kunden verfügbar? Die Angabe zu Google ist noch ungeprüft. 
-  Newsletter https://www.synthszr.com/de/posts/gericht-verbietet-metas-brillen-und-agenten-suchen-ihre-liebe-bei-der-arbeit
-- Meta · Verfahren · offen · 2026-12-25T08:04:44.591Z · Welche Entscheidung ist bereits rechtskräftig? Die Angabe zu Meta ist noch ungeprüft. 
-  Newsletter https://www.synthszr.com/de/posts/gericht-verbietet-metas-brillen-und-agenten-suchen-ihre-liebe-bei-der-arbeit
 
 ## Börsenpresse · offene Fragen zu den letzten 24 Stunden
-- Micron · Yahoo · 2026-12-27T17:06:43.000Z · Es geht um die Verfügbarkeit von Speicherchips bei Micron. Welcher Teil der Produktion ist bereits vertraglich gebunden? https://api.stocksscores.com/api/news/out/c88e66eee2ca6bc3858f82f7b22309b1900b5bb3ae54c0f4929d668311ea086f
-- Amazon · Yahoo · 2026-12-27T15:36:50.000Z · Im Fokus steht Amazons Cloud-Geschäft. Wie entwickeln sich Auslastung und Marge von AWS? https://api.stocksscores.com/api/news/out/92990c172d55c72d05a35fff4572ce16344a5f14c1a3435f8314bb57757ca834
-- AMD · Yahoo · 2026-12-27T15:20:09.000Z · Die Meldung greift Erwartungen zum Geschäftsergebnis auf. Was wurde seit der letzten Unternehmensprognose tatsächlich geändert? https://api.stocksscores.com/api/news/out/ecd891d9dc46a8d201f8186656f1b03f84c7ea63ed5aea1b529a418dbfe8052a
-- Netflix · Yahoo · 2026-12-27T13:25:37.000Z · Im Mittelpunkt steht das Geschäft mit Medieninhalten. Trägt der zusätzliche Umsatz die Kosten für Inhalte? https://api.stocksscores.com/api/news/out/6d519dd64b75ba578c9bff77a9c7824e2d470abc993c36baf314a98d61710d33
+- Micron · Yahoo · 2026-12-28T10:46:32.000Z · Der Bericht behandelt den Markt für Microns Speicherbausteine. Welche Speichertypen treiben Absatz und Marge? https://api.stocksscores.com/api/news/out/b8d4815d95d741ee731f9f3c1e10eaf38825b8af923e1156a6092d8fe48e6ee9
+- Tesla · Yahoo · 2026-12-28T04:30:06.000Z · Im Fokus steht Teslas Geschäft mit autonomen Fahrten. Wie viele Fahrzeuge sind ohne Begleitpersonal im Einsatz? https://api.stocksscores.com/api/news/out/40c565adc5633a727f8936f901f9a0164bcf6fe3f0d43c1e5819a563b8ad8e37
+- Anthropic · Yahoo · 2026-12-28T04:30:03.000Z · Der Beitrag behandelt eine Aufnahme von Anthropic in den Nasdaq 100. Welchen Stichtag nennt der Indexanbieter für die Umstellung? https://api.stocksscores.com/api/news/out/105b6ff13986d4054a4f05eab585fac65d816afcbac72ac7a9b8b40829e33696
+- TSMC · Yahoo · 2026-12-27T23:54:02.000Z · Der Beitrag greift die Fertigung von Halbleitern auf. Wie entwickeln sich Auslastung und Investitionsbedarf? https://api.stocksscores.com/api/news/out/36db52da3fc79847c53ca300ed57afc9d92ce4332dd01de857078ec508325ace
+- Alphabet · Yahoo · 2026-12-27T23:00:09.000Z · Der Beitrag greift die Arbeit an Googles KI-Modellen auf. Welche Funktionen nutzen Kunden regelmäßig gegen Bezahlung? https://api.stocksscores.com/api/news/out/fb38549659fbe696ff6db02a33dc621645b01c6bca4b1e61ad03034068a47183
+- Nike · Yahoo · 2026-12-27T19:21:00.000Z · Der Bericht behandelt die Nachfrage im Handel. Was entfällt auf höhere Stückzahlen, was auf Preise und Rabatte? https://api.stocksscores.com/api/news/out/9178a20195d2e0c4e0d822598b1bb035394f586358591ef412c66cd8a3195f55
 
 ## Weitere Originalquellen · bis 72 Stunden
