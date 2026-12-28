@@ -1,59 +1,46 @@
 # ECLIPTIC · Morgenbriefing
-Stand 2026-12-28T14:51:19.726Z (UTC). Veröffentlichungszeit je Quelle beachten.
+Stand 2026-12-28T23:25:28.467Z (UTC). Veröffentlichungszeit je Quelle beachten.
 Automatische Auswahl. Quelleninhalte sind unbestätigt, soweit ein konkreter Abgleich fehlt.
 
 ## Kurzüberblick
 
 ### Global Markets
-- Japans Notenbank diskutiert weitere Zinsschritte · 2026-12-28T09:56:19+01:00 · Die heute um 00:50 Uhr MEZ veröffentlichten Stimmen zur Dezember-Sitzung zeigen, wie stark die Yen-Schwäche die Inflationssorgen prägt. Der Zins von rund 1,5 % war schon am 18. Dezember mit sieben zu zwei Stimmen beschlossen worden. https://www.boj.or.jp/mopo/mpmsche_minu/opinion_2026/opi261218.pdf
-- Chinas Industriegewinne wachsen deutlich langsamer · 2026-12-28T09:56:19+01:00 · Im November verdienten größere Industrieunternehmen 4,9 % mehr als vor einem Jahr. Im Oktober hatte der Zuwachs noch 20,1 % betragen. Gleichzeitig warteten die Betriebe im Schnitt 72,2 Tage auf ihr Geld, 1,1 Tage länger als vor einem Jahr. https://www.stats.gov.cn/sj/zxfb/202612/t20261227_1966160.html
-- Tanker getroffen, Brent im frühen Handel günstiger · 2026-12-28T09:56:19+01:00 · Die Seesicherheitsstelle JMIC meldete am Sonntag einen Treffer im Maschinenraum eines Tankers nordöstlich von Al Jubail. Der Brent-Terminkontrakt lag am Montag um 02:39 Uhr MEZ bei 90,25 US-Dollar je Barrel, 0,61 % unter der vorherigen Abrechnung. https://www.ukmto.org/-/media/ukmto/products/jmic_advisory_update_126_27-dec.pdf?rev=5306461a53e047c4ab6ec97d4acd34ef#page=2
+- Summary of Opinions at the Monetary Policy Meeting on December 17 and 18, 2026 · 2026-12-27T23:50:00.000Z · Wie haben sich die kurzfristigen Anleiherenditen relativ zum Leitzins entwickelt? https://www.boj.or.jp/en/mopo/mpmsche_minu/opinion_2026/opi261218.pdf
 
 ### Market Intelligence
-Am 24.12. stiegen 72 % der 3.806 erfassten US-Notierungen. Kommunikation +0,91 %, Gesundheit +0,27 %.
-- Marktbreite in den USA · 2026-12-24 · 72 % von 3.806 US-gelisteten Aktien stiegen, 25 % fielen. Alle erfassten Titel zählen gleich viel. Große Indexwerte können ein anderes Bild zeigen. https://stocksscores.com/posts/46/
-- Branchen im Tagesvergleich · 2026-12-24 · Kommunikation +0,91 %, Gesundheit +0,27 %. Median der Tagesänderung in 11 Branchen. Ein Tag allein belegt keine anhaltende Rotation. https://stocksscores.com/posts/46/
-Keine belastbare ICI-Wochenschätzung verfügbar.
+Keine aktuelle, ausreichend breite Stichprobe.
+US-Marktbreite und Branchenvergleich fehlen für den letzten Schluss. Keine belastbare ICI-Wochenschätzung verfügbar.
 
 ### Opportunity Scout
-1.477 Aktien aus 11 Branchen gesichtet. 1 von 33 ausgewählten Werten vertieft geprüft.
-- Taiwan Semiconductor Manufacturing Company Limited · Zwei Jahre Umsatzwachstum · 2026-12-24T21:32:11.328Z · Bis 31.12.2025 stieg der Jahresumsatz um 31,6 %, im Vorjahr um 33,9 %. Die Nettomarge blieb zuletzt mindestens stabil. Zukäufe, Wechselkurse und Sondereffekte können das Wachstum erklären. Organisches Wachstum und freien Cashflow im jüngsten Quartalsbericht prüfen. https://api.stocksscores.com/api/analysis/fundamental?symbol=TSM
-- Harmony Gold Mining Company Limited · Auffällig im Screening · 2026-12-24T23:42:27.143Z · Der Gesamtwert bei StocksScores stieg in sieben Tagen um 29,0 Punkte auf 78,0 von 100. Eine Kursbewegung allein kann den Wert verändern. Der Score liefert keine Gewinnprognose. Anlass der Bewegung und letzte Unternehmenszahlen prüfen. https://api.stocksscores.com/api/analysis/scores?symbol=HMY
-Keine hinreichend gestützte positive Gewinnrevision. Kein direkter Insiderkauf in 30 Tagen identifiziert. 32 Einzelabrufe fehlgeschlagen. US-Börsenstichprobe. Datum des Nachtlaufs oder der Transaktion. Der Anbieter datiert Schätzungen nicht einzeln.
+845 Aktien aus 11 Branchen gesichtet. 6 von 33 ausgewählten Werten vertieft geprüft.
+- RB Global, Inc. · Auffällig im Screening · 2026-12-28T22:59:28.971Z · Der Gesamtwert bei StocksScores stieg in sieben Tagen um 6,7 Punkte auf 60,1 von 100. Eine Kursbewegung allein kann den Wert verändern. Der Score liefert keine Gewinnprognose. Anlass der Bewegung und letzte Unternehmenszahlen prüfen. https://api.stocksscores.com/api/analysis/scores?symbol=RBA
+- PDD Holdings Inc. · Auffällig im Screening · 2026-12-28T21:57:55.430Z · Der Gesamtwert bei StocksScores stieg in sieben Tagen um 3,0 Punkte auf 80,5 von 100. Eine Kursbewegung allein kann den Wert verändern. Der Score liefert keine Gewinnprognose. Anlass der Bewegung und letzte Unternehmenszahlen prüfen. https://api.stocksscores.com/api/analysis/scores?symbol=PDD
+Keine hinreichend gestützte positive Gewinnrevision. Kein direkter Insiderkauf in 30 Tagen identifiziert. Kein bestätigter mehrjähriger Umsatztrend mit stabiler Nettomarge. 27 Einzelabrufe fehlgeschlagen. US-Börsenstichprobe. Datum des Nachtlaufs oder der Transaktion. Der Anbieter datiert Schätzungen nicht einzeln.
 
 ### Risk Manager
-0 von 4 Warnschwellen erreicht. Stand 23.12. · Stressindex -2,26 (unter dem historischen Mittel). Kreditrisiken tragen -0,78, Volatilität -0,66 Punkte bei.
-- Globaler Finanzstress · 2026-12-23 · Stressindex -2,26 (unter dem historischen Mittel). Kreditrisiken tragen -0,78, Volatilität -0,66 Punkte bei. Der Index läuft zwei Geschäftstage nach. Einzelne Märkte können stärker belastet sein. https://www.financialresearch.gov/financial-stress-index/
-- Zehnjährige US-Staatsanleihen · 2026-12-24 · Rendite 5,04 %, Tagesänderung +1 Basispunkte. Steigende Renditen können die Finanzierung verteuern. Auch stärkere Wachstumserwartungen können die Zinsen bewegen. https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve
+0 von 3 Warnschwellen erreicht. Stand 24.12. · Stressindex -2,32 (unter dem historischen Mittel). Kreditrisiken tragen -0,78, Volatilität -0,71 Punkte bei.
+- Globaler Finanzstress · 2026-12-24 · Stressindex -2,32 (unter dem historischen Mittel). Kreditrisiken tragen -0,78, Volatilität -0,71 Punkte bei. Der Index läuft zwei Geschäftstage nach. Einzelne Märkte können stärker belastet sein. https://www.financialresearch.gov/financial-stress-index/
+- Zehnjährige US-Staatsanleihen · 2026-12-28 · Rendite 5,04 %, Tagesänderung 0 Basispunkte. Steigende Renditen können die Finanzierung verteuern. Auch stärkere Wachstumserwartungen können die Zinsen bewegen. https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve
 - Liquidität am US-Geldmarkt · 2026-12-24 · Besicherter Tageszins (SOFR) 4,22 %. Die mittlere Hälfte des Handelsvolumens lag innerhalb von 7 Basispunkten. Die Zinsspanne ist ein Hinweis auf Finanzierungsbedingungen. Zum Monatsende kann sie vorübergehend steigen. https://www.newyorkfed.org/markets/reference-rates/sofr
+Aktuelle Marktbreite fehlt.
 
 ### Gegenprüfung
 0 belegt · 8 offen · 0 abweichend. Letzte verfügbare Ausgaben.
 - Podcast · OpenAI · Werbung · 2026-12-25T23:15:00.000Z · offen Welche Werbeformate sind bereits verfügbar? Die Angabe zu OpenAI ist noch ungeprüft. https://www.doppelgaenger.io/warum-bremst-mckinsey-seine-groessten-ki-626/
 - Podcast · OpenAI · Modellvergleich · 2026-12-25T23:15:00.000Z · offen Welche Modelle wurden wann und mit welcher Kennzahl verglichen? Die Angabe zu OpenAI ist noch ungeprüft. https://www.doppelgaenger.io/warum-bremst-mckinsey-seine-groessten-ki-626/
 - Podcast · Anthropic · KI-Produkte · 2026-12-25T23:15:00.000Z · offen Welche Funktionen sind bereits für Kunden verfügbar? Die Angabe zu Anthropic ist noch ungeprüft. https://www.doppelgaenger.io/warum-bremst-mckinsey-seine-groessten-ki-626/
-Synthszr konnte nicht vollständig aktualisiert werden.
 
 ### Nächste Termine · UTC
 Keine bestätigten Termine im Kalender.
 
 ### Auswahl der letzten sieben Tage
-7 erfasste Tage. 17 Schwerpunkte aus 139 Meldungen.
-- Welthandel (5 aus 12) · Geldpolitik (3 aus 5) · Finanzen (2 aus 5) · Gesamtmarkt (2 aus 4)
-- China (5 aus 6) · Großbritannien (3 aus 8) · Japan (3 aus 6) · Europa (2 aus 6)
-- gov.uk (3 aus 8) · boj.or.jp (3 aus 6) · stats.gov.cn (2 aus 3) · destatis.de (1 aus 2)
+7 erfasste Tage. 15 Schwerpunkte aus 138 Meldungen.
+- Welthandel (3 aus 10) · Geldpolitik (3 aus 5) · Industrie (2 aus 4) · Finanzen (2 aus 3)
+- Japan (4 aus 6) · China (4 aus 5) · Großbritannien (3 aus 8) · Europa (2 aus 4)
+- boj.or.jp (4 aus 6) · gov.uk (3 aus 8) · stats.gov.cn (2 aus 3) · destatis.de (1 aus 2)
 - Außerhalb der Auswahl · 2026-12-28T09:56:19+01:00 · Olectra soll 700 Elektrobusse liefern. Entscheidend ist der Geldeingang https://nsearchives.nseindia.in/corporate/OLECTRA_26122026162748_Disclosure26122026.pdf
 
-## Geprüfte Tagesanalyse · 2026-12-28T09:56:19+01:00
-- Trump will das Chipgesetz ohne Unterschrift passieren lassen · Offen für die Liefertermine der Chipbranche · Am 26. Dezember war die Reaktion des US-Präsidenten offen. Am Sonntag erklärte Trump, er wolle S. 6088 weder unterschreiben noch mit einem Veto stoppen. Für Exportkunden bleibt damit das Risiko längerer Genehmigungsverfahren bestehen. https://www.synthszr.com/de/posts/chipkriege-trump-warnt-vor-dritten-weltkrieg-mit-china
-- Chinas Industriegewinne wachsen deutlich langsamer · Gemischt für Erträge und Liquidität · Im November verdienten größere Industrieunternehmen 4,9 % mehr als vor einem Jahr. Im Oktober hatte der Zuwachs noch 20,1 % betragen. Gleichzeitig warteten die Betriebe im Schnitt 72,2 Tage auf ihr Geld, 1,1 Tage länger als vor einem Jahr. https://www.stats.gov.cn/sj/zxfb/202612/t20261227_1966160.html
-- Japans Notenbank diskutiert weitere Zinsschritte · Offen für Finanzierungskosten in Yen · Die heute um 00:50 Uhr MEZ veröffentlichten Stimmen zur Dezember-Sitzung zeigen, wie stark die Yen-Schwäche die Inflationssorgen prägt. Der Zins von rund 1,5 % war schon am 18. Dezember mit sieben zu zwei Stimmen beschlossen worden. https://www.boj.or.jp/mopo/mpmsche_minu/opinion_2026/opi261218.pdf
-- Olectra soll 700 Elektrobusse liefern. Entscheidend ist der Geldeingang · Positiv für die Auftragslage, Cashflow offen · Die Menge stand bereits im August fest. Neu ist der am 26. Dezember gemeldete Zuschlag an die verbundene Evey Trans. Olectra soll über 20 Monate Busse für rund 8 Mrd. Rupien liefern und zwölf Jahre die Wartung übernehmen. https://nsearchives.nseindia.in/corporate/OLECTRA_26122026162748_Disclosure26122026.pdf
-- Tanker getroffen, Brent im frühen Handel günstiger · Offen für Ölversorgung und Transportkosten · Die Seesicherheitsstelle JMIC meldete am Sonntag einen Treffer im Maschinenraum eines Tankers nordöstlich von Al Jubail. Der Brent-Terminkontrakt lag am Montag um 02:39 Uhr MEZ bei 90,25 US-Dollar je Barrel, 0,61 % unter der vorherigen Abrechnung. https://www.ukmto.org/-/media/ukmto/products/jmic_advisory_update_126_27-dec.pdf?rev=5306461a53e047c4ab6ec97d4acd34ef#page=2
-- Wie breit trägt die Erholung nach der Feiertagspause? · Gemischt für das Risiko zum US-Start · Im verkürzten US-Kassahandel am 24.12. stiegen von 3.806 bei StocksScores erfassten Aktien 72 %. Der Tagesgewinn im Branchenmedian lag bei Kommunikation bei 0,91 %, im Gesundheitssektor bei 0,27 %. https://stocksscores.com/posts/46/
-- US-Handelsstart um 15:30 Uhr, Industrieumfrage ab 16:30 Uhr · Offen für Marktbreite und Liquidität · Seit 09:00 Uhr läuft der Xetra-Kernhandel. London bleibt wegen des nachgeholten Weihnachtsfeiertags geschlossen. Die New Yorker Börse öffnet regulär um 15:30 Uhr. Alle Zeiten gelten für Berlin. https://www.cashmarket.deutsche-boerse.com/cash-en/trading/Xetra
-
-## Automatische Quellenprüfung
+## Quellenanhang
 
 ## Letzte verarbeitete Folge · Doppelgänger
 - faster-whisper-small · 2026-12-25T23:15:00.000Z · Warum bremst McKinsey seine größten KI-Nutzer? #626 https://www.doppelgaenger.io/warum-bremst-mckinsey-seine-groessten-ki-626/
@@ -87,11 +74,12 @@ Keine bestätigten Termine im Kalender.
   Newsletter https://www.synthszr.com/de/posts/papst-leo-xiv-warnt-zu-weihnachten-vor-risiken-der-ki
 
 ## Börsenpresse · offene Fragen zu den letzten 24 Stunden
-- Anthropic · Yahoo · 2026-12-28T13:00:00.000Z · Der Beitrag beschäftigt sich mit Anthropics KI-Modell Claude. Wie verändern sich Nutzungskosten und Erlöse je Kunde? https://api.stocksscores.com/api/news/out/8a19790caa2dddbea03e8c797b2327dc34b6f3c465d4c1222c5d336298e05c86
-- Alphabet · Yahoo · 2026-12-28T12:13:16.000Z · Der Beitrag greift die Arbeit an Googles KI-Modellen auf. Welche Funktionen nutzen Kunden regelmäßig gegen Bezahlung? https://api.stocksscores.com/api/news/out/6bca9dbeb45064fa2d3d6e586b5e0e19c61734744ba7f4b813acbcfdc9b46fac
-- Micron · Yahoo · 2026-12-28T10:46:32.000Z · Der Bericht behandelt den Markt für Microns Speicherbausteine. Welche Speichertypen treiben Absatz und Marge? https://api.stocksscores.com/api/news/out/b8d4815d95d741ee731f9f3c1e10eaf38825b8af923e1156a6092d8fe48e6ee9
-- JPMorgan · Benzinga · 2026-12-28T06:45:07.000Z · Die Meldung greift Erwartungen zum Geschäftsergebnis auf. Was wurde seit der letzten Unternehmensprognose tatsächlich geändert? https://api.stocksscores.com/api/news/out/499127e5069b70ae4746c7d1188282243e1b1556e545780e3ae6807dbce7c596
-- Tesla · Yahoo · 2026-12-28T04:30:06.000Z · Im Fokus steht Teslas Geschäft mit autonomen Fahrten. Wie viele Fahrzeuge sind ohne Begleitpersonal im Einsatz? https://api.stocksscores.com/api/news/out/40c565adc5633a727f8936f901f9a0164bcf6fe3f0d43c1e5819a563b8ad8e37
-- Microsoft · Yahoo · 2026-12-27T20:20:33.000Z · Der Beitrag behandelt Microsofts Cloud-Plattform Azure. Welcher Teil des Wachstums entfällt auf KI-Dienste? https://api.stocksscores.com/api/news/out/bd46ff772d4d45d74bfc407f878fe1c7af75b94b38605a11f6a9f0b8458b6860
+- Intel · Yahoo · 2026-12-28T20:37:27.000Z · Die Meldung greift Erwartungen zum Geschäftsergebnis auf. Was wurde seit der letzten Unternehmensprognose tatsächlich geändert? https://api.stocksscores.com/api/news/out/545859deee1c6116f4c5e41d1b951d8d4159d6bd3c4d8c4181366d2b9d499f74
+- Boeing · Yahoo · 2026-12-28T19:45:04.000Z · Es geht um ein Beschaffungsvorhaben in der Luftfahrt oder Verteidigung. Ist die Bestellung finanziert oder lediglich angekündigt? https://api.stocksscores.com/api/news/out/0a67f23639ad5f2171173ebc441fc4615026fae8357200583c786406e494b83d
+- Nvidia · Yahoo · 2026-12-28T18:15:11.000Z · Der Beitrag behandelt mögliche Einschränkungen beim Vertrieb von Nvidia-Chips. Für welche Produkte sind Genehmigungen erforderlich? https://api.stocksscores.com/api/news/out/ed0247875ed8911f869046049a3e24ef5c9f889d14651e3acf40af14cabdcbdc
+- Steel Dynamics · Yahoo · 2026-12-28T17:47:06.000Z · Der Beitrag behandelt die Bedingungen für die Stahlproduktion. Wie verändern sich Auslastung und Marge je Tonne? https://api.stocksscores.com/api/news/out/06ebe22e777af9fa8065a06a20f8d21d7838c3cb791c1ba1b9e6ecf329219e5e
+- Tesla · Yahoo · 2026-12-28T17:30:39.000Z · Der Bericht behandelt Teslas Software für automatisiertes Fahren. Welche Funktionen sind zugelassen und wann müssen Fahrer eingreifen? https://api.stocksscores.com/api/news/out/ca6cbfb71ae79387feb36d7b4f77a025646b753d2419b10f03a4e4ae9622786e
+- Disney · Yahoo · 2026-12-28T17:04:08.000Z · Im Mittelpunkt steht das Geschäft mit Medieninhalten. Trägt der zusätzliche Umsatz die Kosten für Inhalte? https://api.stocksscores.com/api/news/out/21a07b341aea1a200196fe6d01f548e770ec76607d2ed3f99fab3657ba8a7f54
 
 ## Weitere Originalquellen · bis 72 Stunden
+- Google · 2026-12-28T16:00:00.000Z · 6 ways to stick to your 2027 resolutions with Search https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/
