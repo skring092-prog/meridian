@@ -1,21 +1,24 @@
 # ECLIPTIC · Morgenbriefing
-Stand 2026-12-28T23:25:28.467Z (UTC). Veröffentlichungszeit je Quelle beachten.
+Stand 2026-12-29T12:38:49.491Z (UTC). Veröffentlichungszeit je Quelle beachten.
 Automatische Auswahl. Quelleninhalte sind unbestätigt, soweit ein konkreter Abgleich fehlt.
 
 ## Kurzüberblick
 
 ### Global Markets
-- Summary of Opinions at the Monetary Policy Meeting on December 17 and 18, 2026 · 2026-12-27T23:50:00.000Z · Wie haben sich die kurzfristigen Anleiherenditen relativ zum Leitzins entwickelt? https://www.boj.or.jp/en/mopo/mpmsche_minu/opinion_2026/opi261218.pdf
+- Heute um 19 Uhr zeigt sich die Nachfrage nach siebenjährigen US-Anleihen · 2026-12-29T09:16:22+01:00 · Um 15:00 Uhr veröffentlicht die FHFA die US-Hauspreise für Oktober. Um 16:30 Uhr folgt die Dezemberumfrage der Dallas Fed unter Dienstleistern in Texas. Um 19:00 Uhr endet die Frist für wettbewerbliche Gebote auf siebenjährige US-Staatsanleihen. Alle Zeiten gelten für Berlin. https://www.fhfa.gov/document/d/hpi/fhfa-hpi-monthly-september-2026#page=11
+- Integroup verdoppelt fast die Gewinnprognose. Wie viel bleibt fürs zweite Halbjahr? · 2026-12-29T09:16:22+01:00 · Der japanische Vermittler von Firmenübernahmen erhöhte am 28.12. die Prognose für den operativen Gewinn bis Mai 2027 von 306 auf 607 Mio. Yen. Das erste Halbjahr brachte bereits 575 Mio. Yen und damit knapp 95 % des neuen Ziels. https://tdnet-pdf.kabutan.jp/20261228/140120261225504015.pdf
+- Taiwans Börse steigt um 2,39 %. Ausländische Anleger kaufen netto zu · 2026-12-29T09:16:22+01:00 · Der TAIEX schloss am Dienstag bei 38.774,44 Punkten. Elektronische Bauteile gewannen 6,39 %. In Japan schloss der Nikkei 225 mit einem Plus von 1,35 % bei 60.755,81 Punkten. https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?response=html&type=IND
 
 ### Market Intelligence
 Keine aktuelle, ausreichend breite Stichprobe.
 US-Marktbreite und Branchenvergleich fehlen für den letzten Schluss. Keine belastbare ICI-Wochenschätzung verfügbar.
 
 ### Opportunity Scout
-845 Aktien aus 11 Branchen gesichtet. 6 von 33 ausgewählten Werten vertieft geprüft.
-- RB Global, Inc. · Auffällig im Screening · 2026-12-28T22:59:28.971Z · Der Gesamtwert bei StocksScores stieg in sieben Tagen um 6,7 Punkte auf 60,1 von 100. Eine Kursbewegung allein kann den Wert verändern. Der Score liefert keine Gewinnprognose. Anlass der Bewegung und letzte Unternehmenszahlen prüfen. https://api.stocksscores.com/api/analysis/scores?symbol=RBA
-- PDD Holdings Inc. · Auffällig im Screening · 2026-12-28T21:57:55.430Z · Der Gesamtwert bei StocksScores stieg in sieben Tagen um 3,0 Punkte auf 80,5 von 100. Eine Kursbewegung allein kann den Wert verändern. Der Score liefert keine Gewinnprognose. Anlass der Bewegung und letzte Unternehmenszahlen prüfen. https://api.stocksscores.com/api/analysis/scores?symbol=PDD
-Keine hinreichend gestützte positive Gewinnrevision. Kein direkter Insiderkauf in 30 Tagen identifiziert. Kein bestätigter mehrjähriger Umsatztrend mit stabiler Nettomarge. 27 Einzelabrufe fehlgeschlagen. US-Börsenstichprobe. Datum des Nachtlaufs oder der Transaktion. Der Anbieter datiert Schätzungen nicht einzeln.
+2.325 Aktien aus 11 Branchen gesichtet. 33 von 33 ausgewählten Werten vertieft geprüft.
+- Angel Studios, Inc. · Insiderkauf gemeldet · 2026-12-18T00:00:00.000Z · Der Datenanbieter führt für den 18.12.2026 einen direkten Kauf über 188.963 Aktien. Ein einzelner Kauf belegt keine Unterbewertung. Die Originalmeldung ist noch zu prüfen. Transaktionsart, Preis und mögliche Gegenverkäufe mit der Pflichtmeldung abgleichen. https://api.stocksscores.com/api/analysis/fundamental?symbol=ANGX
+- TAL Education Group · Zwei Jahre Umsatzwachstum · 2026-12-29T00:38:39.423Z · Bis 28.02.2026 stieg der Jahresumsatz um 33,7 %, im Vorjahr um 51,0 %. Die Nettomarge blieb zuletzt mindestens stabil. Zukäufe, Wechselkurse und Sondereffekte können das Wachstum erklären. Organisches Wachstum und freien Cashflow im jüngsten Quartalsbericht prüfen. https://api.stocksscores.com/api/analysis/fundamental?symbol=TAL
+- Docebo Inc. · Gewinnschätzung steigt · 2026-12-29T03:58:25.524Z · Für das Quartal bis 31.12.2026 liegt der erwartete Gewinn je Aktie 3,7 % über der Schätzung vor 30 Tagen. 2 Aufwärts- und 0 Abwärtsrevisionen. Schätzungen sind keine Ergebnisse. Die Zusammensetzung der Analystengruppe kann sich ändern. Im nächsten Bericht Umsatz, operative Marge und Ausblick gegen die Erwartungen prüfen. https://api.stocksscores.com/api/analysis/fundamental?symbol=DCBO
+US-Börsenstichprobe. Datum des Nachtlaufs oder der Transaktion. Der Anbieter datiert Schätzungen nicht einzeln.
 
 ### Risk Manager
 0 von 3 Warnschwellen erreicht. Stand 24.12. · Stressindex -2,32 (unter dem historischen Mittel). Kreditrisiken tragen -0,78, Volatilität -0,71 Punkte bei.
@@ -34,13 +37,22 @@ Aktuelle Marktbreite fehlt.
 Keine bestätigten Termine im Kalender.
 
 ### Auswahl der letzten sieben Tage
-7 erfasste Tage. 15 Schwerpunkte aus 138 Meldungen.
-- Welthandel (3 aus 10) · Geldpolitik (3 aus 5) · Industrie (2 aus 4) · Finanzen (2 aus 3)
-- Japan (4 aus 6) · China (4 aus 5) · Großbritannien (3 aus 8) · Europa (2 aus 4)
-- boj.or.jp (4 aus 6) · gov.uk (3 aus 8) · stats.gov.cn (2 aus 3) · destatis.de (1 aus 2)
-- Außerhalb der Auswahl · 2026-12-28T09:56:19+01:00 · Olectra soll 700 Elektrobusse liefern. Entscheidend ist der Geldeingang https://nsearchives.nseindia.in/corporate/OLECTRA_26122026162748_Disclosure26122026.pdf
+7 erfasste Tage. 17 Schwerpunkte aus 156 Meldungen.
+- Gesamtmarkt (4 aus 7) · Welthandel (3 aus 10) · Weitere Unternehmen (2 aus 68) · Geldpolitik (2 aus 6)
+- China (4 aus 5) · International (3 aus 121) · Großbritannien (3 aus 8) · Japan (3 aus 6)
+- gov.uk (3 aus 8) · boj.or.jp (3 aus 6) · stats.gov.cn (2 aus 3) · bundesbank.de (1 aus 2)
+- Außerhalb der Auswahl · 2026-12-28T23:50:00.000Z · Average Contract Interest Rates on Loans and Discounts (Nov.) https://www.boj.or.jp/en/statistics/dl/loan/yaku/yaku2611.pdf
 
-## Quellenanhang
+## Geprüfte Tagesanalyse · 2026-12-29T09:16:22+01:00
+- Zwei weitere Tanker in der Straße von Hormus getroffen · Belastend für Transportkosten und Margen · Die britische Seefahrtsstelle UKMTO meldet für Montag zwei weitere Angriffe vor Oman. Am Dienstag um 05:59 Uhr MEZ kostete ein Barrel Brent am Terminmarkt 91,21 US-Dollar, 1,2 % mehr als zum Vortagesschluss. https://www.ukmto.org/-/media/ukmto/products/20261228-ukmto_warning_275-26.pdf?rev=115937ea319b4a4b8849b3c7bb09a8c8#page=1
+- US-Warendefizit steigt um 13 Milliarden Dollar. Was steckt dahinter? · Gemischt für Ausrüster und Exporteure · Im November stieg das US-Warendefizit von 149,7 auf 162,7 Mrd. US-Dollar. Die Einfuhren von Investitionsgütern legten um 9,0 Mrd. zu. Rückgänge in anderen Warengruppen begrenzten den gesamten Importanstieg auf 6,5 Mrd. Die Exporte sanken um 3,0 %. https://www.census.gov/econ/indicators/2026/advance_report2611.pdf#page=6
+- Taiwans Börse steigt um 2,39 %. Ausländische Anleger kaufen netto zu · Positiv für die kurzfristige Nachfrage nach Aktien in Taiwan · Der TAIEX schloss am Dienstag bei 38.774,44 Punkten. Elektronische Bauteile gewannen 6,39 %. In Japan schloss der Nikkei 225 mit einem Plus von 1,35 % bei 60.755,81 Punkten. https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?response=html&type=IND
+- Integroup verdoppelt fast die Gewinnprognose. Wie viel bleibt fürs zweite Halbjahr? · Positiv für den Jahresgewinn, offen für das Folgejahr · Der japanische Vermittler von Firmenübernahmen erhöhte am 28.12. die Prognose für den operativen Gewinn bis Mai 2027 von 306 auf 607 Mio. Yen. Das erste Halbjahr brachte bereits 575 Mio. Yen und damit knapp 95 % des neuen Ziels. https://tdnet-pdf.kabutan.jp/20261228/140120261225504015.pdf
+- Munters erhält Kühlaufträge über 4,7 Milliarden Kronen. Die Marge bleibt die offene Frage · Gemischt für künftige Erlöse und freien Cashflow · Munters meldete am 28.12. Aufträge eines US-Rechenzentrumsbetreibers über rund 4,7 Mrd. SEK für das vierte Quartal. Die Lieferungen sind erst vom ersten Quartal 2028 bis zum zweiten Quartal 2029 vorgesehen. https://news.cision.com/munters-group-ab/r/munters-wins-record-orders-for-data-center-equipment-with-a-total-value-of-bsek-4-7,c4441356
+- Wall Street gibt leicht nach, die Mehrheit der Branchen verliert · Gemischt für das Risiko am US-Aktienmarkt · Am Montag schloss der S&P 500 bei 7.418,97 Punkten (−0,16 %), der Nasdaq Composite bei 25.090,63 (−0,38 %). Von 496 erfassten S&P-Unternehmen gewannen 245 an Wert, 250 verloren. Nur vier der elf Branchen legten zu. https://apnews.com/article/1ddfc7c05f6a6ae4723282764044f2be
+- Heute um 19 Uhr zeigt sich die Nachfrage nach siebenjährigen US-Anleihen · Offen für Zinsen und Finanzierungskosten · Um 15:00 Uhr veröffentlicht die FHFA die US-Hauspreise für Oktober. Um 16:30 Uhr folgt die Dezemberumfrage der Dallas Fed unter Dienstleistern in Texas. Um 19:00 Uhr endet die Frist für wettbewerbliche Gebote auf siebenjährige US-Staatsanleihen. Alle Zeiten gelten für Berlin. https://www.fhfa.gov/document/d/hpi/fhfa-hpi-monthly-september-2026#page=11
+
+## Automatische Quellenprüfung
 
 ## Letzte verarbeitete Folge · Doppelgänger
 - faster-whisper-small · 2026-12-25T23:15:00.000Z · Warum bremst McKinsey seine größten KI-Nutzer? #626 https://www.doppelgaenger.io/warum-bremst-mckinsey-seine-groessten-ki-626/
@@ -58,8 +70,12 @@ Keine bestätigten Termine im Kalender.
 - NVIDIA · Umsatz ab 66:33 · offen · Prüfung · Auf welchen Zeitraum und welchen Geschäftsbereich bezieht sich die Angabe? Die Angabe zu NVIDIA ist noch ungeprüft. 
 
 ## Synthszr
+- Newsletter · 2026-12-29T07:32:06.351Z · Von wegen kleinem Test: Heimliches Tracking wird für Anthropic zum Image-GAU · Anthropic versteckte Tracking-Module auch in der macOS-App und der CLI / OpenAI zeigt iPhone-Apps in Codex Cloud live im mobilen Browser / Mistral bündelt Chat und Coding-Agent unter dem Namen Vibe ab 14,99 Dollar https://www.synthszr.com/de/posts/von-wegen-kleinem-test-heimliches-tracking-wird-fuer-anthropic-zum-image-gau
 - Newsletter · 2026-12-28T07:38:11.525Z · Chipkriege: Trump warnt vor Dritten Weltkrieg mit China · Trump warnt Republikaner vor einem Dritten Weltkrieg durch das Chip-Exportgesetz / Google schottet Workspace-Daten für externe KI-Agenten über eigene Server ab / Google sperrt Gemini für Kryptografie-Forschung im Gleichschritt mit der Konkurrenz https://www.synthszr.com/de/posts/chipkriege-trump-warnt-vor-dritten-weltkrieg-mit-china
-- Newsletter · 2026-12-27T08:11:04.675Z · ChatGPT wird zum Meta-Interface und verdrängt andere Apps · ChatGPT baut Bedienoberflächen jetzt mitten in der Antwort mit eigenem Compiler / Nordkoreanische Hacker wählten per KI aus 1.400 Opfern Gesichter für Videocalls / Mistral veröffentlicht Large 4 mit Spitzenwerten bei defensiver Cybersicherheit https://www.synthszr.com/de/posts/chatgpt-wird-zum-meta-interface-und-verdraengt-andere-apps
+- Anthropic · Ergebnis · offen · 2026-12-29T07:32:06.351Z · Wie hoch ist das ausgewiesene Ergebnis nach Steuern? Die Angabe zu Anthropic ist noch ungeprüft. 
+  Newsletter https://www.synthszr.com/de/posts/von-wegen-kleinem-test-heimliches-tracking-wird-fuer-anthropic-zum-image-gau
+- Anthropic · KI-Produkte · offen · 2026-12-29T07:32:06.351Z · Welche Funktionen sind bereits für Kunden verfügbar? Die Angabe zu Anthropic ist noch ungeprüft. 
+  Newsletter https://www.synthszr.com/de/posts/von-wegen-kleinem-test-heimliches-tracking-wird-fuer-anthropic-zum-image-gau
 - Google · KI-Produkte · offen · 2026-12-28T07:38:11.525Z · Welche Funktionen sind bereits für Kunden verfügbar? Die Angabe zu Google ist noch ungeprüft. 
   Newsletter https://www.synthszr.com/de/posts/chipkriege-trump-warnt-vor-dritten-weltkrieg-mit-china
 - Anthropic · KI-Produkte · offen · 2026-12-28T07:38:11.525Z · Welche Funktionen sind bereits für Kunden verfügbar? Die Angabe zu Anthropic ist noch ungeprüft. 
@@ -68,18 +84,14 @@ Keine bestätigten Termine im Kalender.
   Newsletter https://www.synthszr.com/de/posts/chatgpt-wird-zum-meta-interface-und-verdraengt-andere-apps
 - Anthropic · KI-Produkte · offen · 2026-12-27T08:11:04.675Z · Welche Funktionen sind bereits für Kunden verfügbar? Die Angabe zu Anthropic ist noch ungeprüft. 
   Newsletter https://www.synthszr.com/de/posts/chatgpt-wird-zum-meta-interface-und-verdraengt-andere-apps
-- Google · Forderungen · offen · 2026-12-26T07:37:44.951Z · Welche Forderungen stehen an den beiden Bilanzstichtagen aus? Die Angabe zu Google ist noch ungeprüft. 
-  Newsletter https://www.synthszr.com/de/posts/papst-leo-xiv-warnt-zu-weihnachten-vor-risiken-der-ki
-- Amazon · KI-Produkte · offen · 2026-12-26T07:37:44.951Z · Welche Funktionen sind bereits für Kunden verfügbar? Die Angabe zu Amazon ist noch ungeprüft. 
-  Newsletter https://www.synthszr.com/de/posts/papst-leo-xiv-warnt-zu-weihnachten-vor-risiken-der-ki
 
 ## Börsenpresse · offene Fragen zu den letzten 24 Stunden
-- Intel · Yahoo · 2026-12-28T20:37:27.000Z · Die Meldung greift Erwartungen zum Geschäftsergebnis auf. Was wurde seit der letzten Unternehmensprognose tatsächlich geändert? https://api.stocksscores.com/api/news/out/545859deee1c6116f4c5e41d1b951d8d4159d6bd3c4d8c4181366d2b9d499f74
-- Boeing · Yahoo · 2026-12-28T19:45:04.000Z · Es geht um ein Beschaffungsvorhaben in der Luftfahrt oder Verteidigung. Ist die Bestellung finanziert oder lediglich angekündigt? https://api.stocksscores.com/api/news/out/0a67f23639ad5f2171173ebc441fc4615026fae8357200583c786406e494b83d
-- Nvidia · Yahoo · 2026-12-28T18:15:11.000Z · Der Beitrag behandelt mögliche Einschränkungen beim Vertrieb von Nvidia-Chips. Für welche Produkte sind Genehmigungen erforderlich? https://api.stocksscores.com/api/news/out/ed0247875ed8911f869046049a3e24ef5c9f889d14651e3acf40af14cabdcbdc
-- Steel Dynamics · Yahoo · 2026-12-28T17:47:06.000Z · Der Beitrag behandelt die Bedingungen für die Stahlproduktion. Wie verändern sich Auslastung und Marge je Tonne? https://api.stocksscores.com/api/news/out/06ebe22e777af9fa8065a06a20f8d21d7838c3cb791c1ba1b9e6ecf329219e5e
-- Tesla · Yahoo · 2026-12-28T17:30:39.000Z · Der Bericht behandelt Teslas Software für automatisiertes Fahren. Welche Funktionen sind zugelassen und wann müssen Fahrer eingreifen? https://api.stocksscores.com/api/news/out/ca6cbfb71ae79387feb36d7b4f77a025646b753d2419b10f03a4e4ae9622786e
-- Disney · Yahoo · 2026-12-28T17:04:08.000Z · Im Mittelpunkt steht das Geschäft mit Medieninhalten. Trägt der zusätzliche Umsatz die Kosten für Inhalte? https://api.stocksscores.com/api/news/out/21a07b341aea1a200196fe6d01f548e770ec76607d2ed3f99fab3657ba8a7f54
+- Anthropic · Yahoo · 2026-12-29T10:50:19.000Z · Der Beitrag fragt nach der Rolle von Anthropic bei den KI-Ausgaben von Unternehmen. Wie viele Firmen haben bereits verbindliche Verträge geschlossen? https://api.stocksscores.com/api/news/out/f330f1f87f77d4cce5de47453986aa833d8f5bbfe54c06feb4939673264c119d
+- Tesla · Yahoo · 2026-12-29T04:22:07.000Z · Es geht um Absatzdaten für Tesla-Fahrzeuge. Wie unterscheiden sich Auslieferungen und Neuzulassungen nach Region? https://api.stocksscores.com/api/news/out/a7c44a36cd4f0ba6391cf23d7f325fdc607705ee79d4d1c557aec9f6016260d0
+- Micron · Yahoo · 2026-12-29T03:08:54.000Z · Es geht um die Verfügbarkeit von Speicherchips bei Micron. Welcher Teil der Produktion ist bereits vertraglich gebunden? https://api.stocksscores.com/api/news/out/88276fba499d1c6b143877f2aa29144b2b0698d3002501029c4d0911d009728c
+- Alibaba · SeekingAlpha · 2026-12-29T02:02:11.000Z · Der Bericht behandelt die geplanten Investitionsausgaben. Wie hoch ist der Mittelabfluss im Verhältnis zum operativen Cashflow? https://api.stocksscores.com/api/news/out/9215e3a1aa0c00d91f6b97d5c4f53983b58a45ca66c9f0a1f27990d99615cda3
+- Alphabet · Yahoo · 2026-12-29T00:23:21.000Z · Im Mittelpunkt steht die Rolle von Waymo im Markt für autonome Fahrten. Wie viele bezahlte Fahrten sind je Fahrzeug möglich? https://api.stocksscores.com/api/news/out/a25a336978df2d17679e8993cfac6454b1cb721dc26c855a14485af2e60319c7
+- Apple · Yahoo · 2026-12-28T23:16:06.000Z · Es geht um Apples KI-Funktionen für Endkunden. Welche Funktionen sind bereits in welchen Märkten verfügbar? https://api.stocksscores.com/api/news/out/4868cb043c9b17386a4071cc0f5b2d27c1ca4f3eff274e42974f72ddccb2b07d
 
 ## Weitere Originalquellen · bis 72 Stunden
 - Google · 2026-12-28T16:00:00.000Z · 6 ways to stick to your 2027 resolutions with Search https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/
