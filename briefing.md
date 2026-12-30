@@ -1,5 +1,5 @@
 # ECLIPTIC · Morgenbriefing
-Stand 2026-12-30T11:56:07.287Z (UTC). Veröffentlichungszeit je Quelle beachten.
+Stand 2026-12-30T13:10:44.518Z (UTC). Veröffentlichungszeit je Quelle beachten.
 Automatische Auswahl. Quelleninhalte sind unbestätigt, soweit ein konkreter Abgleich fehlt.
 
 ## Kurzüberblick
@@ -23,7 +23,7 @@ Keine hinreichend gestützte positive Gewinnrevision. Kein direkter Insiderkauf 
 0 von 3 Warnschwellen erreicht. Stand 25.12. · Stressindex -2,39 (unter dem historischen Mittel). Kreditrisiken tragen -0,78, Volatilität -0,78 Punkte bei.
 - Globaler Finanzstress · 2026-12-25 · Stressindex -2,39 (unter dem historischen Mittel). Kreditrisiken tragen -0,78, Volatilität -0,78 Punkte bei. Der Index läuft zwei Geschäftstage nach. Einzelne Märkte können stärker belastet sein. https://www.financialresearch.gov/financial-stress-index/
 - Zehnjährige US-Staatsanleihen · 2026-12-29 · Rendite 5,07 %, Tagesänderung +3 Basispunkte. Steigende Renditen können die Finanzierung verteuern. Auch stärkere Wachstumserwartungen können die Zinsen bewegen. https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve
-- Liquidität am US-Geldmarkt · 2026-12-28 · Besicherter Tageszins (SOFR) 4,22 %. Die mittlere Hälfte des Handelsvolumens lag innerhalb von 8 Basispunkten. Die Zinsspanne ist ein Hinweis auf Finanzierungsbedingungen. Zum Monatsende kann sie vorübergehend steigen. https://www.newyorkfed.org/markets/reference-rates/sofr
+- Liquidität am US-Geldmarkt · 2026-12-29 · Besicherter Tageszins (SOFR) 4,21 %. Die mittlere Hälfte des Handelsvolumens lag innerhalb von 8 Basispunkten. Die Zinsspanne ist ein Hinweis auf Finanzierungsbedingungen. Zum Monatsende kann sie vorübergehend steigen. https://www.newyorkfed.org/markets/reference-rates/sofr
 Aktuelle Marktbreite fehlt.
 
 ### Gegenprüfung
@@ -31,6 +31,7 @@ Aktuelle Marktbreite fehlt.
 - Podcast · Anthropic · KI-Produkte · 2026-12-29T23:05:00.000Z · offen Welche Funktionen sind bereits für Kunden verfügbar? Die Angabe zu Anthropic ist noch ungeprüft. https://www.doppelgaenger.io/jahresrueckblick-2026-unsere-predictions-und-627/
 - Podcast · Amazon · Investitionen · 2026-12-29T23:05:00.000Z · offen Welcher Betrag ist bereits vertraglich zugesagt? Die Angabe zu Amazon ist noch ungeprüft. https://www.doppelgaenger.io/jahresrueckblick-2026-unsere-predictions-und-627/
 - Podcast · Google · KI-Produkte · 2026-12-29T23:05:00.000Z · offen Welche Funktionen sind bereits für Kunden verfügbar? Die Angabe zu Google ist noch ungeprüft. https://www.doppelgaenger.io/jahresrueckblick-2026-unsere-predictions-und-627/
+Synthszr konnte nicht vollständig aktualisiert werden.
 
 ### Nächste Termine · UTC
 Keine bestätigten Termine im Kalender.
@@ -90,8 +91,8 @@ Keine bestätigten Termine im Kalender.
   Newsletter https://www.synthszr.com/de/posts/chipkriege-trump-warnt-vor-dritten-weltkrieg-mit-china
 
 ## Börsenpresse · offene Fragen zu den letzten 24 Stunden
+- Alphabet · Yahoo · 2026-12-30T09:38:44.000Z · Der Beitrag greift die Arbeit an Googles KI-Modellen auf. Welche Funktionen nutzen Kunden regelmäßig gegen Bezahlung? https://api.stocksscores.com/api/news/out/b57a3b6d092b7c284c82c527f110b8d00552fd69a8a933ac3ea44060a69e8431
 - Amazon · Yahoo · 2026-12-30T08:33:01.000Z · Der Beitrag behandelt Pläne zur Versorgung von Amazon mit Kernenergie. Wann könnten die Anlagen Strom liefern und zu welchen Kosten? https://api.stocksscores.com/api/news/out/82b23d42fa282046ccf858940143405c06371d100ff2bbe0cc5e55d04536810b
-- Alphabet · Yahoo · 2026-12-30T06:44:26.000Z · Der Beitrag greift die Arbeit an Googles KI-Modellen auf. Welche Funktionen nutzen Kunden regelmäßig gegen Bezahlung? https://api.stocksscores.com/api/news/out/66045a8c2b7a48c98feda2776f4147880c6a14268c45bcf87afe9cd94d655b41
 - Nvidia · Yahoo · 2026-12-30T04:22:43.000Z · Der Bericht befasst sich mit Nvidias Prozessoren. Welche Liefertermine und Stückzahlen bestätigt der Hersteller? https://api.stocksscores.com/api/news/out/5f8866a70cfb8d1ded4cd664f8cc7a85943b27c57b2a3ce3a4e870a86770827e
 - Tesla · Yahoo · 2026-12-30T02:26:27.000Z · Im Fokus steht Teslas Geschäft mit autonomen Fahrten. Wie viele Fahrzeuge sind ohne Begleitpersonal im Einsatz? https://api.stocksscores.com/api/news/out/ba9b1698b3b66c4c48b3ccec8439dab073bc3bfb9b05d943168fe6c6298d153a
 - Anthropic · Yahoo · 2026-12-30T02:11:06.000Z · Der Beitrag fragt nach der Rolle von Anthropic bei den KI-Ausgaben von Unternehmen. Wie viele Firmen haben bereits verbindliche Verträge geschlossen? https://api.stocksscores.com/api/news/out/fbaffe301925a63abaf3c91a9a8364277229640c71752cbcaabeebd5754aeb61
