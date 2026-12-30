@@ -1,5 +1,5 @@
 # ECLIPTIC · Morgenbriefing
-Stand 2026-12-30T13:10:44.518Z (UTC). Veröffentlichungszeit je Quelle beachten.
+Stand 2026-12-30T21:04:05.936Z (UTC). Veröffentlichungszeit je Quelle beachten.
 Automatische Auswahl. Quelleninhalte sind unbestätigt, soweit ein konkreter Abgleich fehlt.
 
 ## Kurzüberblick
@@ -14,15 +14,13 @@ Keine aktuelle, ausreichend breite Stichprobe.
 US-Marktbreite und Branchenvergleich fehlen für den letzten Schluss. Keine belastbare ICI-Wochenschätzung verfügbar.
 
 ### Opportunity Scout
-1.404 Aktien aus 11 Branchen gesichtet. 0 von 33 ausgewählten Werten vertieft geprüft.
-- Millrose Properties, Inc. · Auffällig im Screening · 2026-12-30T00:52:53.653Z · Der Gesamtwert bei StocksScores stieg in sieben Tagen um 8,5 Punkte auf 81,2 von 100. Eine Kursbewegung allein kann den Wert verändern. Der Score liefert keine Gewinnprognose. Anlass der Bewegung und letzte Unternehmenszahlen prüfen. https://api.stocksscores.com/api/analysis/scores?symbol=MRP
-- Companhia de Saneamento Básico do Estado de São Paulo - SABESP · Auffällig im Screening · 2026-12-30T01:32:21.532Z · Der Gesamtwert bei StocksScores stieg in sieben Tagen um 6,5 Punkte auf 76,1 von 100. Eine Kursbewegung allein kann den Wert verändern. Der Score liefert keine Gewinnprognose. Anlass der Bewegung und letzte Unternehmenszahlen prüfen. https://api.stocksscores.com/api/analysis/scores?symbol=SBS
-Keine hinreichend gestützte positive Gewinnrevision. Kein direkter Insiderkauf in 30 Tagen identifiziert. Kein bestätigter mehrjähriger Umsatztrend mit stabiler Nettomarge. 33 Einzelabrufe fehlgeschlagen. US-Börsenstichprobe. Datum des Nachtlaufs oder der Transaktion. Der Anbieter datiert Schätzungen nicht einzeln.
+Der Marktscan ist derzeit unvollständig.
+Keine aktuelle Datengrundlage für den Chancenvergleich.
 
 ### Risk Manager
-0 von 3 Warnschwellen erreicht. Stand 25.12. · Stressindex -2,39 (unter dem historischen Mittel). Kreditrisiken tragen -0,78, Volatilität -0,78 Punkte bei.
-- Globaler Finanzstress · 2026-12-25 · Stressindex -2,39 (unter dem historischen Mittel). Kreditrisiken tragen -0,78, Volatilität -0,78 Punkte bei. Der Index läuft zwei Geschäftstage nach. Einzelne Märkte können stärker belastet sein. https://www.financialresearch.gov/financial-stress-index/
-- Zehnjährige US-Staatsanleihen · 2026-12-29 · Rendite 5,07 %, Tagesänderung +3 Basispunkte. Steigende Renditen können die Finanzierung verteuern. Auch stärkere Wachstumserwartungen können die Zinsen bewegen. https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve
+0 von 3 Warnschwellen erreicht. Stand 28.12. · Stressindex -2,32 (unter dem historischen Mittel). Kreditrisiken tragen -0,78, Volatilität -0,71 Punkte bei.
+- Globaler Finanzstress · 2026-12-28 · Stressindex -2,32 (unter dem historischen Mittel). Kreditrisiken tragen -0,78, Volatilität -0,71 Punkte bei. Der Index läuft zwei Geschäftstage nach. Einzelne Märkte können stärker belastet sein. https://www.financialresearch.gov/financial-stress-index/
+- Zehnjährige US-Staatsanleihen · 2026-12-30 · Rendite 5,06 %, Tagesänderung -1 Basispunkte. Steigende Renditen können die Finanzierung verteuern. Auch stärkere Wachstumserwartungen können die Zinsen bewegen. https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve
 - Liquidität am US-Geldmarkt · 2026-12-29 · Besicherter Tageszins (SOFR) 4,21 %. Die mittlere Hälfte des Handelsvolumens lag innerhalb von 8 Basispunkten. Die Zinsspanne ist ein Hinweis auf Finanzierungsbedingungen. Zum Monatsende kann sie vorübergehend steigen. https://www.newyorkfed.org/markets/reference-rates/sofr
 Aktuelle Marktbreite fehlt.
 
@@ -31,7 +29,6 @@ Aktuelle Marktbreite fehlt.
 - Podcast · Anthropic · KI-Produkte · 2026-12-29T23:05:00.000Z · offen Welche Funktionen sind bereits für Kunden verfügbar? Die Angabe zu Anthropic ist noch ungeprüft. https://www.doppelgaenger.io/jahresrueckblick-2026-unsere-predictions-und-627/
 - Podcast · Amazon · Investitionen · 2026-12-29T23:05:00.000Z · offen Welcher Betrag ist bereits vertraglich zugesagt? Die Angabe zu Amazon ist noch ungeprüft. https://www.doppelgaenger.io/jahresrueckblick-2026-unsere-predictions-und-627/
 - Podcast · Google · KI-Produkte · 2026-12-29T23:05:00.000Z · offen Welche Funktionen sind bereits für Kunden verfügbar? Die Angabe zu Google ist noch ungeprüft. https://www.doppelgaenger.io/jahresrueckblick-2026-unsere-predictions-und-627/
-Synthszr konnte nicht vollständig aktualisiert werden.
 
 ### Nächste Termine · UTC
 Keine bestätigten Termine im Kalender.
@@ -91,15 +88,15 @@ Keine bestätigten Termine im Kalender.
   Newsletter https://www.synthszr.com/de/posts/chipkriege-trump-warnt-vor-dritten-weltkrieg-mit-china
 
 ## Börsenpresse · offene Fragen zu den letzten 24 Stunden
-- Alphabet · Yahoo · 2026-12-30T09:38:44.000Z · Der Beitrag greift die Arbeit an Googles KI-Modellen auf. Welche Funktionen nutzen Kunden regelmäßig gegen Bezahlung? https://api.stocksscores.com/api/news/out/b57a3b6d092b7c284c82c527f110b8d00552fd69a8a933ac3ea44060a69e8431
-- Amazon · Yahoo · 2026-12-30T08:33:01.000Z · Der Beitrag behandelt Pläne zur Versorgung von Amazon mit Kernenergie. Wann könnten die Anlagen Strom liefern und zu welchen Kosten? https://api.stocksscores.com/api/news/out/82b23d42fa282046ccf858940143405c06371d100ff2bbe0cc5e55d04536810b
+- Netflix · Yahoo · 2026-12-30T19:01:19.000Z · Die Meldung greift Erwartungen zum Geschäftsergebnis auf. Was wurde seit der letzten Unternehmensprognose tatsächlich geändert? https://api.stocksscores.com/api/news/out/85a5c57d2dbf6c993a6aa1d549fa8753f4955dc8e70b0bf2a9426bc32df0c335
+- Alphabet · Yahoo · 2026-12-30T17:47:30.000Z · Der Beitrag greift die Arbeit an Googles KI-Modellen auf. Welche Funktionen nutzen Kunden regelmäßig gegen Bezahlung? https://api.stocksscores.com/api/news/out/6ef6e93aa3130733e9666261361ce5cdf98b88ce0b973208719a6f6e9c545638
+- Microsoft · Yahoo · 2026-12-30T13:11:00.000Z · Der Beitrag behandelt Microsofts Cloud-Plattform Azure. Welcher Teil des Wachstums entfällt auf KI-Dienste? https://api.stocksscores.com/api/news/out/4f4863d6dc8dff013b4bf56dfbecd7ce76fe94c9090c9fcd289967a324343c78
+- Amazon · Yahoo · 2026-12-30T13:07:00.000Z · Im Fokus steht Amazons Cloud-Geschäft. Wie entwickeln sich Auslastung und Marge von AWS? https://api.stocksscores.com/api/news/out/5b4576e21ec1fa42d8aac97f8b125e6a4020ae623c9f57f9abbc1411d5869d98
 - Nvidia · Yahoo · 2026-12-30T04:22:43.000Z · Der Bericht befasst sich mit Nvidias Prozessoren. Welche Liefertermine und Stückzahlen bestätigt der Hersteller? https://api.stocksscores.com/api/news/out/5f8866a70cfb8d1ded4cd664f8cc7a85943b27c57b2a3ce3a4e870a86770827e
 - Tesla · Yahoo · 2026-12-30T02:26:27.000Z · Im Fokus steht Teslas Geschäft mit autonomen Fahrten. Wie viele Fahrzeuge sind ohne Begleitpersonal im Einsatz? https://api.stocksscores.com/api/news/out/ba9b1698b3b66c4c48b3ccec8439dab073bc3bfb9b05d943168fe6c6298d153a
-- Anthropic · Yahoo · 2026-12-30T02:11:06.000Z · Der Beitrag fragt nach der Rolle von Anthropic bei den KI-Ausgaben von Unternehmen. Wie viele Firmen haben bereits verbindliche Verträge geschlossen? https://api.stocksscores.com/api/news/out/fbaffe301925a63abaf3c91a9a8364277229640c71752cbcaabeebd5754aeb61
-- Lockheed Martin · Yahoo · 2026-12-30T02:10:49.000Z · Es geht um ein Beschaffungsvorhaben in der Luftfahrt oder Verteidigung. Ist die Bestellung finanziert oder lediglich angekündigt? https://api.stocksscores.com/api/news/out/67a4422409cd68fa0b17cc5b71368ed700b9e913ff323720208817017fe4f6c6
 
 ## Weitere Originalquellen · bis 72 Stunden
 - National Bureau of Statistics of China · 2026-12-29T01:30:00.000Z · Announcement of the National Bureau of Statistics on the Final Verification of GDP in 2025 https://www.stats.gov.cn/english/PressRelease/202612/t20261229_1966202.html
-- Federal Reserve · 2026-12-29T19:00:00.000Z · Agencies release annual asset-size thresholds under Community Reinvestment Act regulations https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm
+- Federal Reserve · 2026-12-30T19:00:00.000Z · Minutes of the Federal Open Market Committee, December 8-9, 2026 https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm
 - Google · 2026-12-29T15:00:00.000Z · 60 of our biggest announcements in 2026 https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/
 - Ethereum Foundation · 2026-12-29T00:00:00.000Z · Consensus Layer upgrade for January 7, 2027: temporarily pausing automatic attester slashings https://blog.ethereum.org/en/2026/12/29/cl-upgrade-jan727
