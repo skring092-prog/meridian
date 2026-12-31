@@ -1,21 +1,20 @@
 # ECLIPTIC · Morgenbriefing
-Stand 2026-12-30T21:04:05.936Z (UTC). Veröffentlichungszeit je Quelle beachten.
+Stand 2026-12-31T01:05:10.379Z (UTC). Veröffentlichungszeit je Quelle beachten.
 Automatische Auswahl. Quelleninhalte sind unbestätigt, soweit ein konkreter Abgleich fehlt.
 
 ## Kurzüberblick
 
 ### Global Markets
-- Mehr US-Aktien verlieren an Boden. Energie hält dagegen · 2026-12-30T08:37:54+01:00 · Im S&P-500-Vergleich von Quantisnow fielen am Dienstag 289 von 496 Aktien, am Montag waren es 250. Der S&P 500 schloss bei 7.393,40 Punkten (−0,34 %), der Nasdaq Composite bei 24.936,33 (−0,61 %). https://apnews.com/article/a258be904578b15928e8122c9aebd531
-- Brent rutscht unter 89 Dollar. US-Lagerdaten stehen noch aus · 2026-12-30T08:37:54+01:00 · Um 05:20 Uhr Berliner Zeit kostete der Brent-Terminkontrakt 88,35 Dollar je Barrel, nach 89,37 Dollar zur Abrechnung am Dienstag. Der US-Kontrakt WTI lag bei 78,08 Dollar. Beide verloren rund 1,1 %. https://www.brecorder.com/news/40456001
-- China fördert 2027 auch den Autokauf ohne Altwagen · 2026-12-30T08:37:54+01:00 · Private Käufer förderfähiger Neuwagen mit alternativen Antrieben können 6 % des Kaufpreises erhalten, höchstens 13.000 Yuan. Beim Fahrzeugtausch gelten 8 % bis 15.000 Yuan, bei Verschrottung 12 % bis 20.000 Yuan. https://www.ndrc.gov.cn/xwdt/tzgg/202612/P020261229674372709351.pdf
+- Ausschreibung Tenderverfahren – Unverzinsliche Schatzanweisungen des Bundes (Bubills) · 2026-12-30T08:30:00.000Z · Wie haben sich die kurzfristigen Anleiherenditen relativ zum Leitzins entwickelt? https://www.bundesbank.de/de/presse/pressemitteilungen/bundeswertpapiere/ausschreibung-tenderverfahren-unverzinsliche-schatzanweisungen-des-bundes-bubills--945134
 
 ### Market Intelligence
 Keine aktuelle, ausreichend breite Stichprobe.
 US-Marktbreite und Branchenvergleich fehlen für den letzten Schluss. Keine belastbare ICI-Wochenschätzung verfügbar.
 
 ### Opportunity Scout
-Der Marktscan ist derzeit unvollständig.
-Keine aktuelle Datengrundlage für den Chancenvergleich.
+844 Aktien aus 11 Branchen gesichtet. 1 von 33 ausgewählten Werten vertieft geprüft.
+- Canadian Natural Resources Limited · Auffällig im Screening · 2026-12-30T22:29:10.319Z · Der Gesamtwert bei StocksScores stieg in sieben Tagen um 3,2 Punkte auf 71,7 von 100. Eine Kursbewegung allein kann den Wert verändern. Der Score liefert keine Gewinnprognose. Anlass der Bewegung und letzte Unternehmenszahlen prüfen. https://api.stocksscores.com/api/analysis/scores?symbol=CNQ
+Keine hinreichend gestützte positive Gewinnrevision. Kein direkter Insiderkauf in 30 Tagen identifiziert. Kein bestätigter mehrjähriger Umsatztrend mit stabiler Nettomarge. 32 Einzelabrufe fehlgeschlagen. US-Börsenstichprobe. Datum des Nachtlaufs oder der Transaktion. Der Anbieter datiert Schätzungen nicht einzeln.
 
 ### Risk Manager
 0 von 3 Warnschwellen erreicht. Stand 28.12. · Stressindex -2,32 (unter dem historischen Mittel). Kreditrisiken tragen -0,78, Volatilität -0,71 Punkte bei.
@@ -29,30 +28,19 @@ Aktuelle Marktbreite fehlt.
 - Podcast · Anthropic · KI-Produkte · 2026-12-29T23:05:00.000Z · offen Welche Funktionen sind bereits für Kunden verfügbar? Die Angabe zu Anthropic ist noch ungeprüft. https://www.doppelgaenger.io/jahresrueckblick-2026-unsere-predictions-und-627/
 - Podcast · Amazon · Investitionen · 2026-12-29T23:05:00.000Z · offen Welcher Betrag ist bereits vertraglich zugesagt? Die Angabe zu Amazon ist noch ungeprüft. https://www.doppelgaenger.io/jahresrueckblick-2026-unsere-predictions-und-627/
 - Podcast · Google · KI-Produkte · 2026-12-29T23:05:00.000Z · offen Welche Funktionen sind bereits für Kunden verfügbar? Die Angabe zu Google ist noch ungeprüft. https://www.doppelgaenger.io/jahresrueckblick-2026-unsere-predictions-und-627/
+Synthszr konnte nicht vollständig aktualisiert werden.
 
 ### Nächste Termine · UTC
 Keine bestätigten Termine im Kalender.
 
 ### Auswahl der letzten sieben Tage
-7 erfasste Tage. 17 Schwerpunkte aus 171 Meldungen.
-- Gesamtmarkt (5 aus 11) · Industrie (3 aus 5) · Weitere Unternehmen (2 aus 72) · Welthandel (2 aus 9)
-- China (5 aus 6) · International (3 aus 129) · USA (3 aus 14) · Großbritannien (2 aus 7)
-- gov.uk (2 aus 7) · boj.or.jp (2 aus 5) · stats.gov.cn (2 aus 3) · destatis.de (1 aus 2)
+7 erfasste Tage. 15 Schwerpunkte aus 147 Meldungen.
+- Gesamtmarkt (5 aus 11) · Industrie (3 aus 4) · Weitere Unternehmen (2 aus 59) · Geldpolitik (2 aus 6)
+- China (4 aus 5) · International (3 aus 114) · USA (3 aus 13) · Europa (2 aus 9)
+- boj.or.jp (2 aus 5) · stats.gov.cn (2 aus 3) · bundesbank.de (1 aus 3) · ukmto.org (1 aus 2)
 - Außerhalb der Auswahl · 2026-12-30T08:37:54+01:00 · Gold und Bitcoin geben nach, Silber bleibt fast unverändert https://www.ishares.com/us/products/239561/ishares-gold-trust-fund
 
-## Geprüfte Tagesanalyse · 2026-12-30T08:37:54+01:00
-- US-Anleihen mit sieben Jahren Laufzeit bringen fast 5 % · Belastend für die Bewertung weit entfernter Gewinne · Die Nachfrage bei der gestrigen US-Auktion ließ nach. Für 44 Milliarden Dollar an siebenjährigen Anleihen gingen Gebote über 101 Milliarden ein, das 2,30-Fache des Angebots nach 2,43 im November. Die Rendite beim Zuschlag stieg von 4,708 auf 4,985 %. https://www.treasurydirect.gov/instit/annceresult/press/preanre/2026/R_20261229_2.pdf
-- China fördert 2027 auch den Autokauf ohne Altwagen · Positiv für die Absatzchancen, Margen offen · Private Käufer förderfähiger Neuwagen mit alternativen Antrieben können 6 % des Kaufpreises erhalten, höchstens 13.000 Yuan. Beim Fahrzeugtausch gelten 8 % bis 15.000 Yuan, bei Verschrottung 12 % bis 20.000 Yuan. https://www.ndrc.gov.cn/xwdt/tzgg/202612/P020261229674372709351.pdf
-- Zwei Flüssiggastanker weichen der Floridastraße aus · Offen für Europas Gasversorgung, höhere Frachtkosten möglich · Nach den US-Angriffen auf Kuba änderten am Dienstag zwei beladene LNG-Tanker ihren Kurs in Richtung Yucatán. Sechs weitere nutzten laut Schiffsverfolgung weiterhin die direkte Route durch die Floridastraße. https://www.marinelink.com/news/lng-tankers-turn-away-florida-straits-545396
-- Mehr US-Aktien verlieren an Boden. Energie hält dagegen · Gemischt für das Risiko am nächsten Handelstag · Im S&P-500-Vergleich von Quantisnow fielen am Dienstag 289 von 496 Aktien, am Montag waren es 250. Der S&P 500 schloss bei 7.393,40 Punkten (−0,34 %), der Nasdaq Composite bei 24.936,33 (−0,61 %). https://apnews.com/article/a258be904578b15928e8122c9aebd531
-- LendInvests Verwaltungsratschef kauft zu 54 % des materiellen Buchwerts · Gemischt für Ertragskraft und Kreditrisiko · Am 29. Dezember meldete der britische Immobilienfinanzierer einen Börsenkauf vom 24. Dezember. Der Verwaltungsratschef zahlte am Londoner AIM 40.395 Pfund für 150.000 Aktien. Die 26,93 Pence je Aktie entsprechen rund 54 % des materiellen Buchwerts vom 30. September. https://www.lse.co.uk/rns/LINV/directorpdmr-shareholding-48z56pqwo54uhud.html
-- Alphabet bestätigt kopierten Gemini-Code. Die finanziellen Folgen sind offen · Offen für Cloud-Erlöse und zusätzliche Kosten · Alphabet meldete am 29. Dezember, dass am 24. und 25. Dezember in einer Testumgebung Code von zwei bereits verfügbaren Gemini-Modellen kopiert wurde. Google sieht bislang keine Hinweise auf Zugriffe auf Kunden- oder Trainingsdaten. Der Betrieb laufe normal. https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm
-- In Japan verteuern sich vor allem längere Kredite · Gemischt für Bankmargen und Finanzierungskosten · Die Bank of Japan meldete am 29. Dezember für November einen durchschnittlichen Zins von 2,328 % auf neu vereinbarte langfristige Kredite heimischer Banken. Im Oktober lag er bei 2,209 %. Die kurzfristigen Sätze stiegen nur von 1,726 auf 1,736 %. https://www.boj.or.jp/en/statistics/dl/loan/yaku/yaku2611.pdf
-- Brent rutscht unter 89 Dollar. US-Lagerdaten stehen noch aus · Gemischt für Energiekosten und Versorgungssicherheit · Um 05:20 Uhr Berliner Zeit kostete der Brent-Terminkontrakt 88,35 Dollar je Barrel, nach 89,37 Dollar zur Abrechnung am Dienstag. Der US-Kontrakt WTI lag bei 78,08 Dollar. Beide verloren rund 1,1 %. https://www.brecorder.com/news/40456001
-- Gold und Bitcoin geben nach, Silber bleibt fast unverändert · Gemischt für die kurzfristige Risikostreuung · Der Nettoinventarwert des Goldprodukts IAU sank am 29. Dezember um 1,92 % auf 67,13 Dollar je Anteil. Beim Silberprodukt SSLN waren es −0,05 % auf 40,29 Dollar. Bitcoin schloss den UTC-Tag auf Coinbase bei 48.029,25 Dollar (−1,91 %). https://www.ishares.com/us/products/239561/ishares-gold-trust-fund
-- Xetra beginnt die Schlussauktion heute schon um 14 Uhr · Offen für die Kursreaktion zum Jahreswechsel · Am letzten Xetra-Handelstag des Jahres startet die Schlussauktion um 14 Uhr. Die Preise werden frühestens um 14:05 Uhr festgestellt. Zuvor veröffentlicht die EZB um 10 Uhr die Geld- und Kreditdaten für den Euroraum. Alle Zeiten gelten für Berlin. https://www.cashmarket.deutsche-boerse.com/resource/blob/5673886/22764993c4b1617c5f465186066344e6/data/Final%20trading%20session%202026.pdf
-
-## Automatische Quellenprüfung
+## Quellenanhang
 
 ## Letzte verarbeitete Folge · Doppelgänger
 - faster-whisper-small · 2026-12-29T23:05:00.000Z · Jahresrückblick 2026: Unsere Predictions und Portfolios #627 https://www.doppelgaenger.io/jahresrueckblick-2026-unsere-predictions-und-627/
@@ -88,12 +76,12 @@ Keine bestätigten Termine im Kalender.
   Newsletter https://www.synthszr.com/de/posts/chipkriege-trump-warnt-vor-dritten-weltkrieg-mit-china
 
 ## Börsenpresse · offene Fragen zu den letzten 24 Stunden
+- Eaton · Yahoo · 2026-12-30T23:12:06.000Z · Die Meldung betrifft die Energieversorgung oder deren Infrastruktur. Welche Kapazitäten und Abnahmeverträge sind gesichert? https://api.stocksscores.com/api/news/out/770c65da3a41d20cb2483cd8db915124bc32e464e0cbd8c4894d4981a170a7e1
+- Anthropic · Yahoo · 2026-12-30T21:48:11.000Z · Der Beitrag beschäftigt sich mit Anthropics KI-Modell Claude. Wie verändern sich Nutzungskosten und Erlöse je Kunde? https://api.stocksscores.com/api/news/out/bd98a11876e5f25dcdcad80da518d6a232f06192ddf1d4675c4883b6ea22ddae
+- Amazon · Yahoo · 2026-12-30T21:19:59.000Z · Im Fokus steht Amazons Cloud-Geschäft. Wie entwickeln sich Auslastung und Marge von AWS? https://api.stocksscores.com/api/news/out/865675de4575b5621a3cfabba5f0d80f39e85363f0d7417a684791247a9600c7
+- Alphabet · Yahoo · 2026-12-30T19:48:44.000Z · Der Beitrag ordnet YouTube im Geschäft mit Onlinevideos ein. Wie entwickeln sich Sehdauer und Werbeerlöse je Nutzer? https://api.stocksscores.com/api/news/out/0305a4c8fd7807ccc0b6f4757341da85a2757df2ac6b21aaf8f993f0a85daf44
 - Netflix · Yahoo · 2026-12-30T19:01:19.000Z · Die Meldung greift Erwartungen zum Geschäftsergebnis auf. Was wurde seit der letzten Unternehmensprognose tatsächlich geändert? https://api.stocksscores.com/api/news/out/85a5c57d2dbf6c993a6aa1d549fa8753f4955dc8e70b0bf2a9426bc32df0c335
-- Alphabet · Yahoo · 2026-12-30T17:47:30.000Z · Der Beitrag greift die Arbeit an Googles KI-Modellen auf. Welche Funktionen nutzen Kunden regelmäßig gegen Bezahlung? https://api.stocksscores.com/api/news/out/6ef6e93aa3130733e9666261361ce5cdf98b88ce0b973208719a6f6e9c545638
-- Microsoft · Yahoo · 2026-12-30T13:11:00.000Z · Der Beitrag behandelt Microsofts Cloud-Plattform Azure. Welcher Teil des Wachstums entfällt auf KI-Dienste? https://api.stocksscores.com/api/news/out/4f4863d6dc8dff013b4bf56dfbecd7ce76fe94c9090c9fcd289967a324343c78
-- Amazon · Yahoo · 2026-12-30T13:07:00.000Z · Im Fokus steht Amazons Cloud-Geschäft. Wie entwickeln sich Auslastung und Marge von AWS? https://api.stocksscores.com/api/news/out/5b4576e21ec1fa42d8aac97f8b125e6a4020ae623c9f57f9abbc1411d5869d98
-- Nvidia · Yahoo · 2026-12-30T04:22:43.000Z · Der Bericht befasst sich mit Nvidias Prozessoren. Welche Liefertermine und Stückzahlen bestätigt der Hersteller? https://api.stocksscores.com/api/news/out/5f8866a70cfb8d1ded4cd664f8cc7a85943b27c57b2a3ce3a4e870a86770827e
-- Tesla · Yahoo · 2026-12-30T02:26:27.000Z · Im Fokus steht Teslas Geschäft mit autonomen Fahrten. Wie viele Fahrzeuge sind ohne Begleitpersonal im Einsatz? https://api.stocksscores.com/api/news/out/ba9b1698b3b66c4c48b3ccec8439dab073bc3bfb9b05d943168fe6c6298d153a
+- Nvidia · Yahoo · 2026-12-30T18:24:35.000Z · Der Beitrag behandelt mögliche Einschränkungen beim Vertrieb von Nvidia-Chips. Für welche Produkte sind Genehmigungen erforderlich? https://api.stocksscores.com/api/news/out/3780def8918c8d1a498aedf207bcde1084c6d75b49fe4d7cc9d89f9a2d159f25
 
 ## Weitere Originalquellen · bis 72 Stunden
 - National Bureau of Statistics of China · 2026-12-29T01:30:00.000Z · Announcement of the National Bureau of Statistics on the Final Verification of GDP in 2025 https://www.stats.gov.cn/english/PressRelease/202612/t20261229_1966202.html
