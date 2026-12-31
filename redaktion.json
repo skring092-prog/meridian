@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-30T08:37:54+01:00",
+  "asOf": "2026-12-31T08:56:25+01:00",
   "rows": [
     {
       "ids": [],
@@ -8,45 +8,109 @@
       ],
       "links": [
         {
-          "url": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2026/R_20261229_2.pdf",
-          "label": "US Treasury · Auktion vom 29. Dezember"
+          "url": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/",
+          "label": "Proklamation vom 30. Dezember"
         },
         {
-          "url": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2026/R_20261125_3.pdf",
-          "label": "US Treasury · Vergleich im November"
+          "url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/2026Copper232.prc_.ANNEX_.pdf",
+          "label": "Zollpositionen und Stichtage"
         },
         {
-          "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
-          "label": "Treasury · nominale Renditen"
-        },
-        {
-          "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_real_yield_curve&field_tdr_date_value_month=202612",
-          "label": "Treasury · reale Renditen"
-        },
-        {
-          "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
-          "label": "Fed · Veröffentlichungstermin"
-        },
-        {
-          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
-          "label": "Fed · Beschluss vom 9. Dezember"
+          "url": "https://www.whitehouse.gov/presidential-actions/2025/07/adjusting-imports-of-copper-into-the-united-states/",
+          "label": "Ursprünglicher Prüfauftrag"
         }
       ],
-      "title": "US-Anleihen mit sieben Jahren Laufzeit bringen fast 5 %",
-      "summary": "Die Nachfrage bei der gestrigen US-Auktion ließ nach. Für 44 Milliarden Dollar an siebenjährigen Anleihen gingen Gebote über 101 Milliarden ein, das 2,30-Fache des Angebots nach 2,43 im November. Die Rendite beim Zuschlag stieg von 4,708 auf 4,985 %.",
-      "direction": "Belastend für die Bewertung weit entfernter Gewinne",
-      "effect": "Die zehnjährige US-Rendite stieg gegenüber Montag von 5,04 auf 5,07 %, die reale Rendite von 2,87 auf 2,89 %. Wer mit höheren Zinsen rechnet, bewertet künftige Gewinne heute niedriger. Besonders empfindlich sind Unternehmen, die erst in einigen Jahren viel Geld verdienen sollen.",
-      "counter": "Die zweijährige Rendite blieb bei 4,85 %. Das spricht gegen eine abrupte Änderung der kurzfristigen Zinserwartungen. Ohne direkten Vergleich mit dem Preis unmittelbar vor der Auktion bleibt die Überraschung offen.",
-      "next": "Um 20 Uhr zeigt das Fed-Protokoll, welche Risiken den Ausschlag für die Zinserhöhung im Dezember gaben. Bleibt die langfristige Realrendite danach hoch, hält der Bewertungsdruck eher an.",
-      "origin": "US Treasury · Auktionen 25.11. und 29.12.2026 · Zinskurven 28.–29.12. · Federal Reserve",
+      "title": "Die USA erheben ab morgen 15 % Zoll auf Raffinadekupfer",
+      "summary": "Seit Juli 2025 stand die Abgabe zur Prüfung. Am 30. Dezember hat die US-Regierung sie beschlossen. Für die erfassten Kupfersorten und Legierungen gilt ab 1. Januar 2027 um 06:01 Uhr Berliner Zeit ein Zusatzzoll von 15 %. Anfang 2028 steigt er auf 30 %.",
+      "direction": "Gemischt für Raffinerien und industrielle Abnehmer",
+      "effect": "US-Raffinerien bekommen Preisschutz. Kabelhersteller und andere Verarbeiter zahlen bei Importen mehr, wenn sie den Lieferanten oder das Material nicht wechseln können.",
+      "counter": "Die Sätze waren bereits vorgeschlagen. Wie viel davon im US-Preis steckt, ist offen. Der Zoll betrifft nur die im Anhang aufgeführten Waren.",
+      "next": "Wie weit laufen die Kupferpreise in den USA und London auseinander? Für die Marge zählt, wie schnell höhere Einkaufspreise an Kunden weitergegeben werden können.",
+      "origin": "Weißes Haus · 30.12.2026 und Prüfauftrag vom 30.07.2025",
       "kind": "markt",
-      "docId": "desk-us-auktion-siebenjahre-20261229",
-      "version": "3d25b1da59f0e7f66b21",
-      "key": "desk-us-auktion-siebenjahre-20261229@3d25b1da59f0e7f66b21",
-      "url": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2026/R_20261229_2.pdf",
+      "docId": "desk-us-kupfer-zoll-20261230",
+      "version": "37ea7c85f9e9bd8a6282",
+      "key": "desk-us-kupfer-zoll-20261230@37ea7c85f9e9bd8a6282",
+      "url": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/",
       "source": "ECLIPTIC · Tagesanalyse",
       "provider": "desk",
-      "publishedAt": "2026-12-30T08:37:54+01:00"
+      "publishedAt": "2026-12-31T08:56:25+01:00"
+    },
+    {
+      "ids": [],
+      "labels": [
+        "USA"
+      ],
+      "links": [
+        {
+          "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm",
+          "label": "Fed · Protokoll"
+        },
+        {
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+          "label": "Zeitpunkt der Veröffentlichung"
+        },
+        {
+          "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv",
+          "label": "US-Zinskurve 2026"
+        },
+        {
+          "url": "https://www.newyorkfed.org/research/calendars/i-dec26",
+          "label": "Terminkalender"
+        }
+      ],
+      "title": "Fast alle Fed-Teilnehmer rechnen mit weiterem Zinserhöhungsbedarf",
+      "summary": "Das gestern Abend veröffentlichte Protokoll zeigt, wie breit die Unterstützung für weitere Zinsschritte im Basisszenario war. Den Leitzins von 4,00 bis 4,25 % hatte die Fed schon am 9. Dezember beschlossen.",
+      "direction": "Belastend für stark kreditfinanzierte Projekte",
+      "effect": "Teurere Anschlusskredite können Investitionen verzögern. Besonders empfindlich sind Vorhaben, deren Erträge erst in mehreren Jahren anfallen.",
+      "counter": "Ein fester Zinspfad fehlt. Die zehnjährige US-Rendite gab am 30. Dezember von 5,07 auf 5,06 % nach. Aus dem Tageswert lässt sich keine Reaktion auf die Veröffentlichung isolieren.",
+      "next": "Um 14:30 Uhr kommen US-Erstanträge auf Arbeitslosenhilfe. Ein anhaltend fester Arbeitsmarkt würde der Fed mehr Spielraum für weitere Schritte lassen.",
+      "origin": "Federal Reserve · 30.12.2026, 20 Uhr MEZ · US Treasury, 30.12. · New York Fed",
+      "kind": "markt",
+      "docId": "desk-fed-protokoll-20261209",
+      "version": "4f334e56b4feb00c1cd1",
+      "key": "desk-fed-protokoll-20261209@4f334e56b4feb00c1cd1",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm",
+      "source": "ECLIPTIC · Tagesanalyse",
+      "provider": "desk",
+      "publishedAt": "2026-12-31T08:56:25+01:00"
+    },
+    {
+      "ids": [],
+      "labels": [],
+      "links": [
+        {
+          "url": "https://www.arabnews.com/business/oil-prices-up-nearly-4-following-report-that-us-is-weighing-new-iran-strikes-3018372",
+          "label": "Reuters über Arab News"
+        },
+        {
+          "url": "https://www.ice.com/products/219/brent-crude-futures/expiry",
+          "label": "ICE · Kontraktwechsel"
+        },
+        {
+          "url": "https://pricing.ems.schneider-electric.com/ice/default.aspx",
+          "label": "März-Kontrakt · Vortagesabrechnung"
+        },
+        {
+          "url": "https://www.eia.gov/petroleum/supply/weekly/archive/2026/2026_12_30/download/summary.txt",
+          "label": "EIA · US-Vorräte"
+        }
+      ],
+      "title": "Brent steigt trotz höherer US-Ölvorräte um 3,7 %",
+      "summary": "Der März-Kontrakt stieg bis 05:20 Uhr MEZ von 84,32 auf 87,43 USD je Barrel. Zeitgleich gab es Berichte über mögliche neue US-Angriffe auf Iran. Ein entsprechender Beschluss ist nicht bestätigt.",
+      "direction": "Gemischt für Ölproduzenten und Transportkosten",
+      "effect": "Ein anhaltender Aufschlag könnte Treibstoff und Frachten verteuern. Der Februar-Kontrakt lief gestern aus. Die Veränderung bezieht sich durchgehend auf März.",
+      "counter": "Die kommerziellen US-Rohölvorräte stiegen in der Woche bis 25. Dezember um 5,0 auf 428,3 Mio. Barrel. Der Preissprung allein belegt keinen Lieferausfall.",
+      "next": "Hält sich der Märzpreis über dem gestrigen Abrechnungspreis? Bestätigte Verzögerungen bei Verladungen wären aussagekräftiger als Meldungen über mögliche Militärpläne.",
+      "origin": "Reuters · 31.12.2026, 04:20 UTC · ICE und EIA · 30.12.",
+      "kind": "markt",
+      "docId": "desk-brent-maerz-20261231",
+      "version": "2f09cddae2d4b2ceea12",
+      "key": "desk-brent-maerz-20261231@2f09cddae2d4b2ceea12",
+      "url": "https://www.arabnews.com/business/oil-prices-up-nearly-4-following-report-that-us-is-weighing-new-iran-strikes-3018372",
+      "source": "ECLIPTIC · Tagesanalyse",
+      "provider": "desk",
+      "publishedAt": "2026-12-31T08:56:25+01:00"
     },
     {
       "ids": [],
@@ -55,29 +119,289 @@
       ],
       "links": [
         {
-          "url": "https://www.ndrc.gov.cn/xwdt/tzgg/202612/P020261229674372709351.pdf",
-          "label": "NDRC · Fördertabelle für 2027"
+          "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261231_1966220.html",
+          "label": "NBS · Tabellen 1 und 2"
         },
         {
-          "url": "https://english.www.gov.cn/news/202612/30/content_WS6b346bacc6d00ca5f9a0f278.html",
-          "label": "Chinesisches Regierungsportal · Maßnahmen"
+          "url": "https://www.marketscreener.com/news/china-s-factory-sector-extends-contraction-in-december-pmi-shows-ce7959d9d98ef326",
+          "label": "Reuters · Umfragevergleich"
         }
       ],
-      "title": "China fördert 2027 auch den Autokauf ohne Altwagen",
-      "summary": "Private Käufer förderfähiger Neuwagen mit alternativen Antrieben können 6 % des Kaufpreises erhalten, höchstens 13.000 Yuan. Beim Fahrzeugtausch gelten 8 % bis 15.000 Yuan, bei Verschrottung 12 % bis 20.000 Yuan.",
-      "direction": "Positiv für die Absatzchancen, Margen offen",
-      "effect": "Der Zuschuss erreicht auch Haushalte, die erstmals ein Auto kaufen. Bei einem förderfähigen Wagen für 200.000 Yuan sind das ohne Altwagen 12.000 Yuan. Das dürfte den Absatz besonders in preissensiblen Segmenten stützen.",
-      "counter": "Wenn Hersteller eigene Rabatte kürzen oder Kunden Käufe nur zeitlich verschieben, bleibt der zusätzliche Absatz kleiner. Die drei Zuschüsse gelten für unterschiedliche Fälle.",
-      "next": "Im Januar die Neuzulassungen zusammen mit den tatsächlich gezahlten Preisen prüfen. Mehr Fahrzeuge bei stabilen Preisen wären das stärkere Signal für den Gewinn.",
-      "origin": "Chinas Entwicklungs- und Reformkommission · Förderbedingungen vom 29.12.2026 · Regierungsportal 30.12.",
+      "title": "Chinas Fabriken produzieren mehr, die Aufträge bleiben schwach",
+      "summary": "Der Industrie-Einkaufsmanagerindex stieg im Dezember von 49,4 auf 49,5 Punkte und traf die Reuters-Erwartung. Die Produktion legte von 50,5 auf 51,2 zu. Die neuen Aufträge fielen von 49,4 auf 49,3.",
+      "direction": "Gemischt für die Industrienachfrage",
+      "effect": "Ohne mehr Bestellungen könnten Hersteller Ware auf Lager produzieren. Das würde Kapital binden und den Preisdruck erhöhen.",
+      "counter": "Der Gesamtindex liegt unter der Wachstumsschwelle von 50. Große Hersteller melden mit 50,8 Punkten eine bessere Lage. Die Umfrage beziffert kein tatsächlich aufgebautes Lager.",
+      "next": "Eine Erholung der Neuaufträge über 50 bei weiter wachsender Produktion würde den Hinweis auf Überproduktion abschwächen.",
+      "origin": "NBS · 31.12.2026, 02:30 Uhr MEZ · Reuters-Umfrage",
       "kind": "markt",
-      "docId": "desk-china-neuwagen-foerderung-2027",
-      "version": "1c44aa6ca6034478c0d4",
-      "key": "desk-china-neuwagen-foerderung-2027@1c44aa6ca6034478c0d4",
-      "url": "https://www.ndrc.gov.cn/xwdt/tzgg/202612/P020261229674372709351.pdf",
+      "docId": "desk-china-industrie-pmi-202612",
+      "version": "2d7acef68c115d819904",
+      "key": "desk-china-industrie-pmi-202612@2d7acef68c115d819904",
+      "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261231_1966220.html",
       "source": "ECLIPTIC · Tagesanalyse",
       "provider": "desk",
-      "publishedAt": "2026-12-30T08:37:54+01:00"
+      "publishedAt": "2026-12-31T08:56:25+01:00"
+    },
+    {
+      "ids": [],
+      "labels": [
+        "Europa"
+      ],
+      "links": [
+        {
+          "url": "https://www.ecb.europa.eu/press/stats/md/html/ecb.md2611~4939064c48.en.html",
+          "label": "EZB · Geldmenge und Kredite"
+        }
+      ],
+      "title": "Im Euroraum wachsen Firmenkredite schneller als die Geldmenge",
+      "summary": "Im November nahmen die bereinigten Kredite an Unternehmen außerhalb des Finanzsektors um 4,8 % zum Vorjahr zu, nach 4,5 % im Oktober. Gleichzeitig verlangsamte sich das Wachstum der breiten Geldmenge M3 von 3,6 auf 2,9 %.",
+      "direction": "Gemischt für Banken und Kreditnachfrage",
+      "effect": "Mehr ausstehende Kredite können Zinserträge stützen. Ob Banken mehr verdienen, hängt auch von Refinanzierungskosten und Kreditausfällen ab.",
+      "counter": "Der Kreditbestand sagt wenig darüber aus, ob Unternehmen Maschinen kaufen oder kurzfristige Kosten finanzieren. Die Daten beziehen sich auf November.",
+      "next": "Bei den nächsten Bankzahlen auf Zinsmarge und Risikovorsorge achten. Steigen beide, kann mehr Kreditvolumen beim Gewinn wenig bewirken.",
+      "origin": "EZB · Geldmengenentwicklung November, veröffentlicht 30.12.2026",
+      "kind": "markt",
+      "docId": "desk-euroraum-kredite-202611",
+      "version": "4dcd3cf1563c03aec9dc",
+      "key": "desk-euroraum-kredite-202611@4dcd3cf1563c03aec9dc",
+      "url": "https://www.ecb.europa.eu/press/stats/md/html/ecb.md2611~4939064c48.en.html",
+      "source": "ECLIPTIC · Tagesanalyse",
+      "provider": "desk",
+      "publishedAt": "2026-12-31T08:56:25+01:00"
+    },
+    {
+      "ids": [],
+      "labels": [
+        "USA"
+      ],
+      "links": [
+        {
+          "url": "https://www.streetinsider.com/Reuters/Wall%2BStreet%2Bslumps%2Bas%2BAI%2Buncertainty%2Bflares/27525025.html",
+          "label": "Reuters · US-Marktbreite"
+        },
+        {
+          "url": "https://fred.stlouisfed.org/series/SP500",
+          "label": "S&P 500 · FRED"
+        },
+        {
+          "url": "https://stockanalysis.com/etf/xlb/history/",
+          "label": "Grundstoffe · XLB"
+        },
+        {
+          "url": "https://stockanalysis.com/etf/xlv/history/",
+          "label": "Gesundheit · XLV"
+        }
+      ],
+      "title": "An der NYSE verloren dreimal so viele Aktien wie gewannen",
+      "summary": "Am US-Schluss am 30. Dezember fiel der S&P 500 um 0,84 %, der Nasdaq Composite um 0,83 %. Auf einen Gewinner kamen an der NYSE 3,1 und an der Nasdaq 2,6 Verlierer.",
+      "direction": "Belastend für die Marktbreite",
+      "effect": "Der Rückgang erfasste viele Titel. Der US-Sektor-ETF für Grundstoffe verlor 1,70 %, der für Gesundheit 0,56 %. Im Nasdaq Composite standen 254 neue Jahrestiefs nur 57 neuen Hochs gegenüber.",
+      "counter": "Im S&P 500 gab es dagegen zwölf neue Hochs und vier Tiefs. Mit 15,06 Mrd. gehandelten Aktien lag der US-Umsatz knapp 17 % unter dem Mittel der letzten 20 Handelstage.",
+      "next": "Mehr neue Tiefs auch im S&P 500 bei höherem Umsatz würden die Schwäche bestätigen. Steigt die Zahl der Gewinner zusammen mit dem Index, wäre die Erholung breiter abgestützt.",
+      "origin": "Reuters · US-Kassaschluss 30.12.2026, 22 Uhr MEZ · Sektor-ETFs laut Stock Analysis",
+      "kind": "markt",
+      "docId": "desk-marktbreite-20261230",
+      "version": "26546135d68a56e9e8d3",
+      "key": "desk-marktbreite-20261230@26546135d68a56e9e8d3",
+      "url": "https://www.streetinsider.com/Reuters/Wall%2BStreet%2Bslumps%2Bas%2BAI%2Buncertainty%2Bflares/27525025.html",
+      "source": "ECLIPTIC · Tagesanalyse",
+      "provider": "desk",
+      "publishedAt": "2026-12-31T08:56:25+01:00"
+    },
+    {
+      "ids": [],
+      "labels": [
+        "USA"
+      ],
+      "links": [
+        {
+          "url": "https://www.cboe.com/tradable_products/vix/vix_historical_data",
+          "label": "Cboe · VIX"
+        },
+        {
+          "url": "https://www.cboe.com/markets/us/futures/market-statistics/settlement/futures/daily/",
+          "label": "Cboe · Terminkurve"
+        },
+        {
+          "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
+          "label": "Hochzinsanleihen"
+        },
+        {
+          "url": "https://fred.stlouisfed.org/series/BAMLC0A0CM",
+          "label": "Investment Grade"
+        },
+        {
+          "url": "https://fred.stlouisfed.org/series/SOFR",
+          "label": "SOFR"
+        }
+      ],
+      "title": "Die Absicherung wird teurer. Das Kreditsignal steht noch aus",
+      "summary": "Der VIX stieg am 30. Dezember von 15,55 auf 16,82. Die Januar- und Februar-Kontrakte rechneten bei 18,45 und 19,30 ab. Die Erwartung für die nächsten Monate blieb höher als der aktuelle Index.",
+      "direction": "Offen für das Risiko weiterer Verkäufe",
+      "effect": "Wenn Aktien erneut auf breiter Front nachgeben und Anleger für riskante Anleihen höhere Aufschläge verlangen, würde das für zunehmenden Finanzierungsdruck sprechen.",
+      "counter": "Die letzten belegten US-Kreditaufschläge stammen vom 29. Dezember. Sie lagen bei 351 Basispunkten für Hochzinsanleihen und 96 für gute Bonitäten. Der Tagesgeldsatz SOFR betrug 4,21 %. Alle drei Werte liegen vor dem Aktienrückgang.",
+      "next": "Für Entspannung müssten sich mehr Aktien erholen und die Kreditaufschläge stabil bleiben. Der dünne Silvesterhandel erschwert die Beurteilung.",
+      "origin": "Cboe · 30.12.2026 · ICE BofA und New York Fed über FRED · 29.12.",
+      "kind": "analyse",
+      "docId": "desk-risiko-us-20261231",
+      "version": "ab9f35c1852b99427870",
+      "key": "desk-risiko-us-20261231@ab9f35c1852b99427870",
+      "url": "https://www.cboe.com/tradable_products/vix/vix_historical_data",
+      "source": "ECLIPTIC · Tagesanalyse",
+      "provider": "desk",
+      "publishedAt": "2026-12-31T08:56:25+01:00"
+    },
+    {
+      "ids": [],
+      "labels": [
+        "USA"
+      ],
+      "links": [
+        {
+          "url": "https://www.ici.org/research/stats/combined_flows",
+          "label": "ICI · Fondsbewegungen"
+        }
+      ],
+      "title": "Aktienfonds erhielten netto 26,3 Milliarden Dollar vor Weihnachten",
+      "summary": "Das Investment Company Institute schätzt für die Woche bis 23. Dezember 26,3 Mrd. USD Zuflüsse in Aktienfonds und Aktien-ETFs. In der Vorwoche waren noch 4,8 Mrd. USD abgeflossen.",
+      "direction": "Positiv für die damalige Aktiennachfrage",
+      "effect": "Auf Fonds mit US-Aktien entfielen 21,1 Mrd. USD. Aus Anleihefonds flossen 9,1 Mrd. USD ab. Über alle langfristigen Fondskategorien blieben netto 13,4 Mrd. USD.",
+      "counter": "Die Schätzung vom 30. Dezember umfasst klassische Fonds und ETFs. Sie ist eine Woche im Rückstand und erklärt den gestrigen Kursrückgang nicht.",
+      "next": "Erst die Flusszahlen für die Woche bis 30. Dezember zeigen, ob die Nachfrage zum Jahresende angehalten hat.",
+      "origin": "ICI · Schätzung vom 30.12.2026, Woche bis 23.12.",
+      "kind": "markt",
+      "docId": "desk-ici-fonds-20261223",
+      "version": "3fbbaa22d87ad4ea7f62",
+      "key": "desk-ici-fonds-20261223@3fbbaa22d87ad4ea7f62",
+      "url": "https://www.ici.org/research/stats/combined_flows",
+      "source": "ECLIPTIC · Tagesanalyse",
+      "provider": "desk",
+      "publishedAt": "2026-12-31T08:56:25+01:00"
+    },
+    {
+      "ids": [
+        "STRL"
+      ],
+      "labels": [
+        "USA",
+        "Konzerne"
+      ],
+      "links": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/874238/000087423826000130/xslF345X06/wk-form4_1798657848.xml",
+          "label": "SEC · Kaufmeldung"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/874238/000087423826000130/0000874238-26-000130-index.htm",
+          "label": "SEC · Eingangszeit"
+        },
+        {
+          "url": "https://www.strlco.com/news/sterling-reports-record-third-quarter-results-and-raises-full-year-2026-guidance/",
+          "label": "Quartal und Ausblick"
+        },
+        {
+          "url": "https://www.strlco.com/news/sterling-announces-agreement-to-acquire-birdsong-construction-company/",
+          "label": "Vereinbarung zu Birdsong"
+        },
+        {
+          "url": "https://stockanalysis.com/stocks/strl/history/",
+          "label": "Kurs und Volumen"
+        }
+      ],
+      "title": "Sterling Infrastructure meldet einen Insiderkauf. Die Auftragslage bleibt entscheidend",
+      "summary": "Am 30. Dezember wurde ein Kauf vom 23. Dezember öffentlich. Ein Verwaltungsratsmitglied erwarb 1.000 Aktien zu durchschnittlich 296,61 USD. Die Gewinnprognose vom 28. Oktober hat sich dadurch nicht erhöht.",
+      "direction": "Offen für den nachhaltigen Gewinn",
+      "effect": "Der US-Schluss von 285,62 USD entspricht dem 14,8-Fachen der mittleren Gewinnprognose für 2026 von 19,29 USD je Aktie. In neun Monaten blieben vom operativen Cashflow nach Investitionen rund 312 Mio. USD vor Zukäufen. Für den geplanten Birdsong-Kauf sind 325 Mio. USD in bar und 80 Mio. USD in Aktien vorgesehen.",
+      "counter": "Im dritten Quartal kamen je Dollar Umsatz nur 0,90 Dollar neue Aufträge für den unterzeichneten Bestand hinzu. Der Insiderpreis ist kein Kursziel. Das Tagesband lag bei 274,02 bis 286,60 USD, das Volumen von 716.187 Aktien beim 1,06-Fachen des Medians der 20 vorherigen vollen Sitzungen.",
+      "next": "Bei 274 bis 275 USD lagen die Tiefs vom 30. November und 30. Dezember. Das ist eine technische Beobachtungsmarke. Für eine stärkere These müssten die Neuaufträge den Umsatz wieder decken und Forderungen zu Geld werden. Schwächerer Cashflow würde dagegen sprechen.",
+      "origin": "SEC · Form 4, 30.12.2026 · Sterling, 28.10. und 18.12. · Nasdaq-Schluss 30.12. laut Stock Analysis, Vergleich ohne verkürzten 24.12.",
+      "kind": "idee",
+      "docId": "desk-strl-kauf-20261223",
+      "version": "05f6c46f2c38e56db88b",
+      "key": "desk-strl-kauf-20261223@05f6c46f2c38e56db88b",
+      "url": "https://www.sec.gov/Archives/edgar/data/874238/000087423826000130/xslF345X06/wk-form4_1798657848.xml",
+      "source": "ECLIPTIC · Tagesanalyse",
+      "provider": "desk",
+      "publishedAt": "2026-12-31T08:56:25+01:00"
+    },
+    {
+      "ids": [
+        "MSFT"
+      ],
+      "labels": [
+        "Konzerne"
+      ],
+      "links": [
+        {
+          "url": "https://www.synthszr.com/de/posts/die-10-wichtigsten-ai-predictions-fuer-2027",
+          "label": "Synthszr · Prognosen für 2027"
+        },
+        {
+          "url": "https://microsoft.ai/news/building-medical-superintelligence/",
+          "label": "Microsoft · Testaufbau"
+        },
+        {
+          "url": "https://www.science.org/doi/10.1126/science.aeh7930",
+          "label": "Science · Studie"
+        }
+      ],
+      "title": "Hintergrund · Was der Diagnosetest von Microsoft tatsächlich zeigt",
+      "summary": "Der heutige Newsletter Synthszr greift ein Ergebnis vom 22. Oktober auf. In einem Test mit historischen Notaufnahmefällen traf das System in 80 % der Fälle die richtige Diagnose, die teilnehmenden Ärzte in 47 %.",
+      "direction": "Offen für Erlöse aus medizinischer Software",
+      "effect": "Die Ergebnisse könnten die Erprobung in Kliniken erleichtern. Die heutige Veröffentlichung liefert keinen neuen Beleg für zahlende Kunden oder eine höhere Gewinnmarge.",
+      "counter": "Ein Rückblick auf ausgewählte Fälle misst weder den Patientennutzen im laufenden Betrieb noch die Haftungs- und Betreuungskosten. Das Ergebnis lässt sich nicht auf ganze Gesundheitssysteme übertragen.",
+      "next": "Erst unabhängige Tests im Klinikalltag und belegte Vergütung pro Einsatz würden eine Neubewertung dieses Geschäfts rechtfertigen.",
+      "origin": "Synthszr · 31.12.2026 · Microsoft AI und Science · 22.10.2026, Hintergrund",
+      "kind": "analyse",
+      "docId": "desk-msft-diagnostik-20261022",
+      "version": "39d91a74497534c9f2a0",
+      "key": "desk-msft-diagnostik-20261022@39d91a74497534c9f2a0",
+      "url": "https://www.synthszr.com/de/posts/die-10-wichtigsten-ai-predictions-fuer-2027",
+      "source": "ECLIPTIC · Tagesanalyse",
+      "provider": "desk",
+      "publishedAt": "2026-12-31T08:56:25+01:00"
+    },
+    {
+      "ids": [],
+      "labels": [
+        "Gold & Silber",
+        "Krypto",
+        "China"
+      ],
+      "links": [
+        {
+          "url": "https://en.sge.com.cn/index_BenchmarkPrice_Daily",
+          "label": "Shanghai · Gold"
+        },
+        {
+          "url": "https://en.sge.com.cn/h5_data_SilverBenchmarkPrice/1000",
+          "label": "Shanghai · Silber"
+        },
+        {
+          "url": "https://api.exchange.coinbase.com/products/BTC-USD/candles?granularity=86400&start=2026-12-29&end=2026-12-31",
+          "label": "Coinbase · BTC/USD"
+        },
+        {
+          "url": "https://www.ecb.europa.eu/stats/exchange/eurofxref/shared/pdf/2026/12/20261230.pdf",
+          "label": "EZB · 30. Dezember"
+        }
+      ],
+      "title": "Silber fällt in Shanghai stärker als Gold",
+      "summary": "Im Vormittagsvergleich zum 30. Dezember sank das Silberfixing in Shanghai um 1,73 % auf 9.620 Yuan je Kilogramm. Gold gab um 0,34 % auf 760,12 Yuan je Gramm nach.",
+      "direction": "Gemischt für Edelmetalle und Bitcoin",
+      "effect": "Bitcoin schloss den 30. Dezember auf Coinbase bei 49.949 USD, knapp 4 % höher als am Vortag. Der Euro lag beim letzten EZB-Referenzkurs bei 1,0597 USD.",
+      "counter": "Die chinesischen Fixings sind lokale Preise. Der Bitcoin-Tageswechsel um 01:00 Uhr MEZ und der Euro-Referenzkurs vom Vortag liegen zeitlich davor. Ein direkter Kapitalwechsel lässt sich daraus nicht ableiten.",
+      "next": "Für den Vergleich zählt, ob sich der Abstand zwischen Gold und Silber auch beim nächsten Fixing zur gleichen Tageszeit zeigt.",
+      "origin": "Shanghai Gold Exchange · 31.12.2026 vormittags · Coinbase, 30.12. UTC · EZB, 30.12.",
+      "kind": "markt",
+      "docId": "desk-metalle-btc-20261231",
+      "version": "fe481dc834c6b5321a25",
+      "key": "desk-metalle-btc-20261231@fe481dc834c6b5321a25",
+      "url": "https://en.sge.com.cn/index_BenchmarkPrice_Daily",
+      "source": "ECLIPTIC · Tagesanalyse",
+      "provider": "desk",
+      "publishedAt": "2026-12-31T08:56:25+01:00"
     },
     {
       "ids": [],
@@ -87,318 +411,45 @@
       ],
       "links": [
         {
-          "url": "https://www.marinelink.com/news/lng-tankers-turn-away-florida-straits-545396",
-          "label": "Reuters · Schiffsbewegungen und Umweg"
-        },
-        {
-          "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-trump-takes-decisive-action-to-eliminate-cubas-drone-and-missile-threat-to-the-american-homeland/",
-          "label": "US-Regierung · Einsatz vom 28. Dezember"
-        },
-        {
-          "url": "https://www.consilium.europa.eu/en/policies/ending-russian-energy-imports/",
-          "label": "Rat der EU · Fristen für Flüssiggas"
-        }
-      ],
-      "title": "Zwei Flüssiggastanker weichen der Floridastraße aus",
-      "summary": "Nach den US-Angriffen auf Kuba änderten am Dienstag zwei beladene LNG-Tanker ihren Kurs in Richtung Yucatán. Sechs weitere nutzten laut Schiffsverfolgung weiterhin die direkte Route durch die Floridastraße.",
-      "direction": "Offen für Europas Gasversorgung, höhere Frachtkosten möglich",
-      "effect": "Für eine Fahrt nach Europa würde der Umweg laut MarineTraffic rund 500 Seemeilen und anderthalb Tage kosten. Bei häufigeren Umleitungen wären weniger Schiffe verfügbar. Das zählt besonders, weil am 1. Januar die EU-Übergangsfrist für russisches Flüssiggas aus langfristigen Altverträgen endet.",
-      "counter": "Zwei Kurswechsel belegen weder eine Sperrung noch einen Lieferausfall. Warum die Kapitäne auswichen, ist offen. Die Schiffsangaben stammen aus derselben Datenquelle.",
-      "next": "Weichen weitere beladene Schiffe aus und steigen die Frachtraten, wächst das Kostenrisiko. Regelmäßige Durchfahrten und pünktliche Ankünfte würden es entschärfen.",
-      "origin": "Reuters über MarineLink · Kpler und MarineTraffic, 29.12.2026 · US-Regierung 28.12. · EU-Rat, geltende Fristen",
-      "kind": "markt",
-      "docId": "desk-lng-floridastrasse-20261229",
-      "version": "1fe1743cdb7e08d28bba",
-      "key": "desk-lng-floridastrasse-20261229@1fe1743cdb7e08d28bba",
-      "url": "https://www.marinelink.com/news/lng-tankers-turn-away-florida-straits-545396",
-      "source": "ECLIPTIC · Tagesanalyse",
-      "provider": "desk",
-      "publishedAt": "2026-12-30T08:37:54+01:00"
-    },
-    {
-      "ids": [],
-      "labels": [
-        "USA"
-      ],
-      "links": [
-        {
-          "url": "https://apnews.com/article/a258be904578b15928e8122c9aebd531",
-          "label": "AP · US-Schlusskurse"
-        },
-        {
-          "url": "https://www.quantisnow.com/sector-performance",
-          "label": "Quantisnow · Marktbreite und Branchen"
-        },
-        {
-          "url": "https://www.ici.org/research/stats/etf_flows",
-          "label": "ICI · geschätzte Nettoausgabe von ETF-Anteilen"
-        },
-        {
-          "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
-          "label": "Cboe · VIX-Tagesdaten"
-        },
-        {
-          "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-          "label": "ICE BofA via FRED · Kreditaufschlag"
-        },
-        {
-          "url": "https://markets.newyorkfed.org/api/rates/secured/sofr/last/6.json",
-          "label": "New York Fed · SOFR"
-        }
-      ],
-      "title": "Mehr US-Aktien verlieren an Boden. Energie hält dagegen",
-      "summary": "Im S&P-500-Vergleich von Quantisnow fielen am Dienstag 289 von 496 Aktien, am Montag waren es 250. Der S&P 500 schloss bei 7.393,40 Punkten (−0,34 %), der Nasdaq Composite bei 24.936,33 (−0,61 %).",
-      "direction": "Gemischt für das Risiko am nächsten Handelstag",
-      "effect": "Vier von elf Branchen legten zu. Energie führte mit 1,22 % Plus, Kommunikationsdienste verloren 1,20 %. Der VIX stieg von 15,43 auf 15,55. Für Aktien-ETFs in den USA schätzt ICI die Nettoausgabe in der Woche bis 23. Dezember auf 72,39 Milliarden Dollar nach 48,19 Milliarden in der Vorwoche.",
-      "counter": "Die ETF-Zahlen enden vor Weihnachten und erklären die Branchenbewegung vom Dienstag nicht. Auch die Kreditdaten reichen erst bis 28. Dezember. Der Aufschlag für US-Hochzinsanleihen lag bei 352 nach 353 Basispunkten, der besicherte Tagesgeldsatz SOFR unverändert bei 4,22 %.",
-      "next": "Das Risiko würde steigen, wenn noch mehr Aktien nachgeben und zugleich die Kreditaufschläge steigen. Eine Mehrheit steigender Aktien bei rückläufigen Renditen wäre ein erstes Zeichen der Entspannung.",
-      "origin": "AP, Quantisnow und Cboe · US-Schluss 29.12.2026 · ICI 29.12., Woche bis 23.12. · ICE BofA und New York Fed bis 28.12.",
-      "kind": "markt",
-      "docId": "desk-risiko-us-20261230",
-      "version": "c4739c6ca1bf8e1b9c76",
-      "key": "desk-risiko-us-20261230@c4739c6ca1bf8e1b9c76",
-      "url": "https://apnews.com/article/a258be904578b15928e8122c9aebd531",
-      "source": "ECLIPTIC · Tagesanalyse",
-      "provider": "desk",
-      "publishedAt": "2026-12-30T08:37:54+01:00"
-    },
-    {
-      "ids": [
-        "LINV"
-      ],
-      "labels": [
-        "Europa",
-        "Konzerne"
-      ],
-      "links": [
-        {
-          "url": "https://www.lse.co.uk/rns/LINV/directorpdmr-shareholding-48z56pqwo54uhud.html",
-          "label": "LendInvest · gemeldeter Börsenkauf"
-        },
-        {
-          "url": "https://www.lse.co.uk/rns/LINV/half-year-financial-report-8pyxqait6rru2i0.html",
-          "label": "LendInvest · Halbjahresbericht"
-        },
-        {
-          "url": "https://www.sharecompare.co.uk/shares/LINV.L/history/",
-          "label": "Share Compare · Kurse und Volumen am AIM"
-        },
-        {
-          "url": "https://markets.ft.markitdigital.com/data/equities/tearsheet/summary?s=LINV%3ALSE",
-          "label": "FT · abweichender untertägiger Kurs"
-        }
-      ],
-      "title": "LendInvests Verwaltungsratschef kauft zu 54 % des materiellen Buchwerts",
-      "summary": "Am 29. Dezember meldete der britische Immobilienfinanzierer einen Börsenkauf vom 24. Dezember. Der Verwaltungsratschef zahlte am Londoner AIM 40.395 Pfund für 150.000 Aktien. Die 26,93 Pence je Aktie entsprechen rund 54 % des materiellen Buchwerts vom 30. September.",
-      "direction": "Gemischt für Ertragskraft und Kreditrisiko",
-      "effect": "Der Halbjahresgewinn vor Steuern stieg im Jahresvergleich von 1,2 auf 2,6 Millionen Pfund. Allerdings sank die bereinigte Zinsmarge von 2,30 auf 2,15 %. Die jährlichen Risikokosten stiegen von 0,52 auf 0,63 %. Das kann den Abschlag trotz höherer Gewinne erklären.",
-      "counter": "Der Kauf erhöht den Gewinn je Aktie nicht. Share Compare nennt am 29. Dezember 26,70 Pence als Schluss und nur 10.494 gehandelte Aktien, rund 27 % des Medians der fünf vorherigen vollen Handelstage. Die Financial Times meldete vormittags 27,19 Pence. Die Tagesspanne bleibt offen. Eine vergleichbare Kursreihe fehlt in den öffentlichen App-Daten.",
-      "next": "Im Abschluss zum 31. März 2027 zählen sinkende Risikokosten und eine höhere Rendite auf das materielle Eigenkapital als zuletzt 5,7 %. Steigende Ausfälle würden die Erholung infrage stellen. Für eine belastbare Kurszone fehlt die Grundlage.",
-      "origin": "LendInvest · Börsenmeldung vom 29.12.2026 und Halbjahr zum 30.09., veröffentlicht 30.11. · Share Compare und FT, London 29.12.",
-      "kind": "idee",
-      "docId": "desk-lendinvest-aim-kauf-20261224",
-      "version": "0f00485ff2fd4d794c47",
-      "key": "desk-lendinvest-aim-kauf-20261224@0f00485ff2fd4d794c47",
-      "url": "https://www.lse.co.uk/rns/LINV/directorpdmr-shareholding-48z56pqwo54uhud.html",
-      "source": "ECLIPTIC · Tagesanalyse",
-      "provider": "desk",
-      "publishedAt": "2026-12-30T08:37:54+01:00"
-    },
-    {
-      "ids": [
-        "GOOGL"
-      ],
-      "labels": [
-        "USA",
-        "Konzerne"
-      ],
-      "links": [
-        {
-          "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm",
-          "label": "SEC · Alphabets Meldung zum Vorfall"
-        },
-        {
-          "url": "https://www.synthszr.com/de/posts/metas-ki-chef-haelt-menschen-fuer-dumm-google-stellt-sich-dumm-an",
-          "label": "Synthszr · Ausgabe vom 30. Dezember"
-        },
-        {
-          "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/googexhibit991q32026.htm",
-          "label": "Alphabet · operativer und freier Cashflow"
-        },
-        {
-          "url": "https://finance.yahoo.com/quote/GOOGL/history/",
-          "label": "Yahoo Finance · Alphabet A, Kurse und Volumen"
-        }
-      ],
-      "title": "Alphabet bestätigt kopierten Gemini-Code. Die finanziellen Folgen sind offen",
-      "summary": "Alphabet meldete am 29. Dezember, dass am 24. und 25. Dezember in einer Testumgebung Code von zwei bereits verfügbaren Gemini-Modellen kopiert wurde. Google sieht bislang keine Hinweise auf Zugriffe auf Kunden- oder Trainingsdaten. Der Betrieb laufe normal.",
-      "direction": "Offen für Cloud-Erlöse und zusätzliche Kosten",
-      "effect": "Zusätzliche Prüfungen könnten Verträge verzögern. Umsatzverluste oder Mehrkosten sind bisher nicht beziffert. Für die Bewertung bleibt wichtig, was nach den hohen Investitionen übrig bleibt. In den zwölf Monaten bis September flossen operativ 179,55 Milliarden Dollar zu. Nach Investitionen blieben 19,75 Milliarden freier Cashflow.",
-      "counter": "Alphabet A schloss am 29. Dezember an der Nasdaq bei 285,55 Dollar (−1,59 %), nach 290,16 Dollar am 28. Dezember. Die öffentliche ECLIPTIC-Kursreihe endet am 28. Dezember. Yahoo meldet 284,55–290,40 Dollar und 22,90 Millionen Aktien, 67 % des Medians der zehn vorherigen vollen Sitzungen. Der Rückgang lässt sich dem Vorfall nicht eindeutig zuordnen.",
-      "next": "Die wirtschaftliche Einschätzung würde sich bei verlorenen Kunden oder bezifferten Folgekosten ändern. Auch ohne Vorfall müsste der freie Cashflow mit steigenden Cloud-Erlösen wieder wachsen, um die Investitionen zu rechtfertigen. Der Schluss unter dem Vorwochentief von 286,72 Dollar allein liefert keine Bewertungszone.",
-      "origin": "Alphabet · 8-K vom 29.12.2026 und Q3-Bericht vom 28.10. · Synthszr 30.12. · Yahoo Finance, regulärer US-Schluss 29.12. · öffentliche Kursreihe bis 28.12.",
-      "kind": "analyse",
-      "docId": "desk-alphabet-gemini-vorfall-20261224",
-      "version": "8375dd403090e58d4591",
-      "key": "desk-alphabet-gemini-vorfall-20261224@8375dd403090e58d4591",
-      "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm",
-      "source": "ECLIPTIC · Tagesanalyse",
-      "provider": "desk",
-      "publishedAt": "2026-12-30T08:37:54+01:00"
-    },
-    {
-      "ids": [],
-      "labels": [],
-      "links": [
-        {
-          "url": "https://www.boj.or.jp/en/statistics/dl/loan/yaku/yaku2611.pdf",
-          "label": "Bank of Japan · Neuverträge und Kreditbestand"
-        }
-      ],
-      "title": "In Japan verteuern sich vor allem längere Kredite",
-      "summary": "Die Bank of Japan meldete am 29. Dezember für November einen durchschnittlichen Zins von 2,328 % auf neu vereinbarte langfristige Kredite heimischer Banken. Im Oktober lag er bei 2,209 %. Die kurzfristigen Sätze stiegen nur von 1,726 auf 1,736 %.",
-      "direction": "Gemischt für Bankmargen und Finanzierungskosten",
-      "effect": "Unternehmen mit anstehenden Anschlussfinanzierungen könnten bei längeren Laufzeiten stärker belastet werden. Banken profitieren nur, wenn sich ihre eigene Refinanzierung weniger stark verteuert.",
-      "counter": "Die Reihe enthält auch verlängerte Kredite. Der Durchschnitt hängt davon ab, welche Kreditnehmer und Laufzeiten im jeweiligen Monat vertreten sind. Die Zahlen bilden den November ab.",
-      "next": "Im nächsten Monatsbericht zeigt sich, ob der Anstieg bei neuen Krediten anhält und wie stark er sich in den durchschnittlichen Zinsen des gesamten Kreditbestands niederschlägt.",
-      "origin": "Bank of Japan · Kreditstatistik für November, veröffentlicht am 29.12.2026",
-      "kind": "analyse",
-      "docId": "desk-japan-kreditzinsen-202611",
-      "version": "1aca78b1bc1d0b257eda",
-      "key": "desk-japan-kreditzinsen-202611@1aca78b1bc1d0b257eda",
-      "url": "https://www.boj.or.jp/en/statistics/dl/loan/yaku/yaku2611.pdf",
-      "source": "ECLIPTIC · Tagesanalyse",
-      "provider": "desk",
-      "publishedAt": "2026-12-30T08:37:54+01:00"
-    },
-    {
-      "ids": [],
-      "labels": [
-        "USA"
-      ],
-      "links": [
-        {
-          "url": "https://www.brecorder.com/news/40456001",
-          "label": "Reuters · Ölpreise um 05:20 Uhr"
-        },
-        {
-          "url": "https://www.brecorder.com/news/40418340/",
-          "label": "Reuters · vorläufige Lagerzahlen und Angriffsmeldung"
-        },
-        {
-          "url": "https://live.euronext.com/en/financial-news/oil-prices-lower-despite-gulf-tanker-attacks",
-          "label": "Reuters über Euronext · Abrechnung vom Dienstag"
-        },
-        {
-          "url": "https://www.eia.gov/petroleum/supply/weekly/schedule.php",
-          "label": "EIA · Veröffentlichungskalender"
-        }
-      ],
-      "title": "Brent rutscht unter 89 Dollar. US-Lagerdaten stehen noch aus",
-      "summary": "Um 05:20 Uhr Berliner Zeit kostete der Brent-Terminkontrakt 88,35 Dollar je Barrel, nach 89,37 Dollar zur Abrechnung am Dienstag. Der US-Kontrakt WTI lag bei 78,08 Dollar. Beide verloren rund 1,1 %.",
-      "direction": "Gemischt für Energiekosten und Versorgungssicherheit",
-      "effect": "Reuters berichtet unter Berufung auf Branchendaten des API von rund 8,5 Millionen Barrel mehr Rohöl in US-Lagern. Ein bestätigter Aufbau würde kurzfristig gegen eine akute Knappheit in den USA sprechen.",
-      "counter": "Die Branchenschätzung ist vorläufig. US-Vorräte bilden die Sicherheit der Exportwege im Nahen Osten nur teilweise ab. Aus den Angriffsangaben der Huthi lässt sich kein konkreter Lieferausfall ableiten.",
-      "next": "Um 16:30 Uhr veröffentlicht die US-Energiebehörde ihre Wochenzahlen. Wichtig ist, ob geringere Raffinerieverarbeitung oder höhere Importe den möglichen Aufbau erklären.",
-      "origin": "Reuters über Business Recorder · 30.12.2026, Terminkurse 05:20 MEZ · Abrechnung 29.12. · EIA",
-      "kind": "markt",
-      "docId": "desk-oel-us-lager-20261230",
-      "version": "922dfdeb7f32e56aba1b",
-      "key": "desk-oel-us-lager-20261230@922dfdeb7f32e56aba1b",
-      "url": "https://www.brecorder.com/news/40456001",
-      "source": "ECLIPTIC · Tagesanalyse",
-      "provider": "desk",
-      "publishedAt": "2026-12-30T08:37:54+01:00"
-    },
-    {
-      "ids": [
-        "BTC"
-      ],
-      "labels": [
-        "Gold & Silber",
-        "Krypto"
-      ],
-      "links": [
-        {
-          "url": "https://www.ishares.com/us/products/239561/ishares-gold-trust-fund",
-          "label": "iShares · Gold Trust IAU"
-        },
-        {
-          "url": "https://www.ishares.com/uk/individual/en/products/258443/ishares-physical-silver-etc-fund",
-          "label": "iShares · Physical Silver ETC SSLN"
-        },
-        {
-          "url": "https://api.exchange.coinbase.com/products/BTC-USD/candles?granularity=86400&start=2026-12-28&end=2026-12-30",
-          "label": "Coinbase · Bitcoin-Tagesdaten in Dollar"
-        },
-        {
-          "url": "https://www.ecb.europa.eu/stats/exchange/eurofxref/shared/pdf/2026/12/20261229.pdf",
-          "label": "EZB · Referenzkurse vom 29. Dezember"
-        }
-      ],
-      "title": "Gold und Bitcoin geben nach, Silber bleibt fast unverändert",
-      "summary": "Der Nettoinventarwert des Goldprodukts IAU sank am 29. Dezember um 1,92 % auf 67,13 Dollar je Anteil. Beim Silberprodukt SSLN waren es −0,05 % auf 40,29 Dollar. Bitcoin schloss den UTC-Tag auf Coinbase bei 48.029,25 Dollar (−1,91 %).",
-      "direction": "Gemischt für die kurzfristige Risikostreuung",
-      "effect": "Gold und Bitcoin glichen an diesem Tag den Rückgang am US-Aktienmarkt in Dollar nicht aus. Für Euro-Anleger beeinflusst auch die Währung das Ergebnis. Der EZB-Referenzkurs sank von 1,0677 auf 1,0662 Dollar je Euro.",
-      "counter": "Die Metallwerte beziehen sich auf Produktanteile mit eigenen Bewertungszeiten. Der Bitcoin-Tageswechsel liegt später. Ein einzelner Tag sagt wenig über die langfristige Schutzwirkung aus.",
-      "next": "Bei weiter steigenden Realrenditen prüfen, ob Gold erneut nachgibt oder sich von der Aktienentwicklung löst.",
-      "origin": "iShares · Nettoinventarwerte 29.12.2026 · Coinbase BTC/USD, 29.12. UTC · EZB 29.12.",
-      "kind": "markt",
-      "docId": "desk-vergleich-anlageklassen-20261229",
-      "version": "706b516f13814e12a822",
-      "key": "desk-vergleich-anlageklassen-20261229@706b516f13814e12a822",
-      "url": "https://www.ishares.com/us/products/239561/ishares-gold-trust-fund",
-      "source": "ECLIPTIC · Tagesanalyse",
-      "provider": "desk",
-      "publishedAt": "2026-12-30T08:37:54+01:00"
-    },
-    {
-      "ids": [],
-      "labels": [
-        "Europa",
-        "USA"
-      ],
-      "links": [
-        {
           "url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/5673886/22764993c4b1617c5f465186066344e6/data/Final%20trading%20session%202026.pdf",
-          "label": "Deutsche Börse · Ablauf des letzten Handelstags"
+          "label": "Deutsche Börse · Jahresschluss"
         },
         {
-          "url": "https://www.ecb.europa.eu/press/calendars/weekly/html/index.en.html",
-          "label": "EZB · Wochenkalender"
+          "url": "https://www.londonstockexchange.com/en/resources/markets-products/business-days",
+          "label": "London Stock Exchange"
         },
         {
-          "url": "https://www.mnimarkets.com/chicago-business-barometer-aka-chicago-pmi-publication-calendar",
-          "label": "MNI · Chicago PMI"
+          "url": "https://www.nasdaq.com/market-activity/stock-market-holiday-schedule",
+          "label": "Nasdaq · Handelskalender"
         },
         {
-          "url": "https://www.eia.gov/petroleum/supply/weekly/schedule.php",
-          "label": "EIA · Rohöllager"
+          "url": "https://www.nyse.com/markets/hours-calendars",
+          "label": "NYSE · Handelszeiten"
         },
         {
-          "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
-          "label": "Federal Reserve · Protokoll"
+          "url": "https://www.sifma.org/news/press-releases/sifma-fixed-income-market-close-recommendations-in-the-u-s-the-u-k-and-japan-for-new-years-day-holiday-2026",
+          "label": "SIFMA · Anleihen"
         },
         {
-          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
-          "label": "Federal Reserve · Zinsbeschluss vom 9. Dezember"
+          "url": "https://www.newyorkfed.org/research/calendars/i-dec26",
+          "label": "New York Fed · Termine"
         }
       ],
-      "title": "Xetra beginnt die Schlussauktion heute schon um 14 Uhr",
-      "summary": "Am letzten Xetra-Handelstag des Jahres startet die Schlussauktion um 14 Uhr. Die Preise werden frühestens um 14:05 Uhr festgestellt. Zuvor veröffentlicht die EZB um 10 Uhr die Geld- und Kreditdaten für den Euroraum. Alle Zeiten gelten für Berlin.",
-      "direction": "Offen für die Kursreaktion zum Jahreswechsel",
-      "effect": "Der Chicago-Einkaufsmanagerindex um 15:45 Uhr, die US-Öllagerdaten um 16:30 Uhr und das Fed-Protokoll um 20 Uhr erscheinen erst nach der Xetra-Schlussauktion. Der heutige deutsche Schlusskurs kann die Reaktion darauf noch nicht enthalten.",
-      "counter": "Das Protokoll dokumentiert die Sitzung vom 8. und 9. Dezember. Die damalige Zinserhöhung um 0,25 Prozentpunkte auf 4,00 bis 4,25 % ist bereits bekannt.",
-      "next": "Entscheidend ist, wie viele Mitglieder weitere Zinsschritte für nötig hielten und unter welchen Bedingungen. Danach zuerst die Reaktion der zwei- und zehnjährigen US-Renditen vergleichen.",
-      "origin": "Deutsche Börse · Jahresschluss 30.12.2026 · EZB, MNI, EIA und Federal Reserve, Termine vom 30.12.",
+      "title": "Silvester · Xetra ruht, die US-Börsen handeln regulär",
+      "summary": "Frankfurt und Xetra hatten gestern ihren letzten Handelstag. In London beginnt die Schlussphase um 13:30 Uhr. Die reguläre US-Aktiensitzung läuft von 15:30 bis 22:00 Uhr Berliner Zeit.",
+      "direction": "Offen für die Aussagekraft später Kursbewegungen",
+      "effect": "Bei geringer Beteiligung können schon kleinere Aufträge die Kurse stärker bewegen. Ein deutscher Schlusskurs vom 30. Dezember kann heute der letzte verfügbare sein.",
+      "counter": "Die Empfehlung für einen früheren US-Handelsschluss um 20 Uhr betrifft Dollar-Anleihen. Sie gilt nicht für US-Aktien.",
+      "next": "14:30 Uhr US-Erstanträge auf Arbeitslosenhilfe, 17:30 Uhr wöchentlicher US-Konjunkturindex, 18:45 Uhr aktualisierte US-Wachstumsschätzung der New York Fed. Alle Zeiten in Berlin.",
+      "origin": "Handelskalender und New York Fed · Donnerstag, 31.12.2026",
       "kind": "markt",
-      "docId": "desk-termine-20261230",
-      "version": "9d5f7530c7cb949670ef",
-      "key": "desk-termine-20261230@9d5f7530c7cb949670ef",
+      "docId": "desk-termine-20261231",
+      "version": "14f765b77fe4ca3a9e80",
+      "key": "desk-termine-20261231@14f765b77fe4ca3a9e80",
       "url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/5673886/22764993c4b1617c5f465186066344e6/data/Final%20trading%20session%202026.pdf",
       "source": "ECLIPTIC · Tagesanalyse",
       "provider": "desk",
-      "publishedAt": "2026-12-30T08:37:54+01:00"
+      "publishedAt": "2026-12-31T08:56:25+01:00"
     }
   ]
 }
