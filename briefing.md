@@ -1,5 +1,5 @@
 # ECLIPTIC · Morgenbriefing
-Stand 2026-12-31T13:29:16.701Z (UTC). Veröffentlichungszeit je Quelle beachten.
+Stand 2026-12-31T20:34:12.637Z (UTC). Veröffentlichungszeit je Quelle beachten.
 Automatische Auswahl. Quelleninhalte sind unbestätigt, soweit ein konkreter Abgleich fehlt.
 
 ## Kurzüberblick
@@ -21,8 +21,8 @@ US-Marktbreite und Branchenvergleich fehlen für den letzten Schluss. Keine bela
 Keine hinreichend gestützte positive Gewinnrevision. US-Börsenstichprobe. Datum des Nachtlaufs oder der Transaktion. Der Anbieter datiert Schätzungen nicht einzeln.
 
 ### Risk Manager
-0 von 3 Warnschwellen erreicht. Stand 28.12. · Stressindex -2,32 (unter dem historischen Mittel). Kreditrisiken tragen -0,78, Volatilität -0,71 Punkte bei.
-- Globaler Finanzstress · 2026-12-28 · Stressindex -2,32 (unter dem historischen Mittel). Kreditrisiken tragen -0,78, Volatilität -0,71 Punkte bei. Der Index läuft zwei Geschäftstage nach. Einzelne Märkte können stärker belastet sein. https://www.financialresearch.gov/financial-stress-index/
+0 von 3 Warnschwellen erreicht. Stand 29.12. · Stressindex -2,38 (unter dem historischen Mittel). Kreditrisiken tragen -0,78, Volatilität -0,76 Punkte bei.
+- Globaler Finanzstress · 2026-12-29 · Stressindex -2,38 (unter dem historischen Mittel). Kreditrisiken tragen -0,78, Volatilität -0,76 Punkte bei. Der Index läuft zwei Geschäftstage nach. Einzelne Märkte können stärker belastet sein. https://www.financialresearch.gov/financial-stress-index/
 - Zehnjährige US-Staatsanleihen · 2026-12-30 · Rendite 5,06 %, Tagesänderung -1 Basispunkte. Steigende Renditen können die Finanzierung verteuern. Auch stärkere Wachstumserwartungen können die Zinsen bewegen. https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve
 - Liquidität am US-Geldmarkt · 2026-12-30 · Besicherter Tageszins (SOFR) 4,20 %. Die mittlere Hälfte des Handelsvolumens lag innerhalb von 8 Basispunkten. Die Zinsspanne ist ein Hinweis auf Finanzierungsbedingungen. Zum Monatsende kann sie vorübergehend steigen. https://www.newyorkfed.org/markets/reference-rates/sofr
 Aktuelle Marktbreite fehlt.
@@ -32,10 +32,10 @@ Aktuelle Marktbreite fehlt.
 - Podcast · Anthropic · KI-Produkte · 2026-12-29T23:05:00.000Z · offen Welche Funktionen sind bereits für Kunden verfügbar? Die Angabe zu Anthropic ist noch ungeprüft. https://www.doppelgaenger.io/jahresrueckblick-2026-unsere-predictions-und-627/
 - Podcast · Amazon · Investitionen · 2026-12-29T23:05:00.000Z · offen Welcher Betrag ist bereits vertraglich zugesagt? Die Angabe zu Amazon ist noch ungeprüft. https://www.doppelgaenger.io/jahresrueckblick-2026-unsere-predictions-und-627/
 - Podcast · Google · KI-Produkte · 2026-12-29T23:05:00.000Z · offen Welche Funktionen sind bereits für Kunden verfügbar? Die Angabe zu Google ist noch ungeprüft. https://www.doppelgaenger.io/jahresrueckblick-2026-unsere-predictions-und-627/
-Synthszr konnte nicht vollständig aktualisiert werden. Synthszr ohne aktuelle Prüfpunkte.
+Synthszr ohne aktuelle Prüfpunkte.
 
 ### Nächste Termine · UTC
-Keine bestätigten Termine im Kalender.
+- USA · Außenhandel mit Waren und Dienstleistungen · 2027-01-07T13:30:00.000Z · US Bureau of Economic Analysis https://www.bea.gov/news/schedule
 
 ### Auswahl der letzten sieben Tage
 7 erfasste Tage. 17 Schwerpunkte aus 160 Meldungen.
@@ -90,15 +90,15 @@ Keine bestätigten Termine im Kalender.
   Newsletter https://www.synthszr.com/de/posts/von-wegen-kleinem-test-heimliches-tracking-wird-fuer-anthropic-zum-image-gau
 
 ## Börsenpresse · offene Fragen zu den letzten 24 Stunden
-- Walmart · Yahoo · 2026-12-31T11:00:00.000Z · Der Bericht behandelt die Nachfrage im Handel. Was entfällt auf höhere Stückzahlen, was auf Preise und Rabatte? https://api.stocksscores.com/api/news/out/ecdd16a4136431fdf87d61ecbc3f62371f2a1b9b87903d9b21103a4813341996
-- Alphabet · Yahoo · 2026-12-31T10:05:02.000Z · Der Bericht behandelt die Rolle von Google als Ausgangspunkt für Suchanfragen. Wie verändern KI-Antworten die Zahl bezahlter Klicks? https://api.stocksscores.com/api/news/out/242fe5b1c19b4dd188a8d3d3b4a8d4a80188a751fc845c1addf4a9af78a270e3
-- Steel Dynamics · ChartMill · 2026-12-31T09:30:39.000Z · Der Beitrag behandelt die Bedingungen für die Stahlproduktion. Wie verändern sich Auslastung und Marge je Tonne? https://api.stocksscores.com/api/news/out/ce3f76a4be740fe079b8939d69da9c5288a1ca443c02ac02ad4c657180b2dcc5
-- Anthropic · Yahoo · 2026-12-31T06:50:02.000Z · Der Beitrag behandelt eine Aufnahme von Anthropic in den Nasdaq 100. Welchen Stichtag nennt der Indexanbieter für die Umstellung? https://api.stocksscores.com/api/news/out/f1d6850bad01b7dd677fbc1ec79975332e52d453970035261ba7209628ea3762
-- Palantir · Yahoo · 2026-12-31T05:25:39.000Z · Im Fokus steht Palantirs Geschäft mit öffentlichen Auftraggebern. Welche Mittel sind freigegeben und welche nur vorgesehen? https://api.stocksscores.com/api/news/out/50239b9b9725c65befaa2639c085a1ee57fe3a59c5e2a08ca5577caaf67ef47b
-- Cloudflare · Yahoo · 2026-12-31T01:10:33.000Z · Der Bericht behandelt einen möglichen Vertrag im KI-Geschäft von Cloudflare. Welche Mindestabnahme und welche Laufzeit nennt Cloudflare selbst? https://api.stocksscores.com/api/news/out/e1087759fe43efdc6736127e9b6447cea908ed6f6d804ca1046dceccf7aefd24
+- Anthropic · Yahoo · 2026-12-31T19:42:31.000Z · Der Beitrag beschäftigt sich mit Anthropics KI-Modell Claude. Wie verändern sich Nutzungskosten und Erlöse je Kunde? https://api.stocksscores.com/api/news/out/2eb1a8a97746a7ab4d23cb51691791f986995d90ae3bd759716c66226500d66f
+- Tesla · Yahoo · 2026-12-31T15:42:15.000Z · Im Fokus steht Teslas Geschäft mit autonomen Fahrten. Wie viele Fahrzeuge sind ohne Begleitpersonal im Einsatz? https://api.stocksscores.com/api/news/out/0fb50fcf7cf4fbccaf238c0fed19e85c4fad2bf1c4d214306977ff8b5ba19777
+- Alphabet · Yahoo · 2026-12-31T15:39:35.000Z · Der Beitrag greift die Arbeit an Googles KI-Modellen auf. Welche Funktionen nutzen Kunden regelmäßig gegen Bezahlung? https://api.stocksscores.com/api/news/out/63e03b574943c926327b3647b55ff0c60916f537b68847aabcf747f4dcf5bfb4
+- Meta · SeekingAlpha · 2026-12-31T14:20:06.000Z · Der Bericht behandelt die geplanten Investitionsausgaben. Wie hoch ist der Mittelabfluss im Verhältnis zum operativen Cashflow? https://api.stocksscores.com/api/news/out/51bb9e1c8586457319bdad96917c89a16145c30d7b1333894775442386e8569a
+- Intel · Yahoo · 2026-12-31T14:00:31.000Z · Das Thema ist die Nachfrage nach Intels Chips für Server. Wie entwickelt sich der Umsatz mit Rechenzentren? https://api.stocksscores.com/api/news/out/faff4edf31b8222a9690d52dfe9de8f048af721a69470bf391fb3c754ea7302d
+- Palantir · Yahoo · 2026-12-31T13:36:36.000Z · Im Fokus steht Palantirs Geschäft mit öffentlichen Auftraggebern. Welche Mittel sind freigegeben und welche nur vorgesehen? https://api.stocksscores.com/api/news/out/cfc0d60dd60fc32e52105ae051b3577ca625d3c4496f386de9f3377291a8629b
 
 ## Weitere Originalquellen · bis 72 Stunden
 - National Bureau of Statistics of China · 2026-12-29T19:00:03.000Z · Value Added of China’s Agriculture and Related Industries Accounts for 14.98% of GDP in 2025 https://www.stats.gov.cn/english/PressRelease/202612/t20261230_1966212.html
 - Federal Reserve · 2026-12-30T19:00:00.000Z · Minutes of the Federal Open Market Committee, December 8-9, 2026 https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm
 - Google · 2026-12-29T15:00:00.000Z · 60 of our biggest announcements in 2026 https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/
-- Ethereum Foundation · 2026-12-29T00:00:00.000Z · Consensus Layer upgrade for January 7, 2027: temporarily pausing automatic attester slashings https://blog.ethereum.org/en/2026/12/29/cl-upgrade-jan727
+- Ethereum Foundation · 2026-12-31T00:00:00.000Z · 0x00 Validators Are Going Away, Starting with Heze https://blog.ethereum.org/en/2026/12/31/disallow-new-0x00-validators
