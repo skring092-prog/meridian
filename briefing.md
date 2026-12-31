@@ -1,5 +1,5 @@
 # ECLIPTIC · Morgenbriefing
-Stand 2026-12-31T12:24:34.103Z (UTC). Veröffentlichungszeit je Quelle beachten.
+Stand 2026-12-31T13:29:16.701Z (UTC). Veröffentlichungszeit je Quelle beachten.
 Automatische Auswahl. Quelleninhalte sind unbestätigt, soweit ein konkreter Abgleich fehlt.
 
 ## Kurzüberblick
@@ -24,7 +24,7 @@ Keine hinreichend gestützte positive Gewinnrevision. US-Börsenstichprobe. Datu
 0 von 3 Warnschwellen erreicht. Stand 28.12. · Stressindex -2,32 (unter dem historischen Mittel). Kreditrisiken tragen -0,78, Volatilität -0,71 Punkte bei.
 - Globaler Finanzstress · 2026-12-28 · Stressindex -2,32 (unter dem historischen Mittel). Kreditrisiken tragen -0,78, Volatilität -0,71 Punkte bei. Der Index läuft zwei Geschäftstage nach. Einzelne Märkte können stärker belastet sein. https://www.financialresearch.gov/financial-stress-index/
 - Zehnjährige US-Staatsanleihen · 2026-12-30 · Rendite 5,06 %, Tagesänderung -1 Basispunkte. Steigende Renditen können die Finanzierung verteuern. Auch stärkere Wachstumserwartungen können die Zinsen bewegen. https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve
-- Liquidität am US-Geldmarkt · 2026-12-29 · Besicherter Tageszins (SOFR) 4,21 %. Die mittlere Hälfte des Handelsvolumens lag innerhalb von 8 Basispunkten. Die Zinsspanne ist ein Hinweis auf Finanzierungsbedingungen. Zum Monatsende kann sie vorübergehend steigen. https://www.newyorkfed.org/markets/reference-rates/sofr
+- Liquidität am US-Geldmarkt · 2026-12-30 · Besicherter Tageszins (SOFR) 4,20 %. Die mittlere Hälfte des Handelsvolumens lag innerhalb von 8 Basispunkten. Die Zinsspanne ist ein Hinweis auf Finanzierungsbedingungen. Zum Monatsende kann sie vorübergehend steigen. https://www.newyorkfed.org/markets/reference-rates/sofr
 Aktuelle Marktbreite fehlt.
 
 ### Gegenprüfung
@@ -32,7 +32,7 @@ Aktuelle Marktbreite fehlt.
 - Podcast · Anthropic · KI-Produkte · 2026-12-29T23:05:00.000Z · offen Welche Funktionen sind bereits für Kunden verfügbar? Die Angabe zu Anthropic ist noch ungeprüft. https://www.doppelgaenger.io/jahresrueckblick-2026-unsere-predictions-und-627/
 - Podcast · Amazon · Investitionen · 2026-12-29T23:05:00.000Z · offen Welcher Betrag ist bereits vertraglich zugesagt? Die Angabe zu Amazon ist noch ungeprüft. https://www.doppelgaenger.io/jahresrueckblick-2026-unsere-predictions-und-627/
 - Podcast · Google · KI-Produkte · 2026-12-29T23:05:00.000Z · offen Welche Funktionen sind bereits für Kunden verfügbar? Die Angabe zu Google ist noch ungeprüft. https://www.doppelgaenger.io/jahresrueckblick-2026-unsere-predictions-und-627/
-Synthszr ohne aktuelle Prüfpunkte.
+Synthszr konnte nicht vollständig aktualisiert werden. Synthszr ohne aktuelle Prüfpunkte.
 
 ### Nächste Termine · UTC
 Keine bestätigten Termine im Kalender.
@@ -90,12 +90,12 @@ Keine bestätigten Termine im Kalender.
   Newsletter https://www.synthszr.com/de/posts/von-wegen-kleinem-test-heimliches-tracking-wird-fuer-anthropic-zum-image-gau
 
 ## Börsenpresse · offene Fragen zu den letzten 24 Stunden
+- Walmart · Yahoo · 2026-12-31T11:00:00.000Z · Der Bericht behandelt die Nachfrage im Handel. Was entfällt auf höhere Stückzahlen, was auf Preise und Rabatte? https://api.stocksscores.com/api/news/out/ecdd16a4136431fdf87d61ecbc3f62371f2a1b9b87903d9b21103a4813341996
 - Alphabet · Yahoo · 2026-12-31T10:05:02.000Z · Der Bericht behandelt die Rolle von Google als Ausgangspunkt für Suchanfragen. Wie verändern KI-Antworten die Zahl bezahlter Klicks? https://api.stocksscores.com/api/news/out/242fe5b1c19b4dd188a8d3d3b4a8d4a80188a751fc845c1addf4a9af78a270e3
 - Steel Dynamics · ChartMill · 2026-12-31T09:30:39.000Z · Der Beitrag behandelt die Bedingungen für die Stahlproduktion. Wie verändern sich Auslastung und Marge je Tonne? https://api.stocksscores.com/api/news/out/ce3f76a4be740fe079b8939d69da9c5288a1ca443c02ac02ad4c657180b2dcc5
+- Anthropic · Yahoo · 2026-12-31T06:50:02.000Z · Der Beitrag behandelt eine Aufnahme von Anthropic in den Nasdaq 100. Welchen Stichtag nennt der Indexanbieter für die Umstellung? https://api.stocksscores.com/api/news/out/f1d6850bad01b7dd677fbc1ec79975332e52d453970035261ba7209628ea3762
 - Palantir · Yahoo · 2026-12-31T05:25:39.000Z · Im Fokus steht Palantirs Geschäft mit öffentlichen Auftraggebern. Welche Mittel sind freigegeben und welche nur vorgesehen? https://api.stocksscores.com/api/news/out/50239b9b9725c65befaa2639c085a1ee57fe3a59c5e2a08ca5577caaf67ef47b
 - Cloudflare · Yahoo · 2026-12-31T01:10:33.000Z · Der Bericht behandelt einen möglichen Vertrag im KI-Geschäft von Cloudflare. Welche Mindestabnahme und welche Laufzeit nennt Cloudflare selbst? https://api.stocksscores.com/api/news/out/e1087759fe43efdc6736127e9b6447cea908ed6f6d804ca1046dceccf7aefd24
-- Eaton · Yahoo · 2026-12-30T23:12:06.000Z · Die Meldung betrifft die Energieversorgung oder deren Infrastruktur. Welche Kapazitäten und Abnahmeverträge sind gesichert? https://api.stocksscores.com/api/news/out/770c65da3a41d20cb2483cd8db915124bc32e464e0cbd8c4894d4981a170a7e1
-- Apple · Yahoo · 2026-12-30T22:51:11.000Z · Der Beitrag fragt, ob die neue iPhone-Generation mehr Kunden zum Gerätewechsel bewegt. Welche Hinweise liefern die Verkaufszahlen zum Anteil der Wechselkunden? https://api.stocksscores.com/api/news/out/29b667b6dd40cceaa9312907cfa86b903b65eba6074261dce9ff29493a2679e3
 
 ## Weitere Originalquellen · bis 72 Stunden
 - National Bureau of Statistics of China · 2026-12-29T19:00:03.000Z · Value Added of China’s Agriculture and Related Industries Accounts for 14.98% of GDP in 2025 https://www.stats.gov.cn/english/PressRelease/202612/t20261230_1966212.html
