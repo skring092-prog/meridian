@@ -1,5 +1,5 @@
 # ECLIPTIC · Morgenbriefing
-Stand 2027-01-01T13:57:43.013Z (UTC). Veröffentlichungszeit je Quelle beachten.
+Stand 2027-01-01T20:53:43.448Z (UTC). Veröffentlichungszeit je Quelle beachten.
 Automatische Auswahl. Quelleninhalte sind unbestätigt, soweit ein konkreter Abgleich fehlt.
 
 ## Kurzüberblick
@@ -21,7 +21,7 @@ Keine hinreichend gestützte positive Gewinnrevision. Kein direkter Insiderkauf 
 
 ### Risk Manager
 1 von 3 Warnschwellen erreicht. US-Rendite fällt auf.
-- Globaler Finanzstress · 2026-12-29 · Stressindex -2,38 (unter dem historischen Mittel). Kreditrisiken tragen -0,78, Volatilität -0,76 Punkte bei. Der Index läuft zwei Geschäftstage nach. Einzelne Märkte können stärker belastet sein. https://www.financialresearch.gov/financial-stress-index/
+- Globaler Finanzstress · 2026-12-30 · Stressindex -2,15 (unter dem historischen Mittel). Kreditrisiken tragen -0,78, Volatilität -0,54 Punkte bei. Der Index läuft zwei Geschäftstage nach. Einzelne Märkte können stärker belastet sein. https://www.financialresearch.gov/financial-stress-index/
 - Zehnjährige US-Staatsanleihen · 2026-12-31 · Rendite 5,21 %, Tagesänderung +15 Basispunkte. Steigende Renditen können die Finanzierung verteuern. Auch stärkere Wachstumserwartungen können die Zinsen bewegen. https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve
 - Liquidität am US-Geldmarkt · 2026-12-30 · Besicherter Tageszins (SOFR) 4,20 %. Die mittlere Hälfte des Handelsvolumens lag innerhalb von 8 Basispunkten. Die Zinsspanne ist ein Hinweis auf Finanzierungsbedingungen. Zum Monatsende kann sie vorübergehend steigen. https://www.newyorkfed.org/markets/reference-rates/sofr
 Aktuelle Marktbreite fehlt.
@@ -31,7 +31,6 @@ Aktuelle Marktbreite fehlt.
 - Podcast · Anthropic · KI-Produkte · 2026-12-29T23:05:00.000Z · offen Welche Funktionen sind bereits für Kunden verfügbar? Die Angabe zu Anthropic ist noch ungeprüft. https://www.doppelgaenger.io/jahresrueckblick-2026-unsere-predictions-und-627/
 - Podcast · Amazon · Investitionen · 2026-12-29T23:05:00.000Z · offen Welcher Betrag ist bereits vertraglich zugesagt? Die Angabe zu Amazon ist noch ungeprüft. https://www.doppelgaenger.io/jahresrueckblick-2026-unsere-predictions-und-627/
 - Podcast · Google · KI-Produkte · 2026-12-29T23:05:00.000Z · offen Welche Funktionen sind bereits für Kunden verfügbar? Die Angabe zu Google ist noch ungeprüft. https://www.doppelgaenger.io/jahresrueckblick-2026-unsere-predictions-und-627/
-Synthszr konnte nicht vollständig aktualisiert werden.
 
 ### Nächste Termine · UTC
 - USA · Außenhandel mit Waren und Dienstleistungen · 2027-01-07T13:30:00.000Z · US Bureau of Economic Analysis https://www.bea.gov/news/schedule
@@ -88,15 +87,13 @@ Synthszr konnte nicht vollständig aktualisiert werden.
   Newsletter https://www.synthszr.com/de/posts/metas-ki-chef-haelt-menschen-fuer-dumm-google-stellt-sich-dumm-an
 
 ## Börsenpresse · offene Fragen zu den letzten 24 Stunden
-- Nvidia · Yahoo · 2027-01-01T09:00:18.000Z · Der Beitrag greift rechtliche Fragen zum Geschäft des Unternehmens auf. Welcher Verfahrensstand ist durch Behörden oder Gerichte bestätigt? https://api.stocksscores.com/api/news/out/b92bbf82e6f3021c9630070c4bd35f1e8ca88eaf46517a6e163def6efda01864
-- Eli Lilly · Yahoo · 2027-01-01T03:15:22.000Z · Die Meldung betrifft das Geschäft mit Stoffwechseltherapien. Wie entwickeln sich Absatz und Erstattung nach Rabatten? https://api.stocksscores.com/api/news/out/21d3f5d55d0395e00f27bd7b096899739a2e7c0bd372274b73da9ccf8125c4c8
-- Alphabet · Yahoo · 2027-01-01T01:40:22.000Z · Im Mittelpunkt steht die Rolle von Waymo im Markt für autonome Fahrten. Wie viele bezahlte Fahrten sind je Fahrzeug möglich? https://api.stocksscores.com/api/news/out/f2e9ca8883dc0f8b1ef9b95621b412f105d8936b8df975598717a3cc9c00cfa6
-- Novo Nordisk · Yahoo · 2026-12-31T21:08:36.000Z · Es geht um Geschäftszahlen oder die Erwartungen an das nächste Quartal. Welche Prognose nennt das Unternehmen selbst? https://api.stocksscores.com/api/news/out/f21667925fa5fb0781e3188af05b5befdcadf46f68660cffdb8bacb3957e8a68
-- Apple · Yahoo · 2026-12-31T20:47:00.000Z · Der Beitrag dreht sich um Apples Smartphonegeschäft. Wie entwickeln sich Absatz und Verkaufspreis je Gerät? https://api.stocksscores.com/api/news/out/aca99d9ff9f9c7f049e84c878bfb775f65bc94a5d78f252a9726183676b083ef
-- AMD · Yahoo · 2026-12-31T20:37:15.000Z · Der Beitrag bringt AMD mit den Plänen von OpenAI in Verbindung. Welche Bestellungen sind bereits vertraglich vereinbart? https://api.stocksscores.com/api/news/out/62202ad6c09094336cdcace74cfdc95797ada06e8ae2a4250c74cfa5b8dff531
+- Uber · Yahoo · 2027-01-01T17:08:36.000Z · Der Beitrag behandelt das Geschäft mit Fahrten oder Lieferungen. Wie profitabel ist eine zusätzliche Buchung? https://api.stocksscores.com/api/news/out/7f2a57b1e22854764f707aafce68c8510775434b252a4cc08fd48e76f5351a13
+- Baker Hughes · Yahoo · 2027-01-01T16:10:03.000Z · Es geht um Geschäftszahlen oder die Erwartungen an das nächste Quartal. Welche Prognose nennt das Unternehmen selbst? https://api.stocksscores.com/api/news/out/ebc32865da23dccc339d6373e782df8aa5a20fb2f6a8334b768f2c65c44eda5c
+- General Dynamics · Yahoo · 2027-01-01T16:10:02.000Z · Es geht um Geschäftszahlen oder die Erwartungen an das nächste Quartal. Welche Prognose nennt das Unternehmen selbst? https://api.stocksscores.com/api/news/out/882dbb0c90db1125fe83c5140aed56541a80139441ed5cc3e9d837cc06d056ce
+- Anthropic · Yahoo · 2027-01-01T13:18:56.000Z · Der Beitrag beschäftigt sich mit Anthropics KI-Modell Claude. Wie verändern sich Nutzungskosten und Erlöse je Kunde? https://api.stocksscores.com/api/news/out/84b0506a38a37c57bd508e4ef1f1f0181e2a04e2605b03bc68e8fb4fb917dc6f
+- Alphabet · Yahoo · 2027-01-01T12:38:00.000Z · Das Thema ist Googles Werbegeschäft. Wie entwickeln sich Klickpreise und Werbeerlöse? https://api.stocksscores.com/api/news/out/32344cd31123d44dfd568c3b22743ca4caf8856333fd20870d2d47721ac25774
+- Micron · Yahoo · 2027-01-01T10:51:46.000Z · Der Bericht behandelt den Markt für Microns Speicherbausteine. Welche Speichertypen treiben Absatz und Marge? https://api.stocksscores.com/api/news/out/d20fb2f8cf3ec5be818409ec01379bc253829db2c2185526ec43def459f3a33c
 
 ## Weitere Originalquellen · bis 72 Stunden
-- National Bureau of Statistics of China · 2026-12-29T19:00:03.000Z · Value Added of China’s Agriculture and Related Industries Accounts for 14.98% of GDP in 2025 https://www.stats.gov.cn/english/PressRelease/202612/t20261230_1966212.html
 - Federal Reserve · 2026-12-30T19:00:00.000Z · Minutes of the Federal Open Market Committee, December 8-9, 2026 https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm
-- Google · 2026-12-29T15:00:00.000Z · 60 of our biggest announcements in 2026 https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/
 - Ethereum Foundation · 2026-12-31T00:00:00.000Z · 0x00 Validators Are Going Away, Starting with Heze https://blog.ethereum.org/en/2026/12/31/disallow-new-0x00-validators
