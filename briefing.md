@@ -1,29 +1,27 @@
 # ECLIPTIC · Morgenbriefing
-Stand 2026-12-31T20:34:12.637Z (UTC). Veröffentlichungszeit je Quelle beachten.
+Stand 2027-01-01T01:55:36.271Z (UTC). Veröffentlichungszeit je Quelle beachten.
 Automatische Auswahl. Quelleninhalte sind unbestätigt, soweit ein konkreter Abgleich fehlt.
 
 ## Kurzüberblick
 
 ### Global Markets
-- Die USA erheben ab morgen 15 % Zoll auf Raffinadekupfer · 2026-12-31T08:56:25+01:00 · Seit Juli 2025 stand die Abgabe zur Prüfung. Am 30. Dezember hat die US-Regierung sie beschlossen. Für die erfassten Kupfersorten und Legierungen gilt ab 1. Januar 2027 um 06:01 Uhr Berliner Zeit ein Zusatzzoll von 15 %. Anfang 2028 steigt er auf 30 %. https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/
-- Aktienfonds erhielten netto 26,3 Milliarden Dollar vor Weihnachten · 2026-12-31T08:56:25+01:00 · Das Investment Company Institute schätzt für die Woche bis 23. Dezember 26,3 Mrd. USD Zuflüsse in Aktienfonds und Aktien-ETFs. In der Vorwoche waren noch 4,8 Mrd. USD abgeflossen. https://www.ici.org/research/stats/combined_flows
-- Fast alle Fed-Teilnehmer rechnen mit weiterem Zinserhöhungsbedarf · 2026-12-31T08:56:25+01:00 · Das gestern Abend veröffentlichte Protokoll zeigt, wie breit die Unterstützung für weitere Zinsschritte im Basisszenario war. Den Leitzins von 4,00 bis 4,25 % hatte die Fed schon am 9. Dezember beschlossen. https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm
+- Designation of Domestic Systemically Important Authorized Institutions · 2026-12-31T15:59:59.000Z · Die Hongkonger Währungsbehörde nennt nur den Veröffentlichungstag. Die Angabe gilt für Hongkong. https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261231-7/
+- Residential Mortgage Survey Results for November 2026 · 2026-12-31T15:59:59.000Z · Die Hongkonger Währungsbehörde nennt nur den Veröffentlichungstag. Die Angabe gilt für Hongkong. https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261231-5/
 
 ### Market Intelligence
 Keine aktuelle, ausreichend breite Stichprobe.
 US-Marktbreite und Branchenvergleich fehlen für den letzten Schluss. Keine belastbare ICI-Wochenschätzung verfügbar.
 
 ### Opportunity Scout
-1.482 Aktien aus 11 Branchen gesichtet. 33 von 33 ausgewählten Werten vertieft geprüft.
-- Ellington Financial Inc. · Insiderkauf gemeldet · 2026-12-29T00:00:00.000Z · Der Datenanbieter führt für den 29.12.2026 einen direkten Kauf über 10.000 Aktien. Ein einzelner Kauf belegt keine Unterbewertung. Die Originalmeldung ist noch zu prüfen. Transaktionsart, Preis und mögliche Gegenverkäufe mit der Pflichtmeldung abgleichen. https://api.stocksscores.com/api/analysis/fundamental?symbol=EFC
-- AppLovin Corporation · Zwei Jahre Umsatzwachstum · 2026-12-30T21:36:44.223Z · Bis 31.12.2025 stieg der Jahresumsatz um 70,0 %, im Vorjahr um 75,1 %. Die Nettomarge blieb zuletzt mindestens stabil. Zukäufe, Wechselkurse und Sondereffekte können das Wachstum erklären. Organisches Wachstum und freien Cashflow im jüngsten Quartalsbericht prüfen. https://api.stocksscores.com/api/analysis/fundamental?symbol=APP
-- Nutex Health Inc. · Insiderkauf gemeldet · 2026-12-15T00:00:00.000Z · Der Datenanbieter führt für den 15.12.2026 einen direkten Kauf über 133 Aktien. Ein einzelner Kauf belegt keine Unterbewertung. Die Originalmeldung ist noch zu prüfen. Transaktionsart, Preis und mögliche Gegenverkäufe mit der Pflichtmeldung abgleichen. https://api.stocksscores.com/api/analysis/fundamental?symbol=NUTX
-Keine hinreichend gestützte positive Gewinnrevision. US-Börsenstichprobe. Datum des Nachtlaufs oder der Transaktion. Der Anbieter datiert Schätzungen nicht einzeln.
+1.401 Aktien aus 11 Branchen gesichtet. 2 von 33 ausgewählten Werten vertieft geprüft.
+- Taiwan Semiconductor Manufacturing Company Limited · Zwei Jahre Umsatzwachstum · 2026-12-31T21:32:46.948Z · Bis 31.12.2025 stieg der Jahresumsatz um 31,6 %, im Vorjahr um 33,9 %. Die Nettomarge blieb zuletzt mindestens stabil. Zukäufe, Wechselkurse und Sondereffekte können das Wachstum erklären. Organisches Wachstum und freien Cashflow im jüngsten Quartalsbericht prüfen. https://api.stocksscores.com/api/analysis/fundamental?symbol=TSM
+- CareTrust REIT, Inc. · Auffällig im Screening · 2026-12-31T23:12:11.585Z · Der Gesamtwert bei StocksScores stieg in sieben Tagen um 6,0 Punkte auf 85,1 von 100. Eine Kursbewegung allein kann den Wert verändern. Der Score liefert keine Gewinnprognose. Anlass der Bewegung und letzte Unternehmenszahlen prüfen. https://api.stocksscores.com/api/analysis/scores?symbol=CTRE
+Keine hinreichend gestützte positive Gewinnrevision. Kein direkter Insiderkauf in 30 Tagen identifiziert. 31 Einzelabrufe fehlgeschlagen. US-Börsenstichprobe. Datum des Nachtlaufs oder der Transaktion. Der Anbieter datiert Schätzungen nicht einzeln.
 
 ### Risk Manager
-0 von 3 Warnschwellen erreicht. Stand 29.12. · Stressindex -2,38 (unter dem historischen Mittel). Kreditrisiken tragen -0,78, Volatilität -0,76 Punkte bei.
+1 von 3 Warnschwellen erreicht. US-Rendite fällt auf.
 - Globaler Finanzstress · 2026-12-29 · Stressindex -2,38 (unter dem historischen Mittel). Kreditrisiken tragen -0,78, Volatilität -0,76 Punkte bei. Der Index läuft zwei Geschäftstage nach. Einzelne Märkte können stärker belastet sein. https://www.financialresearch.gov/financial-stress-index/
-- Zehnjährige US-Staatsanleihen · 2026-12-30 · Rendite 5,06 %, Tagesänderung -1 Basispunkte. Steigende Renditen können die Finanzierung verteuern. Auch stärkere Wachstumserwartungen können die Zinsen bewegen. https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve
+- Zehnjährige US-Staatsanleihen · 2026-12-31 · Rendite 5,21 %, Tagesänderung +15 Basispunkte. Steigende Renditen können die Finanzierung verteuern. Auch stärkere Wachstumserwartungen können die Zinsen bewegen. https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve
 - Liquidität am US-Geldmarkt · 2026-12-30 · Besicherter Tageszins (SOFR) 4,20 %. Die mittlere Hälfte des Handelsvolumens lag innerhalb von 8 Basispunkten. Die Zinsspanne ist ein Hinweis auf Finanzierungsbedingungen. Zum Monatsende kann sie vorübergehend steigen. https://www.newyorkfed.org/markets/reference-rates/sofr
 Aktuelle Marktbreite fehlt.
 
@@ -38,27 +36,13 @@ Synthszr ohne aktuelle Prüfpunkte.
 - USA · Außenhandel mit Waren und Dienstleistungen · 2027-01-07T13:30:00.000Z · US Bureau of Economic Analysis https://www.bea.gov/news/schedule
 
 ### Auswahl der letzten sieben Tage
-7 erfasste Tage. 17 Schwerpunkte aus 160 Meldungen.
-- Gesamtmarkt (6 aus 16) · Industrie (3 aus 4) · Weitere Unternehmen (2 aus 63) · Finanzen (1 aus 6)
-- USA (6 aus 20) · China (4 aus 7) · International (3 aus 118) · Japan (2 aus 5)
-- boj.or.jp (2 aus 5) · stats.gov.cn (2 aus 4) · ukmto.org (1 aus 2) · apnews.com (1 aus 2)
+7 erfasste Tage. 17 Schwerpunkte aus 168 Meldungen.
+- Gesamtmarkt (6 aus 16) · Industrie (3 aus 4) · Weitere Unternehmen (2 aus 68) · Finanzen (1 aus 7)
+- USA (6 aus 20) · China (4 aus 6) · International (3 aus 127) · Hongkong (2 aus 2)
+- stats.gov.cn (2 aus 3) · hkma.gov.hk (2 aus 2) · boj.or.jp (1 aus 4) · ukmto.org (1 aus 2)
 - Außerhalb der Auswahl · 2026-12-31T08:56:25+01:00 · Im Euroraum wachsen Firmenkredite schneller als die Geldmenge https://www.ecb.europa.eu/press/stats/md/html/ecb.md2611~4939064c48.en.html
 
-## Geprüfte Tagesanalyse · 2026-12-31T08:56:25+01:00
-- Die USA erheben ab morgen 15 % Zoll auf Raffinadekupfer · Gemischt für Raffinerien und industrielle Abnehmer · Seit Juli 2025 stand die Abgabe zur Prüfung. Am 30. Dezember hat die US-Regierung sie beschlossen. Für die erfassten Kupfersorten und Legierungen gilt ab 1. Januar 2027 um 06:01 Uhr Berliner Zeit ein Zusatzzoll von 15 %. Anfang 2028 steigt er auf 30 %. https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/
-- Fast alle Fed-Teilnehmer rechnen mit weiterem Zinserhöhungsbedarf · Belastend für stark kreditfinanzierte Projekte · Das gestern Abend veröffentlichte Protokoll zeigt, wie breit die Unterstützung für weitere Zinsschritte im Basisszenario war. Den Leitzins von 4,00 bis 4,25 % hatte die Fed schon am 9. Dezember beschlossen. https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm
-- Brent steigt trotz höherer US-Ölvorräte um 3,7 % · Gemischt für Ölproduzenten und Transportkosten · Der März-Kontrakt stieg bis 05:20 Uhr MEZ von 84,32 auf 87,43 USD je Barrel. Zeitgleich gab es Berichte über mögliche neue US-Angriffe auf Iran. Ein entsprechender Beschluss ist nicht bestätigt. https://www.arabnews.com/business/oil-prices-up-nearly-4-following-report-that-us-is-weighing-new-iran-strikes-3018372
-- Chinas Fabriken produzieren mehr, die Aufträge bleiben schwach · Gemischt für die Industrienachfrage · Der Industrie-Einkaufsmanagerindex stieg im Dezember von 49,4 auf 49,5 Punkte und traf die Reuters-Erwartung. Die Produktion legte von 50,5 auf 51,2 zu. Die neuen Aufträge fielen von 49,4 auf 49,3. https://www.stats.gov.cn/sj/zxfb/202612/t20261231_1966220.html
-- Im Euroraum wachsen Firmenkredite schneller als die Geldmenge · Gemischt für Banken und Kreditnachfrage · Im November nahmen die bereinigten Kredite an Unternehmen außerhalb des Finanzsektors um 4,8 % zum Vorjahr zu, nach 4,5 % im Oktober. Gleichzeitig verlangsamte sich das Wachstum der breiten Geldmenge M3 von 3,6 auf 2,9 %. https://www.ecb.europa.eu/press/stats/md/html/ecb.md2611~4939064c48.en.html
-- An der NYSE verloren dreimal so viele Aktien wie gewannen · Belastend für die Marktbreite · Am US-Schluss am 30. Dezember fiel der S&P 500 um 0,84 %, der Nasdaq Composite um 0,83 %. Auf einen Gewinner kamen an der NYSE 3,1 und an der Nasdaq 2,6 Verlierer. https://www.streetinsider.com/Reuters/Wall%2BStreet%2Bslumps%2Bas%2BAI%2Buncertainty%2Bflares/27525025.html
-- Die Absicherung wird teurer. Das Kreditsignal steht noch aus · Offen für das Risiko weiterer Verkäufe · Der VIX stieg am 30. Dezember von 15,55 auf 16,82. Die Januar- und Februar-Kontrakte rechneten bei 18,45 und 19,30 ab. Die Erwartung für die nächsten Monate blieb höher als der aktuelle Index. https://www.cboe.com/tradable_products/vix/vix_historical_data
-- Aktienfonds erhielten netto 26,3 Milliarden Dollar vor Weihnachten · Positiv für die damalige Aktiennachfrage · Das Investment Company Institute schätzt für die Woche bis 23. Dezember 26,3 Mrd. USD Zuflüsse in Aktienfonds und Aktien-ETFs. In der Vorwoche waren noch 4,8 Mrd. USD abgeflossen. https://www.ici.org/research/stats/combined_flows
-- Sterling Infrastructure meldet einen Insiderkauf. Die Auftragslage bleibt entscheidend · Offen für den nachhaltigen Gewinn · Am 30. Dezember wurde ein Kauf vom 23. Dezember öffentlich. Ein Verwaltungsratsmitglied erwarb 1.000 Aktien zu durchschnittlich 296,61 USD. Die Gewinnprognose vom 28. Oktober hat sich dadurch nicht erhöht. https://www.sec.gov/Archives/edgar/data/874238/000087423826000130/xslF345X06/wk-form4_1798657848.xml
-- Hintergrund · Was der Diagnosetest von Microsoft tatsächlich zeigt · Offen für Erlöse aus medizinischer Software · Der heutige Newsletter Synthszr greift ein Ergebnis vom 22. Oktober auf. In einem Test mit historischen Notaufnahmefällen traf das System in 80 % der Fälle die richtige Diagnose, die teilnehmenden Ärzte in 47 %. https://www.synthszr.com/de/posts/die-10-wichtigsten-ai-predictions-fuer-2027
-- Silber fällt in Shanghai stärker als Gold · Gemischt für Edelmetalle und Bitcoin · Im Vormittagsvergleich zum 30. Dezember sank das Silberfixing in Shanghai um 1,73 % auf 9.620 Yuan je Kilogramm. Gold gab um 0,34 % auf 760,12 Yuan je Gramm nach. https://en.sge.com.cn/index_BenchmarkPrice_Daily
-- Silvester · Xetra ruht, die US-Börsen handeln regulär · Offen für die Aussagekraft später Kursbewegungen · Frankfurt und Xetra hatten gestern ihren letzten Handelstag. In London beginnt die Schlussphase um 13:30 Uhr. Die reguläre US-Aktiensitzung läuft von 15:30 bis 22:00 Uhr Berliner Zeit. https://www.cashmarket.deutsche-boerse.com/resource/blob/5673886/22764993c4b1617c5f465186066344e6/data/Final%20trading%20session%202026.pdf
-
-## Automatische Quellenprüfung
+## Quellenanhang
 
 ## Letzte verarbeitete Folge · Doppelgänger
 - faster-whisper-small · 2026-12-29T23:05:00.000Z · Jahresrückblick 2026: Unsere Predictions und Portfolios #627 https://www.doppelgaenger.io/jahresrueckblick-2026-unsere-predictions-und-627/
@@ -90,12 +74,12 @@ Synthszr ohne aktuelle Prüfpunkte.
   Newsletter https://www.synthszr.com/de/posts/von-wegen-kleinem-test-heimliches-tracking-wird-fuer-anthropic-zum-image-gau
 
 ## Börsenpresse · offene Fragen zu den letzten 24 Stunden
+- Novo Nordisk · Yahoo · 2026-12-31T21:08:36.000Z · Es geht um Geschäftszahlen oder die Erwartungen an das nächste Quartal. Welche Prognose nennt das Unternehmen selbst? https://api.stocksscores.com/api/news/out/f21667925fa5fb0781e3188af05b5befdcadf46f68660cffdb8bacb3957e8a68
+- Apple · Yahoo · 2026-12-31T20:47:00.000Z · Der Beitrag dreht sich um Apples Smartphonegeschäft. Wie entwickeln sich Absatz und Verkaufspreis je Gerät? https://api.stocksscores.com/api/news/out/aca99d9ff9f9c7f049e84c878bfb775f65bc94a5d78f252a9726183676b083ef
+- AMD · Yahoo · 2026-12-31T20:37:15.000Z · Der Beitrag bringt AMD mit den Plänen von OpenAI in Verbindung. Welche Bestellungen sind bereits vertraglich vereinbart? https://api.stocksscores.com/api/news/out/62202ad6c09094336cdcace74cfdc95797ada06e8ae2a4250c74cfa5b8dff531
+- Tesla · Yahoo · 2026-12-31T20:26:08.000Z · Im Fokus steht Teslas Geschäft mit autonomen Fahrten. Wie viele Fahrzeuge sind ohne Begleitpersonal im Einsatz? https://api.stocksscores.com/api/news/out/0a95e32f520c86e3fcaedb2b5a19b568092ff16e70eb18fa0b8f0a8189e0b4b3
 - Anthropic · Yahoo · 2026-12-31T19:42:31.000Z · Der Beitrag beschäftigt sich mit Anthropics KI-Modell Claude. Wie verändern sich Nutzungskosten und Erlöse je Kunde? https://api.stocksscores.com/api/news/out/2eb1a8a97746a7ab4d23cb51691791f986995d90ae3bd759716c66226500d66f
-- Tesla · Yahoo · 2026-12-31T15:42:15.000Z · Im Fokus steht Teslas Geschäft mit autonomen Fahrten. Wie viele Fahrzeuge sind ohne Begleitpersonal im Einsatz? https://api.stocksscores.com/api/news/out/0fb50fcf7cf4fbccaf238c0fed19e85c4fad2bf1c4d214306977ff8b5ba19777
-- Alphabet · Yahoo · 2026-12-31T15:39:35.000Z · Der Beitrag greift die Arbeit an Googles KI-Modellen auf. Welche Funktionen nutzen Kunden regelmäßig gegen Bezahlung? https://api.stocksscores.com/api/news/out/63e03b574943c926327b3647b55ff0c60916f537b68847aabcf747f4dcf5bfb4
-- Meta · SeekingAlpha · 2026-12-31T14:20:06.000Z · Der Bericht behandelt die geplanten Investitionsausgaben. Wie hoch ist der Mittelabfluss im Verhältnis zum operativen Cashflow? https://api.stocksscores.com/api/news/out/51bb9e1c8586457319bdad96917c89a16145c30d7b1333894775442386e8569a
-- Intel · Yahoo · 2026-12-31T14:00:31.000Z · Das Thema ist die Nachfrage nach Intels Chips für Server. Wie entwickelt sich der Umsatz mit Rechenzentren? https://api.stocksscores.com/api/news/out/faff4edf31b8222a9690d52dfe9de8f048af721a69470bf391fb3c754ea7302d
-- Palantir · Yahoo · 2026-12-31T13:36:36.000Z · Im Fokus steht Palantirs Geschäft mit öffentlichen Auftraggebern. Welche Mittel sind freigegeben und welche nur vorgesehen? https://api.stocksscores.com/api/news/out/cfc0d60dd60fc32e52105ae051b3577ca625d3c4496f386de9f3377291a8629b
+- Micron · Yahoo · 2026-12-31T18:51:23.000Z · Es geht um die Verfügbarkeit von Speicherchips bei Micron. Welcher Teil der Produktion ist bereits vertraglich gebunden? https://api.stocksscores.com/api/news/out/936ab9e814905a6c4f97a1685ac068c64ec842d79b25329c3ba7f7167b8b21f2
 
 ## Weitere Originalquellen · bis 72 Stunden
 - National Bureau of Statistics of China · 2026-12-29T19:00:03.000Z · Value Added of China’s Agriculture and Related Industries Accounts for 14.98% of GDP in 2025 https://www.stats.gov.cn/english/PressRelease/202612/t20261230_1966212.html
