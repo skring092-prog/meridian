@@ -1,12 +1,13 @@
 # ECLIPTIC · Morgenbriefing
-Stand 2027-01-01T01:55:36.271Z (UTC). Veröffentlichungszeit je Quelle beachten.
+Stand 2027-01-01T12:52:48.944Z (UTC). Veröffentlichungszeit je Quelle beachten.
 Automatische Auswahl. Quelleninhalte sind unbestätigt, soweit ein konkreter Abgleich fehlt.
 
 ## Kurzüberblick
 
 ### Global Markets
-- Designation of Domestic Systemically Important Authorized Institutions · 2026-12-31T15:59:59.000Z · Die Hongkonger Währungsbehörde nennt nur den Veröffentlichungstag. Die Angabe gilt für Hongkong. https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261231-7/
-- Residential Mortgage Survey Results for November 2026 · 2026-12-31T15:59:59.000Z · Die Hongkonger Währungsbehörde nennt nur den Veröffentlichungstag. Die Angabe gilt für Hongkong. https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261231-5/
+- Für russisches Flüssiggas endet eine wichtige EU-Ausnahme · 2027-01-01T09:12:55+01:00 · Seit 1. Januar greift das EU-Einfuhrverbot für russisches Flüssiggas auch bei den bislang ausgenommenen langfristigen Verträgen, die vor dem 17. Juni 2025 geschlossen wurden. Der Stichtag war seit 2026 bekannt. https://eur-lex.europa.eu/eli/reg/2026/261/oj/deu
+- Ausländische Anleger verkauften in Taiwan netto Aktien für 21,47 Milliarden Taiwan-Dollar · 2027-01-01T09:12:55+01:00 · Am 31. Dezember meldete die Taiwan Stock Exchange für ausländische Investoren einschließlich Anlegern vom chinesischen Festland Käufe von 189,15 und Verkäufe von 210,62 Milliarden Taiwan-Dollar. Ausländische Eigenhändler sind in dieser Gruppe ausgenommen. https://www.twse.com.tw/en/fund/BFI82U?response=html&type=day
+- Südkoreas Exporte verdoppeln sich und übertreffen selbst hohe Erwartungen · 2027-01-01T09:12:55+01:00 · Die Ausfuhren erreichten im Dezember 141,30 Milliarden US-Dollar. Das Plus von 103,3 % zum Vorjahr übertraf den Median der Reuters-Umfrage um 15,4 Prozentpunkte. Auch ohne Halbleiter betrug der Zuwachs 37 %. https://www.motir.go.kr/attach/down/095a2dda9c864e1d90d751f7668a1117/1f9c3c1c10b8ae0e72679c5f1f729af3
 
 ### Market Intelligence
 Keine aktuelle, ausreichend breite Stichprobe.
@@ -26,23 +27,35 @@ Keine hinreichend gestützte positive Gewinnrevision. Kein direkter Insiderkauf 
 Aktuelle Marktbreite fehlt.
 
 ### Gegenprüfung
-0 belegt · 7 offen · 0 abweichend. Letzte verfügbare Ausgaben.
+0 belegt · 9 offen · 0 abweichend. Letzte verfügbare Ausgaben.
 - Podcast · Anthropic · KI-Produkte · 2026-12-29T23:05:00.000Z · offen Welche Funktionen sind bereits für Kunden verfügbar? Die Angabe zu Anthropic ist noch ungeprüft. https://www.doppelgaenger.io/jahresrueckblick-2026-unsere-predictions-und-627/
 - Podcast · Amazon · Investitionen · 2026-12-29T23:05:00.000Z · offen Welcher Betrag ist bereits vertraglich zugesagt? Die Angabe zu Amazon ist noch ungeprüft. https://www.doppelgaenger.io/jahresrueckblick-2026-unsere-predictions-und-627/
 - Podcast · Google · KI-Produkte · 2026-12-29T23:05:00.000Z · offen Welche Funktionen sind bereits für Kunden verfügbar? Die Angabe zu Google ist noch ungeprüft. https://www.doppelgaenger.io/jahresrueckblick-2026-unsere-predictions-und-627/
-Synthszr ohne aktuelle Prüfpunkte.
 
 ### Nächste Termine · UTC
 - USA · Außenhandel mit Waren und Dienstleistungen · 2027-01-07T13:30:00.000Z · US Bureau of Economic Analysis https://www.bea.gov/news/schedule
 
 ### Auswahl der letzten sieben Tage
-7 erfasste Tage. 17 Schwerpunkte aus 168 Meldungen.
-- Gesamtmarkt (6 aus 16) · Industrie (3 aus 4) · Weitere Unternehmen (2 aus 68) · Finanzen (1 aus 7)
-- USA (6 aus 20) · China (4 aus 6) · International (3 aus 127) · Hongkong (2 aus 2)
-- stats.gov.cn (2 aus 3) · hkma.gov.hk (2 aus 2) · boj.or.jp (1 aus 4) · ukmto.org (1 aus 2)
-- Außerhalb der Auswahl · 2026-12-31T08:56:25+01:00 · Im Euroraum wachsen Firmenkredite schneller als die Geldmenge https://www.ecb.europa.eu/press/stats/md/html/ecb.md2611~4939064c48.en.html
+7 erfasste Tage. 18 Schwerpunkte aus 175 Meldungen.
+- Gesamtmarkt (7 aus 21) · Industrie (3 aus 4) · Weitere Unternehmen (2 aus 66) · Energie (2 aus 7)
+- USA (6 aus 25) · International (5 aus 126) · China (4 aus 7) · Europa (2 aus 10)
+- stats.gov.cn (2 aus 3) · twse.com.tw (2 aus 2) · boj.or.jp (1 aus 4) · ukmto.org (1 aus 2)
+- Außerhalb der Auswahl · 2027-01-01T09:12:55+01:00 · Absicherung verteuert sich, das Kreditsignal zum Jahresschluss fehlt noch https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv
 
-## Quellenanhang
+## Geprüfte Tagesanalyse · 2027-01-01T09:12:55+01:00
+- US-Realrendite steigt über 3 Prozent und erhöht die Hürde für Investitionen · Belastend für die Bewertung weit entfernter Gewinne · Die Rendite zehnjähriger US-Staatsanleihen stieg am 31. Dezember von 5,06 auf 5,21 %. Elf der 15 Basispunkte entfallen rechnerisch auf den Anstieg der inflationsgeschützten Rendite von 2,90 auf 3,01 %. https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv
+- Brent schließt über 90 Dollar, danach dämpft Trump die Sorge vor einem baldigen Angriff · Gemischt für Energieproduzenten und Ölverbraucher · Der Märzkontrakt stieg am 31. Dezember von 84,32 auf 90,33 US-Dollar je Barrel, ein Plus von 7,13 %. Erst danach erklärte US-Präsident Trump, ein Angriff auf Iran stehe nicht unmittelbar bevor. https://edgeconsultancykw.com/us-market-wrap-31-december-2026/
+- Südkoreas Exporte verdoppeln sich und übertreffen selbst hohe Erwartungen · Positiv für Exporterlöse, Margen noch offen · Die Ausfuhren erreichten im Dezember 141,30 Milliarden US-Dollar. Das Plus von 103,3 % zum Vorjahr übertraf den Median der Reuters-Umfrage um 15,4 Prozentpunkte. Auch ohne Halbleiter betrug der Zuwachs 37 %. https://www.motir.go.kr/attach/down/095a2dda9c864e1d90d751f7668a1117/1f9c3c1c10b8ae0e72679c5f1f729af3
+- Im Nasdaq Composite stehen 246 neuen Jahrestiefs nur 32 neue Hochs gegenüber · Belastend für die Breite des US-Aktienmarkts · Am 31. Dezember verlor der S&P 500 im Kassahandel 0,90 % auf 7.265,61 Punkte, der Nasdaq Composite 0,96 % auf 24.493,17. Im Composite standen 246 neuen 52-Wochen-Tiefs nur 32 neue Hochs gegenüber. https://www.lse.co.uk/news/us-stocks-us-stocks-stumble-to-end-2026-down-for-fourth-straight-day-sav00mmc0b6rskf.html
+- Absicherung verteuert sich, das Kreditsignal zum Jahresschluss fehlt noch · Offen für das Refinanzierungsrisiko · Der VIX stieg am 31. Dezember von 16,82 auf 17,69 Punkte. Die Januar- und Februar-Futures lagen mit 19,04 und 19,72 darüber. Für US-Hochzinsanleihen reicht der bestätigte Risikoaufschlag nur bis 30. Dezember. Er stieg um fünf auf 356 Basispunkte. https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv
+- Für russisches Flüssiggas endet eine wichtige EU-Ausnahme · Gemischt für die Beschaffungskosten europäischer Gasverbraucher · Seit 1. Januar greift das EU-Einfuhrverbot für russisches Flüssiggas auch bei den bislang ausgenommenen langfristigen Verträgen, die vor dem 17. Juni 2025 geschlossen wurden. Der Stichtag war seit 2026 bekannt. https://eur-lex.europa.eu/eli/reg/2026/261/oj/deu
+- Kalpataru meldet neue Aufträge, ein Teil war schon im Dezember bekannt · Positiv für die Auslastung, Cashflow noch zu bestätigen · Der indische Anlagenbauer meldet Aufträge und Zuschläge über 18,37 Milliarden Rupien. Seit April liegt die Summe bei rund 310 Milliarden, nach mehr als 290 Milliarden am 15. Dezember. Der Auftrag aus Karlstad über 127 Millionen schwedische Kronen war seit 21. Dezember öffentlich. https://nsearchives.nseindia.in/corporate/KALPATPOWR_01012027084743_SEIntimationPR01012027.pdf
+- EVE Energy erwartet kräftiges Jahresplus, im Schlussquartal zeichnet sich ein Rückgang ab · Gemischt für Gewinnentwicklung und freien Cashflow · Der Batteriehersteller erwartet für 2026 einen Konzerngewinn für die Aktionäre von 6,04 bis 6,45 Milliarden Yuan, 46 bis 56 % über Vorjahr. Nach den am 24. Oktober gemeldeten 5,24 Milliarden für neun Monate bleiben rechnerisch 0,80 bis 1,21 Milliarden für das vierte Quartal. Ein Jahr zuvor waren es 1,32 Milliarden. https://pdf.dfcfw.com/pdf/H2_AN202612311833518772_1.pdf
+- Ausländische Anleger verkauften in Taiwan netto Aktien für 21,47 Milliarden Taiwan-Dollar · Belastend für die kurzfristige Nachfrage an der TWSE · Am 31. Dezember meldete die Taiwan Stock Exchange für ausländische Investoren einschließlich Anlegern vom chinesischen Festland Käufe von 189,15 und Verkäufe von 210,62 Milliarden Taiwan-Dollar. Ausländische Eigenhändler sind in dieser Gruppe ausgenommen. https://www.twse.com.tw/en/fund/BFI82U?response=html&type=day
+- Silber steigt im US-Terminhandel kräftiger als Gold, Bitcoin schließt den UTC-Tag tiefer · Gemischt für die Vermögenspreise zum Jahreswechsel · Am 31. Dezember legte der Märzkontrakt für Silber an der COMEX um 5,34 % auf 42,736 Dollar je Feinunze zu. Der Februar-Kontrakt für Gold stieg um 1,79 % auf 3.596,70 Dollar. Bitcoin beendete den UTC-Tag auf Coinbase bei 49.315,76 Dollar, 1,27 % unter dem Vortag. https://edgeconsultancykw.com/us-market-wrap-31-december-2026/
+- Neujahr an den Börsen · Indien handelt, Frankfurt und New York pausieren · Offen für die Reaktion nach dem Feiertag · Am Freitag, 1. Januar, bleiben Xetra und die NYSE geschlossen. Die indische NSE handelt regulär von 04:45 bis 11:00 Uhr Berliner Zeit. https://archives.nseindia.com/content/circulars/CMTR78111.pdf
+
+## Automatische Quellenprüfung
 
 ## Letzte verarbeitete Folge · Doppelgänger
 - faster-whisper-small · 2026-12-29T23:05:00.000Z · Jahresrückblick 2026: Unsere Predictions und Portfolios #627 https://www.doppelgaenger.io/jahresrueckblick-2026-unsere-predictions-und-627/
@@ -62,24 +75,24 @@ Synthszr ohne aktuelle Prüfpunkte.
 - SpaceX · Übernahme ab 54:42 · offen · Prüfung · Sind Kaufpreis und Vertragsabschluss bestätigt? Die Angabe zu SpaceX ist noch ungeprüft. 
 
 ## Synthszr
+- Newsletter · 2027-01-01T07:59:50.152Z · Grok 5 Beta ist da: alles nur geklaut? · Weihnachtswunder: Grok 5 gewinnt den hauseigenen TeslaBench mit 2,6 Punkten Vorsprung / SpaceX zapfte Claude ein Jahr lang an und Anthropic sperrte auch Tesla aus / Babuschkins River AI verschenkt 2,66 Billionen Parameter https://www.synthszr.com/de/posts/grok-5-beta-ist-da-alles-nur-geklaut
 - Newsletter · 2026-12-31T07:09:33.578Z · Die 10 wichtigsten AI Predictions für 2027 · Drei KI-Konzerne bauen 2027 einen 100-fachen Rechenvorsprung auf / Autonome Forscherschwärme verdrängen Menschen aus der Modellentwicklung / Die großen KI-Labore ziehen gegen Open-Weight-Nachahmer die Leiter hoch https://www.synthszr.com/de/posts/die-10-wichtigsten-ai-predictions-fuer-2027
-- Newsletter · 2026-12-30T07:12:44.934Z · Metas KI-Chef hält Menschen für dumm & Google stellt sich dumm an · Metas KI-Chef Alexandr Wang entschuldigt sich für geleakte Aussagen über dumme Menschen / Hacker stehlen an Weihnachten den Code zweier Google-Gemini-4-Modelle / Nadim Kobeissi verschärft den Spyware-Vorwurf gegen Anthropics Desktop-Modul https://www.synthszr.com/de/posts/metas-ki-chef-haelt-menschen-fuer-dumm-google-stellt-sich-dumm-an
+- Tesla · KI-Produkte · offen · 2027-01-01T07:59:50.152Z · Welche Funktionen sind bereits für Kunden verfügbar? Die Angabe zu Tesla ist noch ungeprüft. 
+  Newsletter https://www.synthszr.com/de/posts/grok-5-beta-ist-da-alles-nur-geklaut
+- OpenAI · KI-Produkte · offen · 2027-01-01T07:59:50.152Z · Welche Funktionen sind bereits für Kunden verfügbar? Die Angabe zu OpenAI ist noch ungeprüft. 
+  Newsletter https://www.synthszr.com/de/posts/grok-5-beta-ist-da-alles-nur-geklaut
 - Google · KI-Produkte · offen · 2026-12-30T07:12:44.934Z · Welche Funktionen sind bereits für Kunden verfügbar? Die Angabe zu Google ist noch ungeprüft. 
   Newsletter https://www.synthszr.com/de/posts/metas-ki-chef-haelt-menschen-fuer-dumm-google-stellt-sich-dumm-an
 - Anthropic · KI-Produkte · offen · 2026-12-30T07:12:44.934Z · Welche Funktionen sind bereits für Kunden verfügbar? Die Angabe zu Anthropic ist noch ungeprüft. 
   Newsletter https://www.synthszr.com/de/posts/metas-ki-chef-haelt-menschen-fuer-dumm-google-stellt-sich-dumm-an
-- Anthropic · Ergebnis · offen · 2026-12-29T07:32:06.351Z · Wie hoch ist das ausgewiesene Ergebnis nach Steuern? Die Angabe zu Anthropic ist noch ungeprüft. 
-  Newsletter https://www.synthszr.com/de/posts/von-wegen-kleinem-test-heimliches-tracking-wird-fuer-anthropic-zum-image-gau
-- Anthropic · KI-Produkte · offen · 2026-12-29T07:32:06.351Z · Welche Funktionen sind bereits für Kunden verfügbar? Die Angabe zu Anthropic ist noch ungeprüft. 
-  Newsletter https://www.synthszr.com/de/posts/von-wegen-kleinem-test-heimliches-tracking-wird-fuer-anthropic-zum-image-gau
 
 ## Börsenpresse · offene Fragen zu den letzten 24 Stunden
+- Eli Lilly · Yahoo · 2027-01-01T03:15:22.000Z · Die Meldung betrifft das Geschäft mit Stoffwechseltherapien. Wie entwickeln sich Absatz und Erstattung nach Rabatten? https://api.stocksscores.com/api/news/out/21d3f5d55d0395e00f27bd7b096899739a2e7c0bd372274b73da9ccf8125c4c8
+- Alphabet · Yahoo · 2027-01-01T01:40:22.000Z · Im Mittelpunkt steht die Rolle von Waymo im Markt für autonome Fahrten. Wie viele bezahlte Fahrten sind je Fahrzeug möglich? https://api.stocksscores.com/api/news/out/f2e9ca8883dc0f8b1ef9b95621b412f105d8936b8df975598717a3cc9c00cfa6
 - Novo Nordisk · Yahoo · 2026-12-31T21:08:36.000Z · Es geht um Geschäftszahlen oder die Erwartungen an das nächste Quartal. Welche Prognose nennt das Unternehmen selbst? https://api.stocksscores.com/api/news/out/f21667925fa5fb0781e3188af05b5befdcadf46f68660cffdb8bacb3957e8a68
 - Apple · Yahoo · 2026-12-31T20:47:00.000Z · Der Beitrag dreht sich um Apples Smartphonegeschäft. Wie entwickeln sich Absatz und Verkaufspreis je Gerät? https://api.stocksscores.com/api/news/out/aca99d9ff9f9c7f049e84c878bfb775f65bc94a5d78f252a9726183676b083ef
 - AMD · Yahoo · 2026-12-31T20:37:15.000Z · Der Beitrag bringt AMD mit den Plänen von OpenAI in Verbindung. Welche Bestellungen sind bereits vertraglich vereinbart? https://api.stocksscores.com/api/news/out/62202ad6c09094336cdcace74cfdc95797ada06e8ae2a4250c74cfa5b8dff531
-- Tesla · Yahoo · 2026-12-31T20:26:08.000Z · Im Fokus steht Teslas Geschäft mit autonomen Fahrten. Wie viele Fahrzeuge sind ohne Begleitpersonal im Einsatz? https://api.stocksscores.com/api/news/out/0a95e32f520c86e3fcaedb2b5a19b568092ff16e70eb18fa0b8f0a8189e0b4b3
 - Anthropic · Yahoo · 2026-12-31T19:42:31.000Z · Der Beitrag beschäftigt sich mit Anthropics KI-Modell Claude. Wie verändern sich Nutzungskosten und Erlöse je Kunde? https://api.stocksscores.com/api/news/out/2eb1a8a97746a7ab4d23cb51691791f986995d90ae3bd759716c66226500d66f
-- Micron · Yahoo · 2026-12-31T18:51:23.000Z · Es geht um die Verfügbarkeit von Speicherchips bei Micron. Welcher Teil der Produktion ist bereits vertraglich gebunden? https://api.stocksscores.com/api/news/out/936ab9e814905a6c4f97a1685ac068c64ec842d79b25329c3ba7f7167b8b21f2
 
 ## Weitere Originalquellen · bis 72 Stunden
 - National Bureau of Statistics of China · 2026-12-29T19:00:03.000Z · Value Added of China’s Agriculture and Related Industries Accounts for 14.98% of GDP in 2025 https://www.stats.gov.cn/english/PressRelease/202612/t20261230_1966212.html
