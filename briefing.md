@@ -1,11 +1,11 @@
 # ECLIPTIC · Morgenbriefing
-Stand 2027-01-02T02:06:00.614Z (UTC). Veröffentlichungszeit je Quelle beachten.
+Stand 2027-01-02T11:32:34.832Z (UTC). Veröffentlichungszeit je Quelle beachten.
 Automatische Auswahl. Quelleninhalte sind unbestätigt, soweit ein konkreter Abgleich fehlt.
 
 ## Kurzüberblick
 
 ### Global Markets
-- Promotional material: Employment Rights Act 2025: factsheets · 2027-01-01T09:00:03.000Z · Das Handelsministerium hat das Dokument aktualisiert. Der Eintrag belegt kein Inkrafttreten zum Meldedatum. https://www.gov.uk/government/publications/employment-rights-bill-factsheets
+Keine ausreichend belegte neue Hauptmeldung.
 
 ### Market Intelligence
 Keine aktuelle, ausreichend breite Stichprobe.
@@ -60,24 +60,24 @@ Aktuelle Marktbreite fehlt.
 - SAP · Übernahme ab 51:40 · offen · Prüfung · Sind Kaufpreis und Vertragsabschluss bestätigt? Die Angabe zu SAP ist noch ungeprüft. 
 
 ## Synthszr
+- Newsletter · 2027-01-02T07:22:04.402Z · OpenAI und Antrhopic patzen beim Datenschutz und KI erfindet die Mathematik neu · OpenAI bestätigt, dass Codex trotz Opt-out lokalen Code an die Server schickte / Anthropic lieferte Sift auch mobile Standortdaten von Claude-Nutzern / Alibaba verkauft pixelstabile Bildbearbeitung für 1,2 Cent pro Bild https://www.synthszr.com/de/posts/openai-und-antrhopic-patzen-beim-datenschutz-und-ki-erfindet-die-mathematik-neu
 - Newsletter · 2027-01-01T07:59:50.152Z · Grok 5 Beta ist da: alles nur geklaut? · Weihnachtswunder: Grok 5 gewinnt den hauseigenen TeslaBench mit 2,6 Punkten Vorsprung / SpaceX zapfte Claude ein Jahr lang an und Anthropic sperrte auch Tesla aus / Babuschkins River AI verschenkt 2,66 Billionen Parameter https://www.synthszr.com/de/posts/grok-5-beta-ist-da-alles-nur-geklaut
-- Newsletter · 2026-12-31T07:09:33.578Z · Die 10 wichtigsten AI Predictions für 2027 · Drei KI-Konzerne bauen 2027 einen 100-fachen Rechenvorsprung auf / Autonome Forscherschwärme verdrängen Menschen aus der Modellentwicklung / Die großen KI-Labore ziehen gegen Open-Weight-Nachahmer die Leiter hoch https://www.synthszr.com/de/posts/die-10-wichtigsten-ai-predictions-fuer-2027
+- Anthropic · KI-Produkte · offen · 2027-01-02T07:22:04.402Z · Welche Funktionen sind bereits für Kunden verfügbar? Die Angabe zu Anthropic ist noch ungeprüft. 
+  Newsletter https://www.synthszr.com/de/posts/openai-und-antrhopic-patzen-beim-datenschutz-und-ki-erfindet-die-mathematik-neu
+- Google · KI-Produkte · offen · 2027-01-02T07:22:04.402Z · Welche Funktionen sind bereits für Kunden verfügbar? Die Angabe zu Google ist noch ungeprüft. 
+  Newsletter https://www.synthszr.com/de/posts/openai-und-antrhopic-patzen-beim-datenschutz-und-ki-erfindet-die-mathematik-neu
 - Tesla · KI-Produkte · offen · 2027-01-01T07:59:50.152Z · Welche Funktionen sind bereits für Kunden verfügbar? Die Angabe zu Tesla ist noch ungeprüft. 
   Newsletter https://www.synthszr.com/de/posts/grok-5-beta-ist-da-alles-nur-geklaut
 - OpenAI · KI-Produkte · offen · 2027-01-01T07:59:50.152Z · Welche Funktionen sind bereits für Kunden verfügbar? Die Angabe zu OpenAI ist noch ungeprüft. 
   Newsletter https://www.synthszr.com/de/posts/grok-5-beta-ist-da-alles-nur-geklaut
-- Google · KI-Produkte · offen · 2026-12-30T07:12:44.934Z · Welche Funktionen sind bereits für Kunden verfügbar? Die Angabe zu Google ist noch ungeprüft. 
-  Newsletter https://www.synthszr.com/de/posts/metas-ki-chef-haelt-menschen-fuer-dumm-google-stellt-sich-dumm-an
-- Anthropic · KI-Produkte · offen · 2026-12-30T07:12:44.934Z · Welche Funktionen sind bereits für Kunden verfügbar? Die Angabe zu Anthropic ist noch ungeprüft. 
-  Newsletter https://www.synthszr.com/de/posts/metas-ki-chef-haelt-menschen-fuer-dumm-google-stellt-sich-dumm-an
 
 ## Börsenpresse · offene Fragen zu den letzten 24 Stunden
+- Steel Dynamics · ChartMill · 2027-01-02T10:51:03.000Z · Der Beitrag behandelt die Bedingungen für die Stahlproduktion. Wie verändern sich Auslastung und Marge je Tonne? https://api.stocksscores.com/api/news/out/1deff43ed885b27ae57a3cbf535ed5bc7d179eb916d792bb209dd569ff594dd9
 - Eli Lilly · Yahoo · 2027-01-01T21:35:34.000Z · Im Fokus steht die Entwicklung oder Zulassung eines Präparats. Sind klinische Ergebnisse, Zulassung und Erstattung bereits getrennt belegt? https://api.stocksscores.com/api/news/out/ce2d23cab093fd040018614b999626757e730d351712b5f0701c09b2d6e3f72f
 - Uber · Yahoo · 2027-01-01T17:08:36.000Z · Der Beitrag behandelt das Geschäft mit Fahrten oder Lieferungen. Wie profitabel ist eine zusätzliche Buchung? https://api.stocksscores.com/api/news/out/7f2a57b1e22854764f707aafce68c8510775434b252a4cc08fd48e76f5351a13
 - Baker Hughes · Yahoo · 2027-01-01T16:10:03.000Z · Es geht um Geschäftszahlen oder die Erwartungen an das nächste Quartal. Welche Prognose nennt das Unternehmen selbst? https://api.stocksscores.com/api/news/out/ebc32865da23dccc339d6373e782df8aa5a20fb2f6a8334b768f2c65c44eda5c
 - General Dynamics · Yahoo · 2027-01-01T16:10:02.000Z · Es geht um Geschäftszahlen oder die Erwartungen an das nächste Quartal. Welche Prognose nennt das Unternehmen selbst? https://api.stocksscores.com/api/news/out/882dbb0c90db1125fe83c5140aed56541a80139441ed5cc3e9d837cc06d056ce
 - TSMC · Yahoo · 2027-01-01T15:45:17.000Z · Der Beitrag greift die Fertigung von Halbleitern auf. Wie entwickeln sich Auslastung und Investitionsbedarf? https://api.stocksscores.com/api/news/out/65df9733577d69e056f74e462efbf5f56045f946952ad417ff26f54d6705f919
-- Anthropic · Yahoo · 2027-01-01T13:18:56.000Z · Der Beitrag beschäftigt sich mit Anthropics KI-Modell Claude. Wie verändern sich Nutzungskosten und Erlöse je Kunde? https://api.stocksscores.com/api/news/out/84b0506a38a37c57bd508e4ef1f1f0181e2a04e2605b03bc68e8fb4fb917dc6f
 
 ## Weitere Originalquellen · bis 72 Stunden
 - Federal Reserve · 2026-12-30T19:00:00.000Z · Minutes of the Federal Open Market Committee, December 8-9, 2026 https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm
