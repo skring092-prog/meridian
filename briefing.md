@@ -1,5 +1,5 @@
 # ECLIPTIC · Morgenbriefing
-Stand 2027-01-02T11:32:34.832Z (UTC). Veröffentlichungszeit je Quelle beachten.
+Stand 2027-01-02T12:38:39.415Z (UTC). Veröffentlichungszeit je Quelle beachten.
 Automatische Auswahl. Quelleninhalte sind unbestätigt, soweit ein konkreter Abgleich fehlt.
 
 ## Kurzüberblick
@@ -29,6 +29,7 @@ Aktuelle Marktbreite fehlt.
 - Podcast · OpenAI · Modellvergleich · 2027-01-01T23:15:00.000Z · offen Welche Modelle wurden wann und mit welcher Kennzahl verglichen? Die Angabe zu OpenAI ist noch ungeprüft. https://www.doppelgaenger.io/predictions-2027-openai-mag-7-und-das-comeback-der-628/
 - Podcast · Anthropic · KI-Produkte · 2027-01-01T23:15:00.000Z · offen Welche Funktionen sind bereits für Kunden verfügbar? Die Angabe zu Anthropic ist noch ungeprüft. https://www.doppelgaenger.io/predictions-2027-openai-mag-7-und-das-comeback-der-628/
 - Podcast · Anthropic · Umsatz · 2027-01-01T23:15:00.000Z · offen Auf welchen Zeitraum und welchen Geschäftsbereich bezieht sich die Angabe? Die Angabe zu Anthropic ist noch ungeprüft. https://www.doppelgaenger.io/predictions-2027-openai-mag-7-und-das-comeback-der-628/
+Synthszr konnte nicht vollständig aktualisiert werden.
 
 ### Nächste Termine · UTC
 - USA · Außenhandel mit Waren und Dienstleistungen · 2027-01-07T13:30:00.000Z · US Bureau of Economic Analysis https://www.bea.gov/news/schedule
@@ -73,11 +74,11 @@ Aktuelle Marktbreite fehlt.
 
 ## Börsenpresse · offene Fragen zu den letzten 24 Stunden
 - Steel Dynamics · ChartMill · 2027-01-02T10:51:03.000Z · Der Beitrag behandelt die Bedingungen für die Stahlproduktion. Wie verändern sich Auslastung und Marge je Tonne? https://api.stocksscores.com/api/news/out/1deff43ed885b27ae57a3cbf535ed5bc7d179eb916d792bb209dd569ff594dd9
+- Tesla · Yahoo · 2027-01-02T09:56:02.000Z · Im Fokus steht Teslas Geschäft mit autonomen Fahrten. Wie viele Fahrzeuge sind ohne Begleitpersonal im Einsatz? https://api.stocksscores.com/api/news/out/980d6848f04854e2a92c49382d33419a9e35c41169cd0e7890145ee4e5f52ca7
 - Eli Lilly · Yahoo · 2027-01-01T21:35:34.000Z · Im Fokus steht die Entwicklung oder Zulassung eines Präparats. Sind klinische Ergebnisse, Zulassung und Erstattung bereits getrennt belegt? https://api.stocksscores.com/api/news/out/ce2d23cab093fd040018614b999626757e730d351712b5f0701c09b2d6e3f72f
 - Uber · Yahoo · 2027-01-01T17:08:36.000Z · Der Beitrag behandelt das Geschäft mit Fahrten oder Lieferungen. Wie profitabel ist eine zusätzliche Buchung? https://api.stocksscores.com/api/news/out/7f2a57b1e22854764f707aafce68c8510775434b252a4cc08fd48e76f5351a13
 - Baker Hughes · Yahoo · 2027-01-01T16:10:03.000Z · Es geht um Geschäftszahlen oder die Erwartungen an das nächste Quartal. Welche Prognose nennt das Unternehmen selbst? https://api.stocksscores.com/api/news/out/ebc32865da23dccc339d6373e782df8aa5a20fb2f6a8334b768f2c65c44eda5c
 - General Dynamics · Yahoo · 2027-01-01T16:10:02.000Z · Es geht um Geschäftszahlen oder die Erwartungen an das nächste Quartal. Welche Prognose nennt das Unternehmen selbst? https://api.stocksscores.com/api/news/out/882dbb0c90db1125fe83c5140aed56541a80139441ed5cc3e9d837cc06d056ce
-- TSMC · Yahoo · 2027-01-01T15:45:17.000Z · Der Beitrag greift die Fertigung von Halbleitern auf. Wie entwickeln sich Auslastung und Investitionsbedarf? https://api.stocksscores.com/api/news/out/65df9733577d69e056f74e462efbf5f56045f946952ad417ff26f54d6705f919
 
 ## Weitere Originalquellen · bis 72 Stunden
 - Federal Reserve · 2026-12-30T19:00:00.000Z · Minutes of the Federal Open Market Committee, December 8-9, 2026 https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm
